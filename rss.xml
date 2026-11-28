@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 28 Nov 2026 18:18:16 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 18:48:50 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>ذخایر گاز فرانسه به پایین‌ترین سطح</title>
+      <link>https://sputnikiran.github.io/news/104853-ذخایر-گاز-فرانسه-به-پایین.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/104853-ذخایر-گاز-فرانسه-به-پایین.html</guid>
+      <pubDate>Sat, 28 Nov 2026 18:48:00 GMT</pubDate>
+      <description>سال اخیر رسید ⛽️بر اساس داده‌های «گاز اینفراستراکچر اروپا»، ذخایر گاز فرانسه به زیر 70 درصد رسیده است که دومین سطح پایین برای اواخر پاییز از سال 2011 تاکنون محسوب می‌شود. ⛽️بر اساس آخرین آمار، ذخایر آلمان نیز در سطح تاریخی پایین 53 درصد باقی مانده و بریتانیا تنها 28 درصد ذخیره دارد. ⛽️اروپا تاکنون 18 درصد از گازی را که تابستان امسال ذخیره کرده بود، مصرف کرده است و سطح ذخایر تنها 66.6 درصد است، در حالی که سال قبل 76.9 درصد بود. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104853.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104853.jpg" medium="image" />
+    </item>
     <item>
       <title>از بوکس تا سرو قهوه؛ ربات‌های انسان‌نما توانایی‌های خود را در نمایشگاه فناوری چین به نمایش گذاشتند</title>
       <link>https://sputnikiran.github.io/news/104852-از-بوکس-تا-سرو-قهوه؛-ربات.html</link>
@@ -452,15 +461,6 @@
       <description>🌋در آتشفشان استرومبولی، فوران گدازه از دهانه واقع در منطقه شمالی آغاز شد. 😀جریان گدازه همچنان در بخش بالایی دامنه «شیارا دل فوکو» باقی مانده است. 🦔بر اساس داده‌های مؤسسه ملی ژئوفیزیک و آتشفشان‌شناسی ایتالیا، تغییر قابل توجهی در فعالیت لرزه‌ای و تغییر شکل سطح آتشفشان ثبت نشده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104796.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104796.jpg" medium="image" />
-    </item>
-    <item>
-      <title>ارتش اسرائیل از کشته شدن چندین شبه‌نظامی در نوار غزه خبر داد</title>
-      <link>https://sputnikiran.github.io/news/104794-ارتش-اسرائیل-از-کشته-شدن.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/104794-ارتش-اسرائیل-از-کشته-شدن.html</guid>
-      <pubDate>Fri, 27 Nov 2026 13:47:00 GMT</pubDate>
-      <description>🔸به گفته ارتش، از جمله کسانی که در حمله به اسرائیل در 7 اکتبر 2023 دست داشتند. ارتش همچنین از انهدام چهار انبار سلاح و تجهیزات که گفته می‌شود توسط حماس استفاده می‌شد، خبر داد. 🔸از سوی دیگر، حماس با انتقاد از سکوت بین‌المللی در مورد این وضعیت، اظهار داشت که هرگونه توافقی تا زمانی که اسرائیل به اقدامات نظامی و محاصره نوار غزه ادامه می‌دهد، بی‌معنی است. 🔸تصاویر: ارتش اسرائیل. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104794.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104794.jpg" medium="image" />
     </item>
   </channel>
 </rss>
