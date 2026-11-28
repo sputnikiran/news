@@ -5,13 +5,31 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 28 Nov 2026 20:18:28 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:48:22 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>فون در لاین: کسری بودجه اوکراین در سال آینده به</title>
+      <link>https://sputnikiran.github.io/news/104859-فون-در-لاین-کسری-بودجه-او.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/104859-فون-در-لاین-کسری-بودجه-او.html</guid>
+      <pubDate>Sat, 28 Nov 2026 20:47:00 GMT</pubDate>
+      <description>میلیارد یورو می‌رسد 🔶اورسولا فون در لاین، رئیس کمیسیون اروپا، اعلام کرد که اتحادیه اروپا با توان خود 45 میلیارد یورو از این مبلغ را برای سال 2027 از طریق «سازوکار هماهنگ حمایت از اوکراین» تأمین خواهد کرد، اما در همین حال افزود: «خستگی شهروندان اتحادیه اروپا از حمایت مالی از اوکراین در حال افزایش است. بنابراین رهبران اروپایی تلاش می‌کنند پیش از آنکه در انتخابات شکست بخورند، پرداخت‌های آینده به کی‌یف را پیش‌پرداخت کنند.» 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104859.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104859.jpg" medium="image" />
+    </item>
+    <item>
+      <title>دریادار بازنشسته ترک: غرب می‌خواهد ترکیه را به جنگ در چند جبهه بکشاند</title>
+      <link>https://sputnikiran.github.io/news/104858-دریادار-بازنشسته-ترک-غرب.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/104858-دریادار-بازنشسته-ترک-غرب.html</guid>
+      <pubDate>Sat, 28 Nov 2026 20:47:00 GMT</pubDate>
+      <description>🗣جم گوردنیز، دریادار بازنشسته نیروی دریایی ترکیه، به اسپوتنیک گفت که اظهارات امانوئل مکرون، رئیس‌جمهور فرانسه، و مارک روته، دبیرکل ناتو، درباره نقش نظامی ترکیه در دریای سیاه، با منافع نظام سرمایه‌داری نئولیبرال دیکته شده که به دنبال رویارو کردن ترکیه با روسیه است. 👉غرب می‌خواهد درگیری‌های جاری در اوکراین و ایران را به هم پیوند بزند، زیرا نظام سرمایه‌داری نئولیبرال به بن‌بست رسیده و برای یافتن راه برون‌رفت نیاز دارد جنگ را ادامه دهد. 👉قدرت‌های غربی که می‌خواهند جنگ را ادامه دهند، ممکن است بخوا</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104858.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104858.jpg" medium="image" />
+    </item>
     <item>
       <title>آتش‌سوزی و ستون عظیم دود در پالایشگاه شورون در کالیفرنیا پس از زمین‌لرزه</title>
       <link>https://sputnikiran.github.io/news/104857-آتشسوزی-و-ستون-عظیم-دود-د.html</link>
@@ -443,24 +461,6 @@
       <description>🔶دمیتری پسکوف، سخنگوی کرملین، افزود که روسیه امروز در محیطی خصمانه قرار دارد و به همین دلیل، سه‌گانه هسته‌ای تضمین قابل اعتمادی برای امنیت آن محسوب می‌شود.…</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104806.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104806.jpg" medium="image" />
-    </item>
-    <item>
-      <title>برخورد خودروها در خیابانی در مسکو؛ شمار مصدومان به</title>
-      <link>https://sputnikiran.github.io/news/104805-برخورد-خودروها-در-خیابانی.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/104805-برخورد-خودروها-در-خیابانی.html</guid>
-      <pubDate>Fri, 27 Nov 2026 15:48:00 GMT</pubDate>
-      <description>نفر رسید 🔶اداره حمل و نقل مسکو تصاویر برخورد خودروها را منتشر کرد. 🔶این حادثه به دلیل عبور یکی از رانندگان از چراغ قرمز رخ داد. شمار مصدومان به 5 نفر رسید که 4 نفر از آنها در بیمارستان بستری شدند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104805.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104805.jpg" medium="image" />
-    </item>
-    <item>
-      <title>کرملین: پوتین امروز در سورودوینسک نشستی درباره توسعه ناوگان زیردریایی‌های اتمی چندمنظوره برگزار می‌کند</title>
-      <link>https://sputnikiran.github.io/news/104804-کرملین-پوتین-امروز-در-سور.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/104804-کرملین-پوتین-امروز-در-سور.html</guid>
-      <pubDate>Fri, 27 Nov 2026 15:48:00 GMT</pubDate>
-      <description>🔶دمیتری پسکوف، سخنگوی کرملین، افزود که روسیه امروز در محیطی خصمانه قرار دارد و به همین دلیل، سه‌گانه هسته‌ای تضمین قابل اعتمادی برای امنیت آن محسوب می‌شود. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104804.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104804.jpg" medium="image" />
     </item>
   </channel>
 </rss>
