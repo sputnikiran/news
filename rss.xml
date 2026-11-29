@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 29 Nov 2026 19:18:38 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 19:48:27 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>رسانه‌ها: شمار قربانیان بیماری ابولا در جمهوری دموکراتیک کنگو از</title>
+      <link>https://sputnikiran.github.io/news/104911-رسانهها-شمار-قربانیان-بیم.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/104911-رسانهها-شمار-قربانیان-بیم.html</guid>
+      <pubDate>Sun, 29 Nov 2026 19:47:00 GMT</pubDate>
+      <description>نفر گذشت 🔸به گزارش رسانه‌ها و به نقل از داده‌های دولتی، این بیماری همچنان با سرعتی بیشتر از تلاش‌های مهارکننده پیش می‌رود؛ به‌طوری که تاکنون 6025 مورد مرگ و 12254 مورد ابتلا در هشت استان به ثبت رسیده است. 🔸از زمان آغاز شیوع این بیماری، در 69 منطقه از مجموع 178 منطقه بهداشتی در هشت استانِ درگیر، موارد ابتلا گزارش شده است. 🔸هفدهمین موج شیوع ابولا در جمهوری دموکراتیک کنگو که در 15 مه اعلام شد، مرگبارترین مورد در تاریخ این کشور به شمار می‌رود. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104911.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104911.jpg" medium="image" />
+    </item>
     <item>
       <title>مهم‌ترین اخبار شامگاهی در</title>
       <link>https://sputnikiran.github.io/news/104910-مهمترین-اخبار-شامگاهی-در.html</link>
@@ -450,15 +459,6 @@
       <description>نوامبر 🔹لیبی از اوکراین خواستار جبران خسارت حمله به بندر بنغازی می‌شود. 🔹نخست‌وزیر ایتالیا اعلام کرد که پس از حمله به لیبی، کمک به اوکراین دشوارتر خواهد بود. 🔹نیروهای مسلح اوکراین در حمله به پل کریمه از پایانه‌های ارتباط ماهواره‌ای اسرائیلی «های‌اسکای» استفاده کردند. 🔹دست‌کم 6 مقام دولت آمریکا در تأسیسات نظامی تحت حفاظت زندگی می‌کنند. 🔹شرکت راین‌متال ممکن است از ساخت کارخانه نظامی در اوکراین منصرف شود. 🔹نتانیاهو آماده است در چارچوب توافق چرخشی، دوباره ریاست دولت اسرائیل را بر عهده بگیرد. ?</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104855.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104855.jpg" medium="image" />
-    </item>
-    <item>
-      <title>ویدیو منتشرشده از یورش ارتش اسرائیل به محوطه بیمارستان دولتی «دورا» در الخلیل در جنوب کرانه باختری</title>
-      <link>https://sputnikiran.github.io/news/104854-ویدیو-منتشرشده-از-یورش-ار.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/104854-ویدیو-منتشرشده-از-یورش-ار.html</guid>
-      <pubDate>Sat, 28 Nov 2026 19:17:00 GMT</pubDate>
-      <description>🔶وزارت بهداشت فلسطین این حمله را نقض آشکار حقوق بشردوستانه بین‌المللی و کنوانسیون‌های ژنو دانست که حفاظت از تأسیسات پزشکی، بیماران و کادر فعال در آنها را تضمین می‌کنند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104854.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104854.jpg" medium="image" />
     </item>
   </channel>
 </rss>
