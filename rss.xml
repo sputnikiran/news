@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 29 Nov 2026 18:48:37 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 19:18:38 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>مهم‌ترین اخبار شامگاهی در</title>
+      <link>https://sputnikiran.github.io/news/104910-مهمترین-اخبار-شامگاهی-در.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/104910-مهمترین-اخبار-شامگاهی-در.html</guid>
+      <pubDate>Sun, 29 Nov 2026 19:17:00 GMT</pubDate>
+      <description>نوامبر: 🔸پسکوف اظهار داشت که روسیه خواهان صلح است و پوتین برای برقراری تماس‌ها در خصوص دستیابی به توافق — از جمله با اروپایی‌ها — آمادگی دارد. 🔸تصمیم دادگاه حکمیت ورزش مبنی بر صدور مجوز برای حضور بازیکنان هاکی روسیه در مسابقات، نشان‌دهنده وجود استانداردهای دوگانه در ورزش بین‌المللی است. 🔸به گفته وزارت بهداشت آلبانی، در جریان اعتراضاتی که هم‌زمان با روز استقلال این کشور رخ داد، 61 نفر مجروح شدند. 🔸عراقچی: ایران بر گسترش همکاری میان کشورهای عضو اکو تأکید دارد 🔸دبیرکل سازمان همکاری اقتصادی اکو</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104910.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104910.jpg" medium="image" />
+    </item>
     <item>
       <title>سخنگوی کرملین: روسیه خواهان صلح است و پوتین برای برقراری تماس‌ها در خصوص دستیابی به یک راه حل — از جمله با اروپایی‌ها — آمادگی دارد</title>
       <link>https://sputnikiran.github.io/news/104909-سخنگوی-کرملین-روسیه-خواها.html</link>
@@ -450,15 +459,6 @@
       <description>🔶وزارت بهداشت فلسطین این حمله را نقض آشکار حقوق بشردوستانه بین‌المللی و کنوانسیون‌های ژنو دانست که حفاظت از تأسیسات پزشکی، بیماران و کادر فعال در آنها را تضمین می‌کنند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104854.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104854.jpg" medium="image" />
-    </item>
-    <item>
-      <title>ذخایر گاز فرانسه به پایین‌ترین سطح</title>
-      <link>https://sputnikiran.github.io/news/104853-ذخایر-گاز-فرانسه-به-پایین.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/104853-ذخایر-گاز-فرانسه-به-پایین.html</guid>
-      <pubDate>Sat, 28 Nov 2026 18:48:00 GMT</pubDate>
-      <description>سال اخیر رسید ⛽️بر اساس داده‌های «گاز اینفراستراکچر اروپا»، ذخایر گاز فرانسه به زیر 70 درصد رسیده است که دومین سطح پایین برای اواخر پاییز از سال 2011 تاکنون محسوب می‌شود. ⛽️بر اساس آخرین آمار، ذخایر آلمان نیز در سطح تاریخی پایین 53 درصد باقی مانده و بریتانیا تنها 28 درصد ذخیره دارد. ⛽️اروپا تاکنون 18 درصد از گازی را که تابستان امسال ذخیره کرده بود، مصرف کرده است و سطح ذخایر تنها 66.6 درصد است، در حالی که سال قبل 76.9 درصد بود. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104853.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104853.jpg" medium="image" />
     </item>
   </channel>
 </rss>
