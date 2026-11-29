@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:18:43 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:48:34 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>رسانه محلی: کشته شدن</title>
+      <link>https://sputnikiran.github.io/news/104875-رسانه-محلی-کشته-شدن.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/104875-رسانه-محلی-کشته-شدن.html</guid>
+      <pubDate>Sun, 29 Nov 2026 08:47:00 GMT</pubDate>
+      <description>نفر و زخمی شدن 28 نفر دیگر در پی سقوط یک اتوبوس مسافربری در یک دره در هندوراس 🚌توبوس در جاده CA-5، نزدیک شهر کومایاکوا، پس از برخورد با یک وسیله نقلیه دیگر، از مسیر خارج شده و به داخل دره سقوط کرد. تیم‌های آتش‌نشانی کومایاکوا عملیات نجات را انجام دادند و مجروحان را به بیمارستان‌های نزدیک منتقل کردند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104875.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104875.jpg" medium="image" />
+    </item>
     <item>
       <title>سخنگوی سپاه پاسداران ایران: آمریکا از ترس ایران در شاخ آفریقا پایگاه می‌زند</title>
       <link>https://sputnikiran.github.io/news/104874-سخنگوی-سپاه-پاسداران-ایرا.html</link>
@@ -450,15 +459,6 @@
       <description>میلیارد یورو بودجه بیشتر به کی‌یف «جنونی محض» است 🔸فیلیپو رهبر حزب «میهن‌پرستان» فرانسه (Les Patriotes) — که نامزد انتخابات ریاست‌جمهوری سال 2027 فرانسه نیز هست — اعلام کرد: «نه یک یورو، و نه حتی یک قطعه سلاح برای اوکراین؛ بیایید از اتحادیه اروپا خارج شویم.» او همچنین خاطرنشان کرد که فرانسه باید حدود 8,5 میلیارد یورو از این مبلغ کلی را تأمین کند. 🔸رئیس کمیسیون اروپا اورسولا فون در لاین در جریان نشست پارلمان اروپا در استراسبورگ اظهار داشت که اتحادیه اروپا از آغاز درگیری‌ها تاکنون 235 میلیارد یو</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104821.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104821.jpg" medium="image" />
-    </item>
-    <item>
-      <title>نمای چشمگیر ماه غول‌پیکر از فضا</title>
-      <link>https://sputnikiran.github.io/news/104820-نمای-چشمگیر-ماه-غولپیکر-ا.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/104820-نمای-چشمگیر-ماه-غولپیکر-ا.html</guid>
-      <pubDate>Fri, 27 Nov 2026 21:17:00 GMT</pubDate>
-      <description>🔶آنیل منون، فضانورد ناسا، از ایستگاه فضایی بین‌المللی، طلوع و غروب ماه غول‌پیکر «ماه سگ آبی» را ثبت کرد. تصاویر نشان می‌دهند که چگونه ماه کامل در حالی که ایستگاه فضایی بین‌المللی به دور زمین می‌چرخد، از بالای سیاره عبور کرده و زیر آن فرو می‌رود و دیدگاهی منحصربه‌فرد را برای فضانوردان فراهم می‌کند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104820.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104820.jpg" medium="image" />
     </item>
   </channel>
 </rss>
