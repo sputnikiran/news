@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 29 Nov 2026 11:49:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:18:38 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>پلیس آلبانی از پهپادهای حامل گاز اشک‌آور علیه معترضان استفاده کرد</title>
+      <link>https://sputnikiran.github.io/news/104887-پلیس-آلبانی-از-پهپادهای-ح.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/104887-پلیس-آلبانی-از-پهپادهای-ح.html</guid>
+      <pubDate>Sun, 29 Nov 2026 12:17:00 GMT</pubDate>
+      <description>🔸در جریان اعتراضات ضد دولتی در تیرانا، پهپادهای پلیس بر فراز جمعیت پرواز کرده و کپسول‌های گاز اشک‌آور پرتاب کردند. معترضان موفق شدند حداقل یک پهپاد را سرنگون کنند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104887.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104887.jpg" medium="image" />
+    </item>
     <item>
       <title>رسانه محلی: دستیابی به نصاب جدید تولید</title>
       <link>https://sputnikiran.github.io/news/104886-رسانه-محلی-دستیابی-به-نصا.html</link>
@@ -450,15 +459,6 @@
       <description>🔸پیش از این و در پی مذاکرات میان احزاب «لیکود» و «یاشار»، آیزنکوت اعلام کرده بود که رایزنی‌ها برای تشکیل دولت وحدت ملی با حزب لیکود به رهبری نتانیاهو به بن‌بست رسیده است. 🔸به گفته آیزنکوت، حزب لیکود از امتیازدهی در مسائل اصولی، از جمله شرط کنار گذاشتن نمایندگان احزاب ارتدکس افراطی (حریدی) از ترکیب دولت، خودداری کرده است. با این حال، او وعده داد که روند تشکیل کابینه را در هشت روز باقی‌مانده به پایان برساند. 🔸این مذاکرات در حالی جریان دارد که تلاش‌ها برای تشکیل دولت جدید اسرائیل ادامه دارد و تق</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104834.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104834.jpg" medium="image" />
-    </item>
-    <item>
-      <title>معاون وزیر خارجه روسیه: اتحادیه اروپا به دلیل سیاست‌های ضد روسی، متحمل خساراتی «بزرگ» شده است</title>
-      <link>https://sputnikiran.github.io/news/104833-معاون-وزیر-خارجه-روسیه-ات.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/104833-معاون-وزیر-خارجه-روسیه-ات.html</guid>
-      <pubDate>Sat, 28 Nov 2026 10:17:00 GMT</pubDate>
-      <description>🔸الکساندر گروشکو، معاون وزیر امور خارجه روسیه، اظهار داشت که اروپا به دلیل رویکرد کنونی خود در قبال روسیه، متحمل هزینه‌های سنگین اقتصادی و اجتماعی شده است؛ وضعیتی…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104833.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104833.jpg" medium="image" />
     </item>
   </channel>
 </rss>
