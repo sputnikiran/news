@@ -5,13 +5,40 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:48:18 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:48:34 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>دبیرکل اکو: در اجلاس سران در تهران، درباره سند چشم انداز</title>
+      <link>https://sputnikiran.github.io/news/104894-دبیرکل-اکو-در-اجلاس-سران.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/104894-دبیرکل-اکو-در-اجلاس-سران.html</guid>
+      <pubDate>Sun, 29 Nov 2026 14:47:00 GMT</pubDate>
+      <description>ساله صحبت می‌شود &amp;nbsp; 🔸اسد مجید خان، دبیرکل سازمان همکاری اقتصادی اکو در سخنانی افزود که هجدهمین اجلاس سران در روزهای پنجشنبه و جمعه در تهران&amp;nbsp;برگزار می‌شود. اجلاس سران بسیار مهم است زیرا در پس تحولات منطقه برگزار می‌شود و فرصتی خوبی برای تجدید عهد برای شکل گیری منطقه همبسته‌تر است. &amp;nbsp; 🔸در حقیقت برای منطقه ما هست که ایران علی رغم همه شرایط ویژه این اجلاس را برکزار می‌کند و این نشان دهنده علاقه ایران برای فعالیت در این مسیر است. 🔸برای ما به عنوان دبیرخانه مهم است که راهبردهای سران کش</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104894.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104894.jpg" medium="image" />
+    </item>
+    <item>
+      <title>پلیس آلبانی از پهپادهای حامل گاز اشک‌آور علیه معترضان استفاده کرد</title>
+      <link>https://sputnikiran.github.io/news/104893-پلیس-آلبانی-از-پهپادهای-ح.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/104893-پلیس-آلبانی-از-پهپادهای-ح.html</guid>
+      <pubDate>Sun, 29 Nov 2026 14:17:00 GMT</pubDate>
+      <description>🔸در جریان اعتراضات ضد دولتی در تیرانا، پهپادهای پلیس بر فراز جمعیت پرواز کرده و کپسول‌های گاز اشک‌آور پرتاب کردند. معترضان موفق شدند حداقل یک پهپاد را سرنگون کنند. 🛰 Sputnik Iran | Rubika…</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104893.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104893.jpg" medium="image" />
+    </item>
+    <item>
+      <title>منظره‌ای شگفت‌انگیز در آسمان لهستان</title>
+      <link>https://sputnikiran.github.io/news/104892-منظرهای-شگفتانگیز-در-آسما.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/104892-منظرهای-شگفتانگیز-در-آسما.html</guid>
+      <pubDate>Sun, 29 Nov 2026 14:17:00 GMT</pubDate>
+      <description>💫ساکنان کوه‌های تاترا شاهد یک پدیده طبیعی باشکوه و نادر بودند: پدیده «هاله» (Halo). این پدیده نوریِ جوّی زمانی رخ می‌دهد که نور خورشید یا ماه با بلورهای یخِ معلق در هوا برخورد می‌کند. 🔸هاله‌ها معمولاً در هوای سرد و زمانی که رطوبت هوا بالاست، دیده می‌شوند. در سرمای شدید، این بلورهای یخ گاهی به سطح زمین نزدیک‌تر می‌شوند؛ در چنین حالتی، هاله به شکل «غبار الماس» نمود پیدا می‌کند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104892.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104892.jpg" medium="image" />
+    </item>
     <item>
       <title>ارتش اسرائیل منطقه ای در شهرک «کفر تبنیت» در جنوب لبنان را مورد هدف قرار داده است – رسانه‌های لبنانی</title>
       <link>https://sputnikiran.github.io/news/104891-ارتش-اسرائیل-منطقه-ای-در.html</link>
@@ -432,33 +459,6 @@
       <description>🔸دولت لیبی قصد دارد در پی حمله‌ای به بندر بنغازی که منجر به کشته شدن دو نیروی نظامی شد، از اوکراین درخواست غرامت کند. 🔸عبدالهادی الحویج، وزیر امور خارجه در شرق لیبی، اظهار داشت که این غرامت باید…</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104841.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104841.jpg" medium="image" />
-    </item>
-    <item>
-      <title>رسانه آمریکایی: ‌تعدادی از مقامات ارشد دولت ترامپ به دلیل تهدیدات در تأسیسات نظامی حفاظت‌شده در واشینگتن اقامت دارند</title>
-      <link>https://sputnikiran.github.io/news/104840-رسانه-آمریکایی-تعدادی-از.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/104840-رسانه-آمریکایی-تعدادی-از.html</guid>
-      <pubDate>Sat, 28 Nov 2026 13:17:00 GMT</pubDate>
-      <description></description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104840.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104840.jpg" medium="image" />
-    </item>
-    <item>
-      <title>لیبی از اوکراین بابت حمله به بندر بنغازی درخواست غرامت می‌کند</title>
-      <link>https://sputnikiran.github.io/news/104839-لیبی-از-اوکراین-بابت-حمله.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/104839-لیبی-از-اوکراین-بابت-حمله.html</guid>
-      <pubDate>Sat, 28 Nov 2026 12:47:00 GMT</pubDate>
-      <description>🔸دولت لیبی قصد دارد در پی حمله‌ای به بندر بنغازی که منجر به کشته شدن دو نیروی نظامی شد، از اوکراین درخواست غرامت کند. 🔸عبدالهادی الحویج، وزیر امور خارجه در شرق لیبی، اظهار داشت که این غرامت باید هم شامل تلفات جانی و هم خسارات مادی وارده به زیرساخت‌ها باشد. 🔸مقامات لیبی پیش‌تر کی‌یف را به انجام حملاتی غیرقابل‌قبول متهم کرده و خواستار توضیحات رسمی شده بودند. 🔸ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، در ابتدا مدعی شده بود که این اقدامات با سایر کشورها هماهنگ شده است؛ اما او بعداً از این ادعا عقب‌نش</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104839.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104839.jpg" medium="image" />
-    </item>
-    <item>
-      <title>وزارت دفاع روسیه: نیروهای نظامی روسیه از آغاز عملیات ویژه نظامی روسیه در اوکراین بیش از</title>
-      <link>https://sputnikiran.github.io/news/104838-وزارت-دفاع-روسیه-نیروهای.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/104838-وزارت-دفاع-روسیه-نیروهای.html</guid>
-      <pubDate>Sat, 28 Nov 2026 12:17:00 GMT</pubDate>
-      <description>هزار پهپاد اوکراینی را سرنگون کرده‌اند 🔸در بیانیه وزارت دفاع روسبه آمده است: «در مجموع از زمان آغاز عملیات ویژه نظامی روسیه در اوکراین تاکنون، 674 فروند هواپیما، 284 فروند بالگرد و 301 هزار و 51 فروند پهپاد منهدم شده است.» 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104838.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104838.jpg" medium="image" />
     </item>
   </channel>
 </rss>
