@@ -5,13 +5,29 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:49:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:18:43 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>سخنگوی سپاه پاسداران ایران: آمریکا از ترس ایران در شاخ آفریقا پایگاه می‌زند</title>
+      <link>https://sputnikiran.github.io/news/104874-سخنگوی-سپاه-پاسداران-ایرا.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/104874-سخنگوی-سپاه-پاسداران-ایرا.html</guid>
+      <pubDate>Sun, 29 Nov 2026 08:17:00 GMT</pubDate>
+      <description>💬حسین محبی سخنگوی سپاه: امروز آمریکا پایگاه‌های خود در منطقه‌ را دیگر نمی‌تواند به‌کار بگیرد. 💬بعضی از آن‌ها تخریب شده، بعضی از آن‌ها غیرفعال شده و امروز آمریکا به دوردست‌ها رفته برای احداث پایگاه. 💬آمریکا امروز دارد در کنیا پایگاه احداث می‌کند، چون می‌داند که پایگاه‌هایش در این منطقه در تیررس ماست و نمی‌تواند دیگر از این پایگاه استفاده بکند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104874.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104874.jpg" medium="image" />
+    </item>
+    <item>
+      <title>پلیس در باره بازگشت &amp;quot;گرینچ&amp;quot; به آمریکا هشدار داد</title>
+      <link>https://sputnikiran.github.io/news/104873-پلیس-در-باره-بازگشت-quot.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/104873-پلیس-در-باره-بازگشت-quot.html</guid>
+      <pubDate>Sun, 29 Nov 2026 08:17:00 GMT</pubDate>
+      <description>😏دوربین حرارتی یک پهپاد، شخصیت &amp;quot;گرینچ&amp;quot; را در حال پریدن در نزدیکی ریل‌های یک راه‌آهن در ایالت پنسیلوانیا، در آمریکا، ثبت کرد. &amp;quot;دوست قدیمی ما دوباره برگشته و به نظر می‌رسد که مصمم است جشن‌ها را خراب کند&amp;quot;، پلیس محلی هشدار داد. 👮‍♂️اداره پلیس، یک سنت سالانه کریسمس دارد که در آن، از حضور &amp;quot;گرینچ&amp;quot; اطلاع‌رسانی می‌کند، تا از خراب شدن این ایام کریسمس جلوگیری شود. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+    </item>
     <item>
       <title>نرخ ارز، سکه و طلا تا ساعت</title>
       <link>https://sputnikiran.github.io/news/104872-نرخ-ارز،-سکه-و-طلا-تا-ساع.html</link>
@@ -443,24 +459,6 @@
       <description>🔶آنیل منون، فضانورد ناسا، از ایستگاه فضایی بین‌المللی، طلوع و غروب ماه غول‌پیکر «ماه سگ آبی» را ثبت کرد. تصاویر نشان می‌دهند که چگونه ماه کامل در حالی که ایستگاه فضایی بین‌المللی به دور زمین می‌چرخد، از بالای سیاره عبور کرده و زیر آن فرو می‌رود و دیدگاهی منحصربه‌فرد را برای فضانوردان فراهم می‌کند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104820.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104820.jpg" medium="image" />
-    </item>
-    <item>
-      <title>ربات‌های سگ‌مانند چین در برابر آتش‌سوزی‌های</title>
-      <link>https://sputnikiran.github.io/news/104819-رباتهای-سگمانند-چین-در-بر.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/104819-رباتهای-سگمانند-چین-در-بر.html</guid>
-      <pubDate>Fri, 27 Nov 2026 21:17:00 GMT</pubDate>
-      <description>درجه مقاومت می‌کنند 🤖یک لباس محافظ جدید با استاندارد هوافضا به ربات‌های چهارپای چین اجازه می‌دهد تا 10 دقیقه در دل آتش‌های سهمگین بدون آسیب کار کنند. 🚀این لباس کامپوزیتی 5 تا 6 میلی‌متری از فناوری محافظت حرارتی موشک‌های «لانگ مارچ 5» چین اقتباس شده است. با وجود گرمای سوزان، محفظه باتری ربات تنها در دمای 45 درجه سانتی‌گراد باقی ماند، در حالی که موتورهای مفاصل آن تنها به 70 درجه سانتی‌گراد رسیدند. 🤩این ربات مجهز به تصویربرداری لیزری، 5G و انتقال ویدئوی با کیفیت بالا است و می‌تواند در ساختمان‌ها</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104819.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104819.jpg" medium="image" />
-    </item>
-    <item>
-      <title>سرقت مسلحانه خشن در پرو؛ خودروی حامل جواهرات هدف گلوله قرار گرفت</title>
-      <link>https://sputnikiran.github.io/news/104818-سرقت-مسلحانه-خشن-در-پرو؛.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/104818-سرقت-مسلحانه-خشن-در-پرو؛.html</guid>
-      <pubDate>Fri, 27 Nov 2026 20:48:00 GMT</pubDate>
-      <description>🔶رسانه‌های محلی پرو گزارش دادند که سه خودروی شاسی‌بلند مسیر پل ساحلی را مسدود کردند. دست‌کم 8 فرد نقاب‌دار شیشه‌ها را شکستند، افراد و کیف‌ها را از خودرو بیرون کشیدند و سپس فرار کردند. در این حادثه دو نفر، یک مرد و یک زن، زخمی شدند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104818.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104818.jpg" medium="image" />
     </item>
   </channel>
 </rss>
