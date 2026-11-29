@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:48:24 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:18:20 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>ابراز نارضایتی مردم در رومانی از پوشاندن پرچم‌های ملی با «کیسه‌های زباله» سیاه در یک رژه نظامی</title>
+      <link>https://sputnikiran.github.io/news/104890-ابراز-نارضایتی-مردم-در-رو.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/104890-ابراز-نارضایتی-مردم-در-رو.html</guid>
+      <pubDate>Sun, 29 Nov 2026 13:17:00 GMT</pubDate>
+      <description>🔸در بخارست، در جریان تمرین رژه نظامی به مناسبت روز وحدت ملی، سربازانی در حال رژه با پرچم‌هایی که در پوشش‌های سیاه قرار داشتند، دیده شدند. 🔸فیلم این صحنه به سرعت در رسانه‌های اجتماعی پخش شد؛ برخی از کاربران این پوشش‌ها را نمادی از سوگواری برای ملت تفسیر کردند، در حالی که برخی دیگر آنها را به کیسه‌های زباله تشبیه کردند. ظاهر غیرمعمول این بنرها موجی از انتقاد را متوجه ارتش کرد. 🔸در پاسخ، وزارت دفاع رومانی توضیح داد که اینها پوشش‌های محافظ تخصصی هستند که برای محافظت از پارچه پرچم‌ها در برابر بارا</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104890.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104890.jpg" medium="image" />
+    </item>
     <item>
       <title>پاول دوروف: در اسپانیا، تلگرام مظنون به نقض مقررات عمومی حفاظت از داده‌های اتحادیه اروپا شده است</title>
       <link>https://sputnikiran.github.io/news/104889-پاول-دوروف-در-اسپانیا،-تل.html</link>
@@ -450,15 +459,6 @@
       <description>🔸این سوسک‌های جاسوس در آلمان مورد آزمایش قرار گرفته‌اند؛ این زیست‌ربات‌ها با استفاده از حشرات زنده ساخته شده‌اند. ایده توسعه آن‌ها نخستین بار در سال 2025 مطرح شد. 🔸این کاوشگرانِ شاخک‌دار می‌توانند بی‌سروصدا به باریک‌ترین شکاف‌ها، میان آوارها و دیگر نقاطی که دسترسی به آن‌ها دشوار است — و پهپادها قادر به ورود به آن‌ها نیستند — نفوذ کنند. 🔸حرکات سوسک‌های زنده توسط سیستم‌های تحریک عصبی کنترل می‌شود. تجهیزات الکترونیکی تعبیه‌شده در یک «کوله‌پشتی»، وظیفه جمع‌آوری، پردازش و انتقال داده‌ها را به‌صورت</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104837.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104837.jpg" medium="image" />
-    </item>
-    <item>
-      <title>وزارت دفاع روسیه: حملات ارتش روسیه، نیروهای دفاعی اوکراین را همچنان از بین می برد</title>
-      <link>https://sputnikiran.github.io/news/104836-وزارت-دفاع-روسیه-حملات-ار.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/104836-وزارت-دفاع-روسیه-حملات-ار.html</guid>
-      <pubDate>Sat, 28 Nov 2026 11:47:00 GMT</pubDate>
-      <description>🔸وزارت دفاع روسیه گزارش داد که یگان‌های پهپادی گروه رزمی «سنتر / مرکز» روسیه، شبکه‌ای از پناهگاه‌ها و مواضع آتش ارتش اوکراین را شناسایی و منهدم کردند. 🔸اوایل این هفته، یگان‌های…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104836.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104836.jpg" medium="image" />
     </item>
   </channel>
 </rss>
