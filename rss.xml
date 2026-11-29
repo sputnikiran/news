@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:18:40 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:48:14 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>روابط عمومی ارتش ایران: اصابت پهپاد دشمن به قایق صیادی در محدوده سیریک</title>
+      <link>https://sputnikiran.github.io/news/104867-روابط-عمومی-ارتش-ایران-اص.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/104867-روابط-عمومی-ارتش-ایران-اص.html</guid>
+      <pubDate>Sun, 29 Nov 2026 05:47:00 GMT</pubDate>
+      <description>🔸روابط عمومی ارتش: ساعت 3:30 بامداد امروز (به وقت محلی)، یک فروند پهپاد دشمن متجاوز آمریکایی به یک قایق صیادی متعلق به فردی به نام «محمود آلفته» با سه سرنشین، اصابت کرد. 🔸بر اساس این گزارش، تاکنون دو نفر از سرنشینان قایق پیدا شده و به بیمارستان سیریک انتقال یافته اند، ولی سرنوشت مالک این قایق، نامعلوم است و عملیات جستجو برای یافتن وی ادامه دارد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104867.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104867.jpg" medium="image" />
+    </item>
     <item>
       <title>پسکوف به سوالی در مورد شرکت پوتین در اجلاس گروه</title>
       <link>https://sputnikiran.github.io/news/104866-پسکوف-به-سوالی-در-مورد-شر.html</link>
@@ -452,15 +461,6 @@
       <description>🔶فرماندهی مرکزی آمریکا (سنتکام) روز جمعه اعلام کرد که کشتی تجاری «پاسیفیک آرچر» با پرچم پالائو را پس از خروج از بندرعباس و با وجود دریافت هشدارهای مکرر، از کار انداخته است. 🔶سنتکام توضیح داد که یک هواپیمای نظامی آمریکایی مهمات دقیقی شلیک کرد که به پاشنه کشتی اصابت کرد و منجر به از کار افتادن سیستم پیشرانه شد، بدون اینکه آسیبی به خدمه غیرنظامی آن وارد شود. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104812.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104812.jpg" medium="image" />
-    </item>
-    <item>
-      <title>کارشناس: پهپادها نقش تانک‌ها و بالگردها را در میدان نبرد تغییر می‌دهند</title>
-      <link>https://sputnikiran.github.io/news/104811-کارشناس-پهپادها-نقش-تانکه.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/104811-کارشناس-پهپادها-نقش-تانکه.html</guid>
-      <pubDate>Fri, 27 Nov 2026 18:17:00 GMT</pubDate>
-      <description>🔶دمیتری کوزیاکین، طراح ارشد مرکز راهکارهای یکپارچه بدون سرنشین، به اسپوتنیک گفت که سامانه‌های تسلیحاتی متعارف در آینده‌ای نزدیک به دلیل تأثیر پهپادها بر جنگ مدرن، دستخوش تحولی جدی خواهند شد. 🔶پهپادهای دید اول شخص می‌توانند برای جابه‌جایی محموله مانند بالگردهای ترابری استفاده شوند. توزیع بار میان تعداد زیادی پهپاد کوچک‌تر تضمین می‌کند که از دست رفتن یکی از آنها به از دست رفتن کل محموله منجر نشود. 🔶تانک‌های نبرد اکنون به عنوان مواضع توپ متحرک عمل می‌کنند، زیرا توسعه پهپادها تاکتیک حملات زرهی «م</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104811.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104811.jpg" medium="image" />
     </item>
   </channel>
 </rss>
