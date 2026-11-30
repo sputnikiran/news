@@ -5,7 +5,7 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:18:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:48:21 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss8.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
@@ -13,10 +13,19 @@
       <link>https://sputnikiran.github.io/news/</link>
     </image>
     <item>
+      <title>کارشناس: با هر بار از دست رفتن سامانه‌های NASAMS، گزینه‌های اوکراین برای حفاظت از خط مقدم کاهش می‌یابد</title>
+      <link>https://sputnikiran.github.io/news/104961-کارشناس-با-هر-بار-از-دست.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/104961-کارشناس-با-هر-بار-از-دست.html</guid>
+      <pubDate>Mon, 30 Nov 2026 16:48:21 GMT</pubDate>
+      <description>▫️ایوان کونوالوف، کارشناس نظامی و علوم سیاسی، در گفتگو با اسپوتنیک و در واکنش به انهدام یک سامانه پدافند هوایی NASAMS توسط روسیه در روستای پتروفسکویه (منطقه خارکوف)، اظهار داشت که ارتش اوکراین اکنون برای حفاظت از بخش دیگری از خط مقدم در برابر انواع مهمات روسیه، با دشواری‌های جدی روبرو خواهد شد. ▫️کونوالوف خاطرنشان کرد که از دست رفتن یک سامانه NASAMS دیگر، پدافند هوایی اوکراین را که پیش از این نیز به شدت آسیب دیده بود، بیش از پیش تضعیف می‌کند؛ وی افزود که جایگزین کردن تجهیزات از دست رفته می‌تواند</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104961.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104961.jpg" medium="image" />
+    </item>
+    <item>
       <title>جزئیات برنامه خاموشی‌ها در تهران</title>
       <link>https://sputnikiran.github.io/news/104960-جزئیات-برنامه-خاموشیها-در.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/104960-جزئیات-برنامه-خاموشیها-در.html</guid>
-      <pubDate>Mon, 30 Nov 2026 16:18:42 GMT</pubDate>
+      <pubDate>Mon, 30 Nov 2026 13:48:21 GMT</pubDate>
       <description>معاون بهره‌برداری و دیسپاچینگ شرکت توزیع نیروی برق تهران بزرگ: ▫️ قطعی برق ناشی از مدیریت مصرف حداکثر دو ساعت خواهد بود ▫️ شهروندان می‌توانند از طریق پیام‌رسان بله، وب‌سایت برق من و سامانه 121 از زمان خاموشی‌ها مطلع شوند. ▫️در صورتی که مشترک پس از دریافت پیام هشدار و در مهلت 15 دقیقه‌ای تعیین‌شده مصرف خود را کاهش ندهد، امکان قطع برق از راه دور وجود دارد. ▫️البته این دسته از مشترکان در صورت اصلاح الگوی مصرف، طی یک ساعت امکان وصل مجدد برق فراهم خواهد شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104960.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104960.jpg" medium="image" />
@@ -25,7 +34,7 @@
       <title>فرمانده ارتش پاکستان: پاکستان برای روابط خود با روسیه اهمیت زیادی قائل است</title>
       <link>https://sputnikiran.github.io/news/104959-فرمانده-ارتش-پاکستان-پاکس.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/104959-فرمانده-ارتش-پاکستان-پاکس.html</guid>
-      <pubDate>Mon, 30 Nov 2026 13:18:42 GMT</pubDate>
+      <pubDate>Mon, 30 Nov 2026 10:48:21 GMT</pubDate>
       <description>🔸ژنرال عاصم منیر، فرمانده ارتش پاکستان، در دیدار با سرگئی شویگو، دبیر شورای امنیت روسیه در مسکو، اظهار داشت که روابط میان پاکستان و روسیه ریشه‌هایی عمیق در تاریخ دارد. 📹 منیر گفت: «این نخستین سفر من به مسکو است و از سال 2019 در تلاش بودم تا به اینجا بیایم.» 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104959.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104959.jpg" medium="image" />
@@ -34,7 +43,7 @@
       <title>رسانه‌: اختلافات در اتحادیه اروپا بر سر طرح ایجاد “شنگن نظامی”</title>
       <link>https://sputnikiran.github.io/news/104958-رسانه-اختلافات-در-اتحادیه.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/104958-رسانه-اختلافات-در-اتحادیه.html</guid>
-      <pubDate>Mon, 30 Nov 2026 10:18:42 GMT</pubDate>
+      <pubDate>Mon, 30 Nov 2026 07:48:21 GMT</pubDate>
       <description>🔸اختلافات در اتحادیه اروپا بر سر بودجه چندساله و مسائل مربوط به حل‌وفصل اوضاع اوکراین، با دشواری‌هایی در توافق بر سر پروژه “شنگن نظامی” تشدید شده است.رسانه‌ اروپایی این خبر را به نقل از منابع گزارش می‌دهد. 🔸به گزارش این نشریه، طرف‌ها نتوانستند در مورد واگذاری اجباری تجهیزات نظامی خریداری‌شده با بودجه اتحادیه اروپا برای استفاده مشترک، به توافق برسند. 🔸اختلاف نظرها در مورد دامنه سرزمینی مکانیسم اضطراری که لغو کلیه رویه‌های صدور مجوز برای حمل و نقل نظامی را پیش‌بینی می‌کند، همچنین باقی مانده است</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104958.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104958.jpg" medium="image" />
@@ -43,7 +52,7 @@
       <title>یک مرد چینی به مناسبت تولد همسرش، دسته‌گلی شامل پول نقد به ارزش تقریبی</title>
       <link>https://sputnikiran.github.io/news/104957-یک-مرد-چینی-به-مناسبت-تول.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/104957-یک-مرد-چینی-به-مناسبت-تول.html</guid>
-      <pubDate>Mon, 30 Nov 2026 07:18:42 GMT</pubDate>
+      <pubDate>Mon, 30 Nov 2026 04:48:21 GMT</pubDate>
       <description>هزار دلار به او هدیه داد 🔸به گزارش رسانه‌های محلی، این دسته‌گل از اسکناس‌های 100 یوانی درست شده بود. 🔸این خانم که تولدش بود، در صفحه شبکه‌های اجتماعی خود نوشت: «عشق نیازی به پول ندارد، اما برای اثبات آن به پول نیاز است.» 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104957.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104957.jpg" medium="image" />
@@ -52,7 +61,7 @@
       <title>کارشناس: ناوگان آمریکا در تیررس موشک‌های نقطه‌زن ایران است/ واشنگتن با شوک ویرانگر روبه‌رو می‌شود</title>
       <link>https://sputnikiran.github.io/news/104956-کارشناس-ناوگان-آمریکا-در.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/104956-کارشناس-ناوگان-آمریکا-در.html</guid>
-      <pubDate>Mon, 30 Nov 2026 04:18:42 GMT</pubDate>
+      <pubDate>Mon, 30 Nov 2026 01:48:21 GMT</pubDate>
       <description>🔸محمدحسن سنگتراش پژوهشگر مستقل راهبردهای دفاعی در روابط بین‌الملل به اسپوتنیک گفت: از نظر نظامی و عملیاتی، ایران به‌صورت علی‌الاصول از توانمندی کامل برای درهم‌شکستن محاصره دریایی و هدف قرار دادن ناوگان آمریکا برخوردار است.‌ چنان‌که سردار سرلشکر علی عبداللهی، رئیس ستاد کل نیروهای مسلح و فرمانده قرارگاه مرکزی خاتم‌الانبیا(ص)، صراحتاً هشدار داده که در صورت تقابل، آمریکایی‌ها را تا قطب جنوب عقب خواهیم راند. 🔸وی در ادامه تصریح کرد: این توانمندی متکی بر شبکه‌ای یکپارچه از رصد لحظه‌ای ناوهای آمریکایی</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104956.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104956.jpg" medium="image" />
@@ -61,7 +70,7 @@
       <title>گزارش وزارت دفاع روسیه از تلفات سنگین اوکراین و انهدام انبارهای پهپادی در شبانه روز گذشته</title>
       <link>https://sputnikiran.github.io/news/104954-گزارش-وزارت-دفاع-روسیه-از.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/104954-گزارش-وزارت-دفاع-روسیه-از.html</guid>
-      <pubDate>Mon, 30 Nov 2026 01:18:42 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 22:48:21 GMT</pubDate>
       <description>🔸 هدف قرار گرفتن زیرساخت‌های پهپادی: نیروهای روسیه کارگاه‌های مونتاژ، تأسیسات ذخیره‌سازی و سایت‌های پرتاب پهپادهای اوکراینی را هدف قرار دادند. 🔸 برتری پدافند هوایی: سامانه‌های پدافند هوایی روسیه 386 فروند پهپاد بال‌ثابت اوکراینی را سرنگون کردند. 🔸 تلفات اوکراین: حدود 1135 نظامی اوکراینی کشته یا زخمی شدند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104954.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104954.jpg" medium="image" />
@@ -70,19 +79,10 @@
       <title>دبیر شورای عالی امنیت ملی ایران: حمله دوباره به ایران جهان را با بحران اقتصادی مواجه خواهد کرد</title>
       <link>https://sputnikiran.github.io/news/104953-دبیر-شورای-عالی-امنیت-ملی.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/104953-دبیر-شورای-عالی-امنیت-ملی.html</guid>
-      <pubDate>Sun, 29 Nov 2026 22:18:42 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 19:48:21 GMT</pubDate>
       <description>🔸محسن رصایی دبیر شورای عالی امنیت ملی ایران در پیامی اعلام نمثد که نخستین پیامدِ حملهٔ مجدد به ایران، نابودی شریان‌های حیاتی اقتصاد ایالات متحده آمریکا در منطقه است. 🔸دامنه این پیامد از بازارهای مالی و اقتصاد جهانی تا معیشت خانواده‌های آمریکایی گسترش خواهد یافت و جهان را با بزرگ‌ترین بحران اقتصادیِ قرن مواجه خواهد کرد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104953.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104953.jpg" medium="image" />
-    </item>
-    <item>
-      <title>رسانه‌: در اتحادیه اروپا موضع مادیار درباره کمک به اوکراین با رویکرد اوربان مقایسه می‌شود</title>
-      <link>https://sputnikiran.github.io/news/104952-رسانه-در-اتحادیه-اروپا-مو.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/104952-رسانه-در-اتحادیه-اروپا-مو.html</guid>
-      <pubDate>Sun, 29 Nov 2026 19:18:42 GMT</pubDate>
-      <description>🔸مقامات اروپایی موضع پیتر مادیار، نخست‌وزیر مجارستان، در مورد کمک مالی به اوکراین را با رویکرد ویکتور اوربان، نخست‌وزیر سابق، مقایسه می‌کنند. رسانه‌ آمریکایی این خبر را گزارش می‌دهد. 🔸یک دیپلمات اروپایی که نامش فاش نشده به این نشریه گفت: “چهره‌ای جدید، همان سناریو. رویکرد “بگیر یا برو” مادیار در قبال بودجه، طوری به نظر می‌رسد که انگار ویکتور اوربان هرگز نرفته است”. 🔸پیش‌تر در حالی که اتحادیه اروپا قصد داشت از بودجه جدید هفت‌ساله خود تنها 15 میلیارد یورو را به بوداپست اختصاص دهد، پیتر مادیار، </description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104952.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104952.jpg" medium="image" />
     </item>
   </channel>
 </rss>
