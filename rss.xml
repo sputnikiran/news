@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 30 Nov 2026 12:49:02 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:19:15 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>کارشناس: اروپا در پرونده اوکراین، میان هزینه‌های فزاینده و افول قدرت اثرگذاری گیر افتاده است</title>
+      <link>https://sputnikiran.github.io/news/104950-کارشناس-اروپا-در-پرونده-ا.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/104950-کارشناس-اروپا-در-پرونده-ا.html</guid>
+      <pubDate>Mon, 30 Nov 2026 13:18:00 GMT</pubDate>
+      <description>🔸هیراد مخیری استاد دانشگاه و کارشناس مسائل اوراسیا در گفت‌وگو با اسپوتنیک اظهار داشت: اروپا از ابتدای مناقشات اوکراین روی این محاسبه حساب می‌کرد که حمایت نظامی، فشار اقتصادی و محدود کردن دسترسی روسیه به منابع و فناوری غربی، به تدریج موقعیت مسکو را تضعیف می‌کند و شرایط را برای تحمیل یک نتیجه سیاسی مطلوب فراهم می‌سازد. 🔸مخیری افزود، در حوزه دیپلماسی هم اروپایی‌ها نتوانستند به یک ابتکار مستقل و مؤثر برای پایان دادن به درگیری دست پیدا کنند. اختلاف بر سر شروط مذاکرات، نوع تضمین‌های امنیتی و آینده م</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104950.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104950.jpg" medium="image" />
+    </item>
     <item>
       <title>گزارش ویدیویی اسپوتنیک: نمایشگاه دستاوردهای هوش مصنوعی در تهران افتتاح شد</title>
       <link>https://sputnikiran.github.io/news/104949-گزارش-ویدیویی-اسپوتنیک-نم.html</link>
@@ -450,15 +459,6 @@
       <description>ساله صحبت می‌شود &amp;nbsp; 🔸اسد مجید خان، دبیرکل سازمان همکاری اقتصادی اکو در سخنانی افزود که هجدهمین اجلاس سران در روزهای پنجشنبه و جمعه در تهران&amp;nbsp;برگزار می‌شود. اجلاس سران بسیار مهم است زیرا در پس تحولات منطقه برگزار می‌شود و فرصتی خوبی برای تجدید عهد برای شکل گیری منطقه همبسته‌تر است. &amp;nbsp; 🔸در حقیقت برای منطقه ما هست که ایران علی رغم همه شرایط ویژه این اجلاس را برکزار می‌کند و این نشان دهنده علاقه ایران برای فعالیت در این مسیر است. 🔸برای ما به عنوان دبیرخانه مهم است که راهبردهای سران کش</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104894.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104894.jpg" medium="image" />
-    </item>
-    <item>
-      <title>پلیس آلبانی از پهپادهای حامل گاز اشک‌آور علیه معترضان استفاده کرد</title>
-      <link>https://sputnikiran.github.io/news/104893-پلیس-آلبانی-از-پهپادهای-ح.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/104893-پلیس-آلبانی-از-پهپادهای-ح.html</guid>
-      <pubDate>Sun, 29 Nov 2026 14:17:00 GMT</pubDate>
-      <description>🔸در جریان اعتراضات ضد دولتی در تیرانا، پهپادهای پلیس بر فراز جمعیت پرواز کرده و کپسول‌های گاز اشک‌آور پرتاب کردند. معترضان موفق شدند حداقل یک پهپاد را سرنگون کنند. 🛰 Sputnik Iran | Rubika…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104893.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104893.jpg" medium="image" />
     </item>
   </channel>
 </rss>
