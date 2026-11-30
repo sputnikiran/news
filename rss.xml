@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:49:57 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:19:18 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>فرمانده ارتش پاکستان: پاکستان برای روابط خود با روسیه اهمیت زیادی قائل است</title>
+      <link>https://sputnikiran.github.io/news/104972-فرمانده-ارتش-پاکستان-پاکس.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/104972-فرمانده-ارتش-پاکستان-پاکس.html</guid>
+      <pubDate>Mon, 30 Nov 2026 20:17:00 GMT</pubDate>
+      <description>🔸ژنرال عاصم منیر، فرمانده ارتش پاکستان، در دیدار با سرگئی شویگو، دبیر شورای امنیت روسیه در مسکو، اظهار داشت که روابط میان پاکستان و روسیه ریشه‌هایی عمیق در تاریخ دارد. 📹 منیر گفت:…</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104972.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104972.jpg" medium="image" />
+    </item>
     <item>
       <title>یحیی سریع: عربستان سعودی طی</title>
       <link>https://sputnikiran.github.io/news/104971-یحیی-سریع-عربستان-سعودی-ط.html</link>
@@ -450,15 +459,6 @@
       <description>💬سرگئی لاوروف، وزیر امور خارجه روسیه، همچنین خاطرنشان کرد که کشورهای اروپایی آشکارا پیش‌بینی می‌کنند و حتی برای درگیری مسلحانه با مسکو در عرض سه تا پنج سال آینده برنامه‌ریزی می‌کنند. در عین حال، آنها روسیه را به عنوان تهدید اصلی در دکترین‌های خود قرار می‌دهند و به سرعت در حال نظامی‌سازی هستند. لاوروف بار دیگر تأکید کرد که مسکو قصد حمله به کسی را ندارد، اما به تجاوز مستقیم پاسخ خواهد داد. 🛰در سال‌های اخیر، روسیه بارها نگرانی خود را در مورد فعالیت بی‌سابقه ناتو در امتداد مرزهای غربی خود ابراز کر</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104919.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104919.jpg" medium="image" />
-    </item>
-    <item>
-      <title>پسکوف تاریخ‌های احتمالی دور جدید مذاکرات بین روسیه، اوکراین و ایالات متحده را اعلام کرد</title>
-      <link>https://sputnikiran.github.io/news/104918-پسکوف-تاریخهای-احتمالی-دو.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/104918-پسکوف-تاریخهای-احتمالی-دو.html</guid>
-      <pubDate>Mon, 30 Nov 2026 05:18:00 GMT</pubDate>
-      <description>🛰دمیتری پسکوف، دبیر مطبوعاتی ریاست جمهوری، به اسپوتنیک گفت که مسکو انتظار دارد دور جدیدی از مذاکرات سه جانبه بین روسیه، ایالات متحده و اوکراین قبل از پایان سال برگزار شود. 🛰سخنگوی کرملین تصریح کرد که هنوز هیچ توافقی در مورد جدول زمانی حاصل نشده است. 🛰دور قبلی رایزنی‌ها بین مسکو، واشنگتن و کی‌یف در 10 و 11 نوامبر در ابوظبی برگزار شد. به گفته ولادیمیر مدینسکی، رئیس هیئت روسی، طرفین توانستند به صلح نزدیک‌تر شوند، اما اکنون همه چیز به همه شرکت‌کنندگان در این فرآیند بستگی دارد. وی افزود که موضوع ا</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104918.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104918.jpg" medium="image" />
     </item>
   </channel>
 </rss>
