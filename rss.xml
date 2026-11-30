@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:48:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:18:57 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>رویدادهای خبری کلیدی جهان تا شامگاه</title>
+      <link>https://sputnikiran.github.io/news/104969-رویدادهای-خبری-کلیدی-جهان.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/104969-رویدادهای-خبری-کلیدی-جهان.html</guid>
+      <pubDate>Mon, 30 Nov 2026 19:17:00 GMT</pubDate>
+      <description>نوامبر ▫️شهباز شریف، نخست وزیر پاکستان، برای یک سفر رسمی وارد مسکو شد. ▫️پوتین با رئیس جمهور مصر گفتگوی تلفنی انجام داد. ▫️ترامپ تا زمان تشکیل دولت جدید اسرائیل، با حملات جدید به ایران مخالفت کرد. ▫️نیروهای روسی پست‌های برق تأمین‌کننده مجتمع نظامی-صنعتی اوکراین را تخریب کردند. ▫️وزارت نفت عراق گزارش‌های مربوط به خروج احتمالی عراق از اوپک را تکذیب کرد. ▫️نمایشگاهی با نمایش دستاوردهای هوش مصنوعی در تهران افتتاح شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104969.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104969.jpg" medium="image" />
+    </item>
     <item>
       <title>بغداد: برنامه ای برای خروج از اوپک نداریم</title>
       <link>https://sputnikiran.github.io/news/104968-بغداد-برنامه-ای-برای-خروج.html</link>
@@ -450,15 +459,6 @@
       <description>🔸روابط عمومی نیروی دریایی سپاه پاسداران ایران در گزارشی اعلام نمود که عصر امروز، سومین نفتکش متخلف در آب‌های ساحلی جزیره غنم، در فاصله دو کیلومتری از ساحل این جزیره، بر اثر برخورد با مین دریایی دچار انفجار شدید و آتش‌سوزی شد. 🔸این نفتکش متخلف، با وجود آگاهی از ناایمن و غیرقانونی بودن مسیر جعلی جنوبی تنگه هرمز و با اعتماد به ادعاها و وعده‌های خلاف واقع مقامات آمریکایی، در حال عبور مخفیانه از آب‌های مجاور ساحل جنوبی این تنگه، در فاصله دو کیلومتری از جزیره غنم بود که با مین دریایی برخورد کرد. این</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104916.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104916.jpg" medium="image" />
-    </item>
-    <item>
-      <title>گزارش خبرنگار اسپوتنیک در تهران از گرامیداشت روز سازمان همکاری اقتصادی (اکو) در ایران</title>
-      <link>https://sputnikiran.github.io/news/104915-گزارش-خبرنگار-اسپوتنیک-در.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/104915-گزارش-خبرنگار-اسپوتنیک-در.html</guid>
-      <pubDate>Sun, 29 Nov 2026 20:17:00 GMT</pubDate>
-      <description>🔸مراسم گرامیداشت روز سازمان همکاری اقتصادی (اکو)، عصر یکشنبه ۸ آذر ماه ۱۴۰۵ با حضور سیدعباس عراقچی وزیر امور خارجه، اسد مجید خان دبیرکل اکو و جمعی از سفرا و نمایندگان کشورهای خارجی مقیم تهران به‌ویژه سفیران کشورهای عضو این سازمان در محل باشگاه دیپلماتیک وزارت امور خارجه برگزار شد. 🔸 وزیر امور خارجه ایران در این برنامه با اشاره به موضوعات مورد بررسی در اجلاس سران اکو گفت: موضوعات بسیار متعددی در این اجلاس بررسی خواهد شد که شاید مهم‌ترین آنها دستورالعمل‌های مربوط به چشم‌انداز بلندمدت اکو باشد. ا</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104915.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104915.jpg" medium="image" />
     </item>
   </channel>
 </rss>
