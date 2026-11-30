@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:18:16 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:49:06 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>نرخ ارز، سکه و طلا تا ساعت</title>
+      <link>https://sputnikiran.github.io/news/104930-نرخ-ارز،-سکه-و-طلا-تا-ساع.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/104930-نرخ-ارز،-سکه-و-طلا-تا-ساع.html</guid>
+      <pubDate>Mon, 30 Nov 2026 07:48:00 GMT</pubDate>
+      <description>:00 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104930.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104930.jpg" medium="image" />
+    </item>
     <item>
       <title>رئیس دفتر دادستانی ویژه مبارزه با فساد اظهار داشت که مقامات کی‌یف تمایلی به مبارزه با فساد در اوکراین ندارند</title>
       <link>https://sputnikiran.github.io/news/104929-رئیس-دفتر-دادستانی-ویژه-م.html</link>
@@ -450,13 +459,6 @@
       <description>💬حسین محبی سخنگوی سپاه: امروز آمریکا پایگاه‌های خود در منطقه‌ را دیگر نمی‌تواند به‌کار بگیرد. 💬بعضی از آن‌ها تخریب شده، بعضی از آن‌ها غیرفعال شده و امروز آمریکا به دوردست‌ها رفته برای احداث پایگاه. 💬آمریکا امروز دارد در کنیا پایگاه احداث می‌کند، چون می‌داند که پایگاه‌هایش در این منطقه در تیررس ماست و نمی‌تواند دیگر از این پایگاه استفاده بکند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104874.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104874.jpg" medium="image" />
-    </item>
-    <item>
-      <title>پلیس در باره بازگشت &amp;quot;گرینچ&amp;quot; به آمریکا هشدار داد</title>
-      <link>https://sputnikiran.github.io/news/104873-پلیس-در-باره-بازگشت-quot.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/104873-پلیس-در-باره-بازگشت-quot.html</guid>
-      <pubDate>Sun, 29 Nov 2026 08:17:00 GMT</pubDate>
-      <description>😏دوربین حرارتی یک پهپاد، شخصیت &amp;quot;گرینچ&amp;quot; را در حال پریدن در نزدیکی ریل‌های یک راه‌آهن در ایالت پنسیلوانیا، در آمریکا، ثبت کرد. &amp;quot;دوست قدیمی ما دوباره برگشته و به نظر می‌رسد که مصمم است جشن‌ها را خراب کند&amp;quot;، پلیس محلی هشدار داد. 👮‍♂️اداره پلیس، یک سنت سالانه کریسمس دارد که در آن، از حضور &amp;quot;گرینچ&amp;quot; اطلاع‌رسانی می‌کند، تا از خراب شدن این ایام کریسمس جلوگیری شود. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
     </item>
   </channel>
 </rss>
