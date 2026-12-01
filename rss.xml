@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:48:35 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:18:39 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>تحلیل اسپوتنیک: ایران و آمریکا از چه اصولی برای جنگ پهپادی استفاده می‌کنند؟</title>
+      <link>https://sputnikiran.github.io/news/105012-تحلیل-اسپوتنیک-ایران-و-آم.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105012-تحلیل-اسپوتنیک-ایران-و-آم.html</guid>
+      <pubDate>Tue, 01 Dec 2026 13:17:00 GMT</pubDate>
+      <description></description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105012.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105012.jpg" medium="image" />
+    </item>
     <item>
       <title>پوتین: روسیه جزو معدود کشورهایی است که یک ارز دیجیتال ملی منتشر کرده است، که این یک دستاورد قابل توجه است</title>
       <link>https://sputnikiran.github.io/news/105011-پوتین-روسیه-جزو-معدود-کشو.html</link>
@@ -448,15 +457,6 @@
       <description>🔸اختلافات در اتحادیه اروپا بر سر بودجه چندساله و مسائل مربوط به حل‌وفصل اوضاع اوکراین، با دشواری‌هایی در توافق بر سر پروژه “شنگن نظامی” تشدید شده است.رسانه‌ اروپایی این خبر را به نقل از منابع گزارش می‌دهد. 🔸به گزارش این نشریه، طرف‌ها نتوانستند در مورد واگذاری اجباری تجهیزات نظامی خریداری‌شده با بودجه اتحادیه اروپا برای استفاده مشترک، به توافق برسند. 🔸اختلاف نظرها در مورد دامنه سرزمینی مکانیسم اضطراری که لغو کلیه رویه‌های صدور مجوز برای حمل و نقل نظامی را پیش‌بینی می‌کند، همچنین باقی مانده است</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104958.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104958.jpg" medium="image" />
-    </item>
-    <item>
-      <title>یک مرد چینی به مناسبت تولد همسرش، دسته‌گلی شامل پول نقد به ارزش تقریبی</title>
-      <link>https://sputnikiran.github.io/news/104957-یک-مرد-چینی-به-مناسبت-تول.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/104957-یک-مرد-چینی-به-مناسبت-تول.html</guid>
-      <pubDate>Mon, 30 Nov 2026 15:18:00 GMT</pubDate>
-      <description>هزار دلار به او هدیه داد 🔸به گزارش رسانه‌های محلی، این دسته‌گل از اسکناس‌های 100 یوانی درست شده بود. 🔸این خانم که تولدش بود، در صفحه شبکه‌های اجتماعی خود نوشت: «عشق نیازی به پول ندارد، اما برای اثبات آن به پول نیاز است.» 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104957.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104957.jpg" medium="image" />
     </item>
   </channel>
 </rss>
