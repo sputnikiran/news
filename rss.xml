@@ -5,13 +5,40 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:48:57 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:18:26 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>وزارت دفاع روسیه از حملاتی علیه تأسیسات صنعتی و همچنین زیرساخت‌های انرژی و حمل‌ونقل در اوکراین خبر داد</title>
+      <link>https://sputnikiran.github.io/news/105021-وزارت-دفاع-روسیه-از-حملات.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105021-وزارت-دفاع-روسیه-از-حملات.html</guid>
+      <pubDate>Tue, 01 Dec 2026 15:17:00 GMT</pubDate>
+      <description>📍اهداف این حملات عبارت بودند از: ⚡️ کارخانه شیمیایی «آزوت» (Azot) در شهر چرکاسی که اجزای مورد استفاده در تولید پیشرانه‌ها و مواد منفجره را تولید می‌کند. ⚡️ زیرساخت‌های انرژی و برق، شامل: ▫️یک پست برق در شهرک «نووی پتریوتسی» (Novi Petrivtsi) در استان کی‌یف. ▫️پست برق «نیوکی» (Nyvky) و نیروگاه تولید همزمان برق و حرارت شماره 6 در شهر کی‌یف. ▫️یک پست برق در شهر وینیتسیا. ⚡️ بخشی از یک پل جاده‌ای و ریلی بر روی رودخانه دنیپر در نزدیکی چرکاسی که برای انتقال نیروها و تدارکات نظامی به منطقه دونباس مورد </description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105021.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105021.jpg" medium="image" />
+    </item>
+    <item>
+      <title>قالیباف: اگر آمریکا هفت شرط ما را نپذیرد، ما در وضعیت «نه جنگ و نه صلح» باقی نخواهیم ماند</title>
+      <link>https://sputnikiran.github.io/news/105020-قالیباف-اگر-آمریکا-هفت-شر.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105020-قالیباف-اگر-آمریکا-هفت-شر.html</guid>
+      <pubDate>Tue, 01 Dec 2026 15:17:00 GMT</pubDate>
+      <description>▫️محمدباقر قالیباف، رئیس مجلس شورای اسلامی، در یک نشست خبری افزود: برای مقابله با تحریم‌ها، دشمن باید بداند که اگر ایران نتواند نفت خود را بفروشد، هیچ‌کس دیگری هم نخواهد توانست نفت بفروشد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105020.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105020.jpg" medium="image" />
+    </item>
+    <item>
+      <title>قالیباف: شهید لاریجانی در جنگ</title>
+      <link>https://sputnikiran.github.io/news/105019-قالیباف-شهید-لاریجانی-در.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105019-قالیباف-شهید-لاریجانی-در.html</guid>
+      <pubDate>Tue, 01 Dec 2026 15:17:00 GMT</pubDate>
+      <description>روزه و 40 روزه خوش درخشید رئیس مجلس شورای اسلامی در نشست خبری روز مجلس: ▫️امروز در این روز لازم می‌دانم یاد کنم از همه خدمتگزارانی که در مسیر اعتلای کشور انجام مسئولیت می‌کنند و مسئولیت ملی را از جان و آبروی خودشان مایه می‌گذارند. ▫️در رأس این شهدای عزیز نماینده، باید یاد کنم از شهید دکتر علی لاریجانی، دبیر محترم شورای امنیت ملی و رئیس مجلس در 3 دوره گذشته مجلس شورای اسلامی . شخصیتی که در عرصه‌های مختلف چه در عرصه علمی و چه در عرصه امنیتی و سیاسی نقش‌آفرینی کرد، به‌ویژه در جنگ 40 روزه. ▫️بنده از</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105019.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105019.jpg" medium="image" />
+    </item>
     <item>
       <title>نخست وزیر پاکستان از پوتین برای بازدید از این کشور دعوت کرد</title>
       <link>https://sputnikiran.github.io/news/105018-نخست-وزیر-پاکستان-از-پوتی.html</link>
@@ -430,33 +457,6 @@
       <description>نوامبر ▫️شهباز شریف، نخست وزیر پاکستان، برای یک سفر رسمی وارد مسکو شد. ▫️پوتین با رئیس جمهور مصر گفتگوی تلفنی انجام داد. ▫️ترامپ تا زمان تشکیل دولت جدید اسرائیل، با حملات جدید به ایران مخالفت کرد. ▫️نیروهای روسی پست‌های برق تأمین‌کننده مجتمع نظامی-صنعتی اوکراین را تخریب کردند. ▫️وزارت نفت عراق گزارش‌های مربوط به خروج احتمالی عراق از اوپک را تکذیب کرد. ▫️نمایشگاهی با نمایش دستاوردهای هوش مصنوعی در تهران افتتاح شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104969.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104969.jpg" medium="image" />
-    </item>
-    <item>
-      <title>بغداد: برنامه ای برای خروج از اوپک نداریم</title>
-      <link>https://sputnikiran.github.io/news/104968-بغداد-برنامه-ای-برای-خروج.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/104968-بغداد-برنامه-ای-برای-خروج.html</guid>
-      <pubDate>Mon, 30 Nov 2026 18:47:00 GMT</pubDate>
-      <description>▫️وزارت نفت عراق اعلام کرد که این کشور قصدی برای خروج از اوپک ندارد. این وزارتخانه همچنین گزارش‌های مربوط به اختلاف نظرهای ادعایی بغداد با عربستان سعودی در این مورد را تکذیب کرد. ▫️رسانه های غربی پیش از این گزارش داده بودند که عراق به دلیل اختلاف نظر با عربستان سعودی در مورد اصلاح ظرفیت تولید، در حال بررسی تعلیق عضویت خود در اوپک یا خروج کامل از آن است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104968.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104968.jpg" medium="image" />
-    </item>
-    <item>
-      <title>حملات روسیه به مرکز لجستیک، پست برق و کشتی باری اوکراین</title>
-      <link>https://sputnikiran.github.io/news/104967-حملات-روسیه-به-مرکز-لجستی.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/104967-حملات-روسیه-به-مرکز-لجستی.html</guid>
-      <pubDate>Mon, 30 Nov 2026 18:47:00 GMT</pubDate>
-      <description>▫️وزارت دفاع روسیه اعلام کرد که این حملات به یک ترمینال لجستیکی نوا پشتا در سومی، جایی که تدارکات دو منظوره برای نیروهای اوکراینی ذخیره شده بود، اصابت کرد. ▫️یک پست برق 110 کیلوولت در ولنا ترشکوفکا، منطقه پولتاوا، که برق شرکت‌های صنایع دفاعی اوکراین را تأمین می‌کرد، نیز مورد اصابت قرار گرفت. ▫️در دریای سیاه، جنوب غربی اودسا، پهپادهای روسی به یک کشتی باری خشک که به گفته این وزارتخانه در حال تحویل تدارکات نظامی به اوکراین بود، حمله کردند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104967.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104967.jpg" medium="image" />
-    </item>
-    <item>
-      <title>معاون دبیرکل سازمان ملل متحد در امور سیاسی: از خانواده‌های غزه نمی‌توان انتظار داشت که زمستان دیگری را در چادرهای پاره تحمل کنند</title>
-      <link>https://sputnikiran.github.io/news/104966-معاون-دبیرکل-سازمان-ملل-م.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/104966-معاون-دبیرکل-سازمان-ملل-م.html</guid>
-      <pubDate>Mon, 30 Nov 2026 18:18:00 GMT</pubDate>
-      <description>▫️وضعیت در نوار غزه وخیم است و اسرائیل دو سوم خاک آن را کنترل می‌کند. ▫️غزه بخش جدایی‌ناپذیری از کشور فلسطین است و باید همینطور باقی بماند. ▫️اسرائیل باید از فلسطینیان در کرانه باختری در برابر خشونت و ارعاب محافظت کند. ▫️کمک‌ها نباید به هیچ بهانه‌ای مسدود شوند و بیمارستان‌های غزه باید محافظت شوند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104966.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104966.jpg" medium="image" />
     </item>
   </channel>
 </rss>
