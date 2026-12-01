@@ -5,13 +5,20 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:48:31 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:18:31 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>لاوروف: هند به پروژه‌های مشترک با روسیه در قطب شمال و خاور دور علاقه‌مند است</title>
+      <link>https://sputnikiran.github.io/news/104998-لاوروف-هند-به-پروژههای-مش.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/104998-لاوروف-هند-به-پروژههای-مش.html</guid>
+      <pubDate>Tue, 01 Dec 2026 09:17:00 GMT</pubDate>
+      <description>💬سرگئی لاوروف، وزیر امور خارجه روسیه گفت که شرکت‌های هندی به انجام پروژه‌های مشترک با روسیه در قطب شمال و خاور دور علاقه‌مند هستند. 💬به گفته لاوروف، روسیه از عزم شرکای هندی برای تعمیق تعامل در حوزه فناوری‌های پیشرفته و همکاری‌های صنعتی استقبال می‌کند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+    </item>
     <item>
       <title>رویدادهای مهم جهان تا ظهر</title>
       <link>https://sputnikiran.github.io/news/104997-رویدادهای-مهم-جهان-تا-ظهر.html</link>
@@ -450,15 +457,6 @@
       <description>🔶تیم ملی هندبال بانوان ایران در مرحله یک چهارم نهایی بیست و یکمین دوره مسابقات قهرمانی زنان آسیا امروز دوشنبه به مصاف قزاقستان، میزبان مسابقات رفت و با نتیجه 39 بر 37 در وقت اضافه نخست به پیروزی رسید. 🔶نتیجه این دیدار در وقت قانونی 28 - 28 مساوی شده بود و تیم ایران در وقت اضافه نخست 11 بر 9 برنده شد تا ضمن صعود به مرحله نیمه‌نهایی، جواز حضور در مسابقات قهرمانی جهان را نیز کسب کرده باشد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104944.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104944.jpg" medium="image" />
-    </item>
-    <item>
-      <title>در سیرک بیشکک قرقیزستان، یک گاومیش به سمت تماشاگران دوید</title>
-      <link>https://sputnikiran.github.io/news/104943-در-سیرک-بیشکک-قرقیزستان،.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/104943-در-سیرک-بیشکک-قرقیزستان،.html</guid>
-      <pubDate>Mon, 30 Nov 2026 10:47:00 GMT</pubDate>
-      <description>🐃کارکنان به سرعت حیوان را به صحنه بازگرداندند. مقامات سیرک گمان کردند که گاومیش ممکن است در طول اجرا از چیزی ترسیده باشد. هیچ کس آسیب ندید. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104943.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/104943.jpg" medium="image" />
     </item>
   </channel>
 </rss>
