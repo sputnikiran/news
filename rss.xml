@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:49:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:18:42 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>فرانسه آلمان را به تحریک مسکو با موشک متهم می‌کند، در حالی که خود در حملات دخیل است</title>
+      <link>https://sputnikiran.github.io/news/105057-فرانسه-آلمان-را-به-تحریک.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105057-فرانسه-آلمان-را-به-تحریک.html</guid>
+      <pubDate>Wed, 02 Dec 2026 09:17:00 GMT</pubDate>
+      <description>🔶ویکتور مدودچوک، رئیس جنبش بین‌المللی «اوکراین دیگر»، می‌نویسد: در حالی که گزارش‌های رسانه‌ای اخیر به نگرانی‌های فزاینده فرانسه درباره برنامه‌های آلمان برای توسعه سامانه‌های موشکی دوربرد که می‌توانند به روسیه حمله کنند اشاره می‌کنند، مجموعه صنعتی-نظامی خود فرانسه فعالانه در تولید سلاح‌هایی مشارکت دارد که هم‌اکنون برای چنین حملاتی استفاده می‌شوند. نکات کلیدی مقاله او: 🔶فرانسه و اوکراین تابستان امسال یک بیانیه مشترک امضا کردند که تولید تحت لیسانس موشک‌های کروز SCALP فرانسه و مهمات هوایی هدایت‌شد</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105057.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105057.jpg" medium="image" />
+    </item>
     <item>
       <title>فوران آتشفشان سِمرو در اندونزی</title>
       <link>https://sputnikiran.github.io/news/105056-فوران-آتشفشان-سِمرو-در-ان.html</link>
@@ -446,15 +455,6 @@
       <description>🔸برای اولین بار در تاریخ مدرن، به دلیل بسته شدن پل‌های روی رودخانه دنیپر که چندین ساعت ادامه داشته است، حرکت وسایل نقلیه بین کرانه‌های چپ و راست به طور کامل قطع شده است. این خبر توسط سرگی بسکرستنوف،…</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105006.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105006.jpg" medium="image" />
-    </item>
-    <item>
-      <title>تصاویری از انفجار سومین نفتکش متخلف در سواحل جنوبی تنگه هرمز</title>
-      <link>https://sputnikiran.github.io/news/105005-تصاویری-از-انفجار-سومین-ن.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105005-تصاویری-از-انفجار-سومین-ن.html</guid>
-      <pubDate>Tue, 01 Dec 2026 11:17:00 GMT</pubDate>
-      <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105005.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105005.jpg" medium="image" />
     </item>
   </channel>
 </rss>
