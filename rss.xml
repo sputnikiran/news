@@ -5,13 +5,31 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 02 Dec 2026 18:48:56 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 19:18:51 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>ایران: کشورهای خلیج فارس در محاصره دریایی با آمریکا همکاری نکنند</title>
+      <link>https://sputnikiran.github.io/news/105102-ایران-کشورهای-خلیج-فارس-د.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105102-ایران-کشورهای-خلیج-فارس-د.html</guid>
+      <pubDate>Wed, 02 Dec 2026 19:17:00 GMT</pubDate>
+      <description>بیانیه وزارت خارجه ایران: ▫️ایران هرگونه محاصره دریایی، مسدودسازی بنادر یا ممانعت از صادرات نفت را تعرض آشکار به حاکمیت ملی می‌داند. ▫️رژیم آمریکا با اعمال زور، تحریم و محاصره، بند 4 ماده 2 منشور ملل متحد و حقوق ملت ایران را نقض کرده است. ▫️این اقدامات خصمانه، مطابق قطعنامه 3314 مجمع عمومی، مصداق عمل تجاوزکارانه است و مقابله با آن طبق ماده 51 منشور، حق ذاتی ایران محسوب می‌شود. ▫️ممنوعیت توسل به زور قاعده آمره است. همه کشورها، به‌ویژه کشورهای ساحلی خلیج فارس، موظفند نقض این قاعده توسط آمریکا را م</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105102.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105102.jpg" medium="image" />
+    </item>
+    <item>
+      <title>فرانسه و بریتانیا قصد دارند روسیه را منزوی کرده و کریمه و کالینینگراد را تصرف کنند</title>
+      <link>https://sputnikiran.github.io/news/105101-فرانسه-و-بریتانیا-قصد-دار.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105101-فرانسه-و-بریتانیا-قصد-دار.html</guid>
+      <pubDate>Wed, 02 Dec 2026 19:17:00 GMT</pubDate>
+      <description>▫️رسانه‌های غربی، از جمله نشریات آلمانی، فرانسوی و لهستانی، شروع به توزیع گزارشی حاوی متن کامل مکالمه تلفنی بین رهبران بریتانیای کبیر و فرانسه کرده‌اند که گفته می‌شود در 16…</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105101.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105101.jpg" medium="image" />
+    </item>
     <item>
       <title>ماکرون و برنهام خواهان ادامه درگیری اوکراین تا سال</title>
       <link>https://sputnikiran.github.io/news/105100-ماکرون-و-برنهام-خواهان-اد.html</link>
@@ -435,24 +453,6 @@
       <description>🔶وزارت دفاع روسیه اعلام کرد که نیروهای روسی در طول شب حملاتی را به تأسیسات سوخت، حمل‌ونقل، ارتباطات و لجستیک که از مجتمع نظامی-صنعتی اوکراین پشتیبانی می‌کنند، انجام دادند. اهداف این حملات عبارت بودند از: 👉یک کشتی باری حامل کالاهای دوکاربره برای ارتش اوکراین در دریای سیاه در جنوب غربی اودسا. 👉یک مرکز توزیع گاز در استان پولتاوا که صنایع دفاعی اوکراین را تأمین می‌کرد. 👉مراکز لجستیکی در اودسا و استان چرنیگوف که محموله‌های نظامی نیروهای اوکراینی را ذخیره می‌کردند. 👉یک لوکوموتیو راه‌آهن که قطاری </description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105045.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105045.jpg" medium="image" />
-    </item>
-    <item>
-      <title>انصارالله یگان‌های خود را به مرز عربستان منتقل می‌کند</title>
-      <link>https://sputnikiran.github.io/news/105044-انصارالله-یگانهای-خود-را.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105044-انصارالله-یگانهای-خود-را.html</guid>
-      <pubDate>Wed, 02 Dec 2026 05:48:00 GMT</pubDate>
-      <description>🔶یک منبع در جنبش انصارالله یمن به اسپوتنیک گفت که این جنبش در حال انتقال یگان‌های رزمی کوچک به مرز عربستان سعودی برای انجام حملات سریع است. 🔶این منبع اعلام کرد: «جنبش، یگان‌های ویژه‌ای را که به گروه‌های کوچک تقسیم شده‌اند، به مناطقی از استان صعده که با استان‌های جنوب غربی عربستان یعنی نجران، جیزان و عسیر هم‌مرز هستند، منتقل کرده است. هدف از این جابه‌جایی، انجام حملات سریع و سازماندهی کمین علیه پست‌های دیده‌بانی، گشت‌ها و پادگان‌های سعودی است.» 🔶این نیروهای ویژه شامل پیاده‌نظام نخبه، توپخانه، </description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105044.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105044.jpg" medium="image" />
-    </item>
-    <item>
-      <title>رسانه: پدافند آمریکا پهپاد ایرانی در کویت را شناسایی نکرد</title>
-      <link>https://sputnikiran.github.io/news/105043-رسانه-پدافند-آمریکا-پهپاد.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105043-رسانه-پدافند-آمریکا-پهپاد.html</guid>
-      <pubDate>Wed, 02 Dec 2026 05:48:00 GMT</pubDate>
-      <description></description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105043.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105043.jpg" medium="image" />
     </item>
   </channel>
 </rss>
