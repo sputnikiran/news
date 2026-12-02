@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 02 Dec 2026 15:48:43 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:18:41 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>تحلیلگر: ایران با پهپادهای جت‌موتور، معادلات پدافندی آمریکا را به چالش می‌کشد</title>
+      <link>https://sputnikiran.github.io/news/105088-تحلیلگر-ایران-با-پهپادهای.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105088-تحلیلگر-ایران-با-پهپادهای.html</guid>
+      <pubDate>Wed, 02 Dec 2026 16:18:00 GMT</pubDate>
+      <description>▫️محسن مه آبادی زاده، دانش پژوه دکترای حکمرانی و تحلیلگر دفاعی و امنیتی در گفت‌وگو با اسپوتنیک اظهار داشت: فرصت بدست آمده در زمان آتش بس و قطع درگیری ،شرایط مساعدی برای تجدید قوا و انجام اصلاحات و تغییرات در سیاستها ، تاکتیکها و تجهیزات ایجاد می‌کند. ▫️وی در ادامه گفت: هدف قرار دادن اهداف مشخصی در کشورهای حاشیه خلیج فارس از منافع ایالات متحده به وسیله تسلیحات جدید نه صرفا طراحی و تولید جدید، بلکه به عنوان سورپرایز در استفاده از مدلهای دیگری از امکانات ایران در آفند و پدافند ، در همین راستا بود .</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105088.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105088.jpg" medium="image" />
+    </item>
     <item>
       <title>یک فوتی و</title>
       <link>https://sputnikiran.github.io/news/105087-یک-فوتی-و.html</link>
@@ -444,15 +453,6 @@
       <description>یان گاگین، کارشناس نظامی، به اسپوتنیک گفت: «پس از اینکه موجودی موشک های پاتریوت اوکراین به طور کامل تمام شود، این کشور مجبور خواهد بود به سلاح‌های ارائه شده توسط کشورهای اروپایی متکی باشد که نسبت به سامانه‌های پاتریوت، اثربخشی کمتری دارند. این امر به نوبه خود، به نیروهای هوافضای روسیه و سامانه‌های هوایی بدون سرنشین فرصت‌های بیشتری برای انجام حملات می‌دهد.» ▫️گاگین تأکید کرد که رهگیرهای موجود «فقط برای چند روز نبرد یا شاید حتی چند ساعت» دوام خواهند آورد. ▫️این کارشناس با اشاره به گزارش‌های رسانه‌</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105034.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105034.jpg" medium="image" />
-    </item>
-    <item>
-      <title>پوتین و شریف پس از مذاکرات روسیه و پاکستان، بیانیه مشترکی صادر کردند</title>
-      <link>https://sputnikiran.github.io/news/105033-پوتین-و-شریف-پس-از-مذاکرا.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105033-پوتین-و-شریف-پس-از-مذاکرا.html</guid>
-      <pubDate>Tue, 01 Dec 2026 17:48:00 GMT</pubDate>
-      <description>نکات برجسته در این بیانیه: ▫️طرفین توافق کردند که برای افزایش گردش مالی تجاری و تسهیل حل مسائل مربوط به پرداخت‌ها تلاش کنند؛ ▫️پوتین و نخست وزیر پاکستان توافق کردند که کار بر روی مسائل مربوط به رژیم تسهیلی صدور ویزا برای سفرهای کوتاه مدت متقابل را آغاز کنند؛ ▫️روسیه و پاکستان حمایت خود را از حل و فصل بر اساس قطعنامه‌های سازمان ملل که منجر به ایجاد کشور مستقل فلسطین شود، ابراز کردند؛ ▫️مسکو از تلاش پاکستان برای برقراری صلح در خاورمیانه، از جمله نقش آن در گفتگوی بین ایالات متحده و ایران، بسیار قدر</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105033.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105033.jpg" medium="image" />
     </item>
   </channel>
 </rss>
