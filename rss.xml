@@ -5,13 +5,31 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:48:36 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 17:18:38 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>باران‌های شدید و سیل در عربستان سعودی</title>
+      <link>https://sputnikiran.github.io/news/105093-بارانهای-شدید-و-سیل-در-عر.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105093-بارانهای-شدید-و-سیل-در-عر.html</guid>
+      <pubDate>Wed, 02 Dec 2026 17:17:00 GMT</pubDate>
+      <description>▫️این باران ها باعث ایجاد جریان‌های سیلابی قدرتمندی شده است که خودروها را در خیابان‌های مدینه با خود می‌برد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105093.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105093.jpg" medium="image" />
+    </item>
+    <item>
+      <title>مرکز پایتخت اوکراین در دود فرو رفته است</title>
+      <link>https://sputnikiran.github.io/news/105092-مرکز-پایتخت-اوکراین-در-دو.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105092-مرکز-پایتخت-اوکراین-در-دو.html</guid>
+      <pubDate>Wed, 02 Dec 2026 17:17:00 GMT</pubDate>
+      <description>▫️رسانه‌های محلی گزارش می‌دهند که پس از انفجارها و آتش‌سوزی‌های متعدد، مرکز شهر کی یف در دود فرو رفته است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105092.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105092.jpg" medium="image" />
+    </item>
     <item>
       <title>پوتین: عضویت همزمان در اتحادیه اروپا و اتحادیه اقتصادی اوراسیا با هم سازگار نیستند</title>
       <link>https://sputnikiran.github.io/news/105091-پوتین-عضویت-همزمان-در-اتح.html</link>
@@ -435,24 +453,6 @@
       <description>▫️پرندگان با هماهنگی حرکت می‌کردند، نقش های عجیبی در آسمان ایجاد می‌کردند و دائماً شکل دسته خود را تغییر می‌دادند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105038.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105038.jpg" medium="image" />
-    </item>
-    <item>
-      <title>خلبان از داخل کابین خود در هواپیما از یک رعد و برق نادر ویدئو گرفت</title>
-      <link>https://sputnikiran.github.io/news/105037-خلبان-از-داخل-کابین-خود-د.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105037-خلبان-از-داخل-کابین-خود-د.html</guid>
-      <pubDate>Tue, 01 Dec 2026 19:47:00 GMT</pubDate>
-      <description>▫️این ویدئو، تخلیه الکتریکی معروف به جت آبی را ثبت کرده است. این رعد و برق از بالای یک ابر رعد و برق تا استراتوسفر امتداد می‌یابد، می‌تواند به ارتفاع 50 کیلومتر برسد و کمتر از یک ثانیه طول می‌کشد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105037.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105037.jpg" medium="image" />
-    </item>
-    <item>
-      <title>اخبار مهم جهان تا شبانگاه اول دسامبر</title>
-      <link>https://sputnikiran.github.io/news/105036-اخبار-مهم-جهان-تا-شبانگاه.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105036-اخبار-مهم-جهان-تا-شبانگاه.html</guid>
-      <pubDate>Tue, 01 Dec 2026 19:17:00 GMT</pubDate>
-      <description>▫️ولادیمیر پوتین، رئیس جمهور روسیه و شهباز شریف، نخست وزیر پاکستان، پس از مذاکرات در مسکو، بیانیه مشترکی صادر کردند. ▫️ پسکوف: اروپا هنوز کسی را برای مذاکره به روسیه پیشنهاد نکرده است. ▫️ترامپ می‌گوید ایالات متحده آمریکا در حال آزمایش سلاح در فضا است. ▫️راهپیمایی موتورسیکلت سواران در بیروت: تجمع گسترده ضد دولتی. ▫️کارشناس: چین و کره شمالی همزمان با نزدیک شدن به نشست گروه 20، اوضاع شبه جزیره کره را رصد می‌کنند. ▫️قالیباف: اگر آمریکا هفت شرط ما را نپذیرد، ما در وضعیت «نه جنگ و نه صلح» باقی نخواهیم</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105036.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105036.jpg" medium="image" />
     </item>
   </channel>
 </rss>
