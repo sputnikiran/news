@@ -5,13 +5,40 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:18:28 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:49:26 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>فوران آتشفشان سِمرو در اندونزی</title>
+      <link>https://sputnikiran.github.io/news/105056-فوران-آتشفشان-سِمرو-در-ان.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105056-فوران-آتشفشان-سِمرو-در-ان.html</guid>
+      <pubDate>Wed, 02 Dec 2026 08:48:00 GMT</pubDate>
+      <description>🔹در اندونزی سه فوران آتشفشان سِمرو رخ داد. 🔹بر اساس بیانیه مرکز آتشفشان‌شناسی و کاهش پیامدهای بلایای زمین‌شناسی این کشور آسیایی، خاکستر تا ارتفاع 4.6 کیلومتری بالا رفت. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105056.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105056.jpg" medium="image" />
+    </item>
+    <item>
+      <title>مهمترین رویدادهای جهان تا ظهر</title>
+      <link>https://sputnikiran.github.io/news/105055-مهمترین-رویدادهای-جهان-تا.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105055-مهمترین-رویدادهای-جهان-تا.html</guid>
+      <pubDate>Wed, 02 Dec 2026 08:48:00 GMT</pubDate>
+      <description>دسامبر 🔹رسانه‌ها: پدافند هوایی آمریکا پهپاد ایرانی را در کویت شناسایی نکرد. 🔹نیروهای روسیه به زیرساخت‌های نظامی-صنعتی و لجستیکی اوکراین حمله کردند. 🔹رسانه‌ها: جنسن هوانگ، مدیرعامل انودیا، تحت سوگند اعتراف کرد که بخشی از تراشه‌های هوش مصنوعی این شرکت برخلاف محدودیت‌های صادراتی آمریکا به چین منتقل شده است. 🔹ارتش اسرائیل از آغاز عملیاتی علیه شش پایگاه شهرک‌نشین در کرانه باختری رود اردن خبر داد. 🔹مارکو روبیو، رئیس وزارت امور خارجه آمریکا، اعلام کرد که واشنگتن از حملات نیروهای مسلح اوکراین به اه</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105055.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105055.jpg" medium="image" />
+    </item>
+    <item>
+      <title>انفجار دو نفتکش در شمال خصب و شرق تنگه هرمز</title>
+      <link>https://sputnikiran.github.io/news/105054-انفجار-دو-نفتکش-در-شمال-خ.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105054-انفجار-دو-نفتکش-در-شمال-خ.html</guid>
+      <pubDate>Wed, 02 Dec 2026 08:48:00 GMT</pubDate>
+      <description>🔶روابط عمومی نیروی دریایی سپاه پاسداران اعلام کرد که بر اساس گزارش‌های عملیاتی دریافتی، شب گذشته دو فروند نفتکش متخلف در آب‌های تنگه هرمز بر اثر برخورد با مین‌های دریایی دچار انفجار و آتش‌سوزی شدید شدند. 🔶یکی از این نفتکش‌ها در آب‌های مجاور و در فاصله‌ای اندک از بندر خصب و نفتکش دیگر در بخش شرقی تنگه هرمز با مین‌های دریایی برخورد کردند و در پی انفجارهای حاصل از آن، گرفتار آتش شدند. این حوادث بار دیگر مخاطرات عبور از مسیرهای غیرمجاز در این آبراه راهبردی را آشکار ساخت؛ آبراهی که رعایت ضوابط دریا</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105054.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105054.jpg" medium="image" />
+    </item>
     <item>
       <title>واژگونی یک کشتی تجاری در محدوده دریایی انزلی</title>
       <link>https://sputnikiran.github.io/news/105053-واژگونی-یک-کشتی-تجاری-در.html</link>
@@ -428,33 +455,6 @@
       <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105005.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105005.jpg" medium="image" />
-    </item>
-    <item>
-      <title>تردد در کی‌یف بین کرانه‌های چپ و راست به طور کامل قطع شده است</title>
-      <link>https://sputnikiran.github.io/news/105004-تردد-در-کییف-بین-کرانههای.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105004-تردد-در-کییف-بین-کرانههای.html</guid>
-      <pubDate>Tue, 01 Dec 2026 11:17:00 GMT</pubDate>
-      <description>🔸برای اولین بار در تاریخ مدرن، به دلیل بسته شدن پل‌های روی رودخانه دنیپر که چندین ساعت ادامه داشته است، حرکت وسایل نقلیه بین کرانه‌های چپ و راست به طور کامل قطع شده است. این خبر توسط سرگی بسکرستنوف، مشاور غیررسمی ولادیمیر زلنسکی اعلام شد. 🔸پیش از این، کلیچکو، شهردار کی‌یف، نسبت به تهدید حملات به پل‌ها در پایتخت اوکراین هشدار داده بود. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105004.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105004.jpg" medium="image" />
-    </item>
-    <item>
-      <title>هدایای عظیمی بازار کریسمس در گراتس، اتریش را تزئین می‌کنند</title>
-      <link>https://sputnikiran.github.io/news/105003-هدایای-عظیمی-بازار-کریسمس.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105003-هدایای-عظیمی-بازار-کریسمس.html</guid>
-      <pubDate>Tue, 01 Dec 2026 10:48:00 GMT</pubDate>
-      <description>🎁بسته‌های کادو شده در هر ورودی قرار داده شده‌اند. با این حال، محتویات آنها بلوک‌های بتنی هستند که برای محافظت در برابر حملات تروریستی احتمالی طراحی شده‌اند. بیشتر کاربران خشم خود را از این &amp;quot;هدایای کریسمس&amp;quot; ابراز کردند: 🔸&amp;quot;به هر حال، هیچ چیز مانند یک بلوک بتنی دو تُنی تزئین شده، روحیه صلح‌آمیز قبل از کریسمس را تداعی نمی‌کند.&amp;quot; 🔸&amp;quot;این چیزها چگونه می‌توانند یک قاتل را متوقف کنند؟&amp;quot; 🔸&amp;quot;ما کار بیشتری برای کمک به اتریش و آلمان نمی‌توانیم انجام دهیم&amp;#33;&amp;quot; 🔸&amp;quot;ح</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105003.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105003.jpg" medium="image" />
-    </item>
-    <item>
-      <title>ساکنان مناطق مرزی هند و بوتان شاهد یک نبرد دراماتیک بین دو فیل بزرگ بودند</title>
-      <link>https://sputnikiran.github.io/news/105001-ساکنان-مناطق-مرزی-هند-و-ب.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105001-ساکنان-مناطق-مرزی-هند-و-ب.html</guid>
-      <pubDate>Tue, 01 Dec 2026 09:48:00 GMT</pubDate>
-      <description>🐘در نتیجه این حادثه، هیچ‌کس آسیب ندید و خسارتی به اموال نیز وارد نشد. 🐘کارشناسان سازمان جنگلبانی احتمال می‌دهند که علت این درگیری، رقابت بر سر قلمرو بوده است. با این حال، این احتمال نیز وجود دارد که این درگیری به دلیل یک فیل ماده رخ داده باشد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105001.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105001.jpg" medium="image" />
     </item>
   </channel>
 </rss>
