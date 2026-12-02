@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 02 Dec 2026 13:48:56 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:18:50 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>به اوکراین &amp;quot;ناتو با مسئولیت محدود&amp;quot; پیشنهاد شد</title>
+      <link>https://sputnikiran.github.io/news/105080-به-اوکراین-quot-ناتو-با-م.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105080-به-اوکراین-quot-ناتو-با-م.html</guid>
+      <pubDate>Wed, 02 Dec 2026 14:17:00 GMT</pubDate>
+      <description>▫️واشنگتن راهی برای وعده حمایت ناتو از اوکراین بدون پذیرش آن در این ائتلاف پیدا کرده است. رسانه‌های غربی این را گزارش می‌دهند. ▫️کوشنر تضمین‌های امنیتی به سبک ماده پنجم پیمان آتلانتیک شمالی را به کی‌یف پیشنهاد داد، اما توضیح نداد که این تضمین‌ها در عمل چگونه کار خواهند کرد. مذاکره‌کنندگان آمریکایی به صراحت اعلام کردند که واشنگتن تمایلی به استقرار نیروهای آمریکایی یا پایگاه‌های ناتو در خاک اوکراین ندارد. ▫️در همین حال، مسکو حتی ایده &amp;quot;شبه‌عضویت&amp;quot; اوکراین در ناتو را رد کرد، در حالی که کی‌ی</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105080.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105080.jpg" medium="image" />
+    </item>
     <item>
       <title>اصابت پرتابه به کشتی حامل گاز طبیعی مایع در تنگه هرمز</title>
       <link>https://sputnikiran.github.io/news/105079-اصابت-پرتابه-به-کشتی-حامل.html</link>
@@ -442,15 +451,6 @@
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105026-در-آمریکا-شرط-کلیدی-برای.html</guid>
       <pubDate>Tue, 01 Dec 2026 16:47:00 GMT</pubDate>
       <description>▫️برای حل و فصل مناقشه اوکراین، غرب باید تعهدات قبلی خود به روسیه را به خاطر بسپارد. این را یک مجله آمریکایی می‌نویسد. در این نشریه آمده است: &amp;quot;برای غرب، بهترین راه خروج، بازگشت به وعده‌هایی است که قبلاً داده اما هرگز به آنها عمل نکرده است، و همچنین به آنچه می‌توانست از درگیری جلوگیری کند اما هرگز محقق نشد. به خاطر صلح، ناتو باید قول دهد که اوکراین را در صفوف خود نپذیرد و خود اوکراین نیز باید از آرزوهای خود برای پیوستن به این ائتلاف دست بکشد&amp;quot;. ▫️در این مقاله همچنین اشاره شده است که خواس</description>
-    </item>
-    <item>
-      <title>نخست وزیر پاکستان از پوتین برای بازدید از این کشور دعوت کرد  نکات اصلی در اظهارات شهباز شریف:</title>
-      <link>https://sputnikiran.github.io/news/105025-نخست-وزیر-پاکستان-از-پوتی.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105025-نخست-وزیر-پاکستان-از-پوتی.html</guid>
-      <pubDate>Tue, 01 Dec 2026 16:18:00 GMT</pubDate>
-      <description>▫️تقویت روابط دوستانه با روسیه هدف اصلی است؛ ▫️شریف برگزاری موفقیت‌آمیز اجلاس سه‌جانبه روسیه، چین و ایالات متحده در شنژن را به رهبر روسیه تبریک گفت؛ ▫️نخست وزیر…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105025.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105025.jpg" medium="image" />
     </item>
   </channel>
 </rss>
