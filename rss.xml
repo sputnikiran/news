@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 02 Dec 2026 19:18:51 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 19:50:50 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>اخبار مهم جهان تا شبانگاه دوم دسامبر</title>
+      <link>https://sputnikiran.github.io/news/105103-اخبار-مهم-جهان-تا-شبانگاه.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105103-اخبار-مهم-جهان-تا-شبانگاه.html</guid>
+      <pubDate>Wed, 02 Dec 2026 19:47:00 GMT</pubDate>
+      <description>&amp;nbsp; ▫️ماکرون، رهبر فرانسه &amp;nbsp;و برنهام، نخست وزیر انگلیس خواستار ادامه جنگ اوکراین تا سال 2029 هستند. &amp;nbsp; ▫️مدینسکی: روسیه آماده تبادل 1175 به 1175 اسیر است اما کی‌یف تنها 117 نفر را انتخاب کرد. &amp;nbsp; ▫️پوتین: عضویت همزمان در اتحادیه اروپا و اتحادیه اقتصادی اوراسیا با هم سازگار نیستند. &amp;nbsp; ▫️مارک روته، دبیرکل ناتو: ناتو آماده است سال‌ها از اوکراین حمایت کند و تجهیزات و بودجه به کی‌یف منتقل کند. &amp;nbsp; ▫️کرملین: مسکو شاهد تسریع روند نظامی سازی اروپا است. &amp;nbsp; ▫️زاخارووا: اجرای عملیا</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105103.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105103.jpg" medium="image" />
+    </item>
     <item>
       <title>ایران: کشورهای خلیج فارس در محاصره دریایی با آمریکا همکاری نکنند</title>
       <link>https://sputnikiran.github.io/news/105102-ایران-کشورهای-خلیج-فارس-د.html</link>
@@ -444,15 +453,6 @@
       <description>☔پس از باران‌های سیل‌آسا، ورزشگاه داجرز در لس‌آنجلس، شهرستان ونتورا، تیخوانا و دیگر شهرهای کالیفرنیا به رودخانه تبدیل شدند، خودروها زیر آب رفتند و تردد در جاده‌ها مختل شد. 〽️در برخی مناطق، طی 24 ساعت تا 25 سانتی‌متر بارندگی ثبت شده است. مقامات به ساکنان درباره خطر سیل و رانش زمین هشدار داده‌اند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105046.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105046.jpg" medium="image" />
-    </item>
-    <item>
-      <title>حملات روسیه به زیرساخت‌های نظامی-صنعتی و لجستیکی اوکراین</title>
-      <link>https://sputnikiran.github.io/news/105045-حملات-روسیه-به-زیرساختهای.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105045-حملات-روسیه-به-زیرساختهای.html</guid>
-      <pubDate>Wed, 02 Dec 2026 06:17:00 GMT</pubDate>
-      <description>🔶وزارت دفاع روسیه اعلام کرد که نیروهای روسی در طول شب حملاتی را به تأسیسات سوخت، حمل‌ونقل، ارتباطات و لجستیک که از مجتمع نظامی-صنعتی اوکراین پشتیبانی می‌کنند، انجام دادند. اهداف این حملات عبارت بودند از: 👉یک کشتی باری حامل کالاهای دوکاربره برای ارتش اوکراین در دریای سیاه در جنوب غربی اودسا. 👉یک مرکز توزیع گاز در استان پولتاوا که صنایع دفاعی اوکراین را تأمین می‌کرد. 👉مراکز لجستیکی در اودسا و استان چرنیگوف که محموله‌های نظامی نیروهای اوکراینی را ذخیره می‌کردند. 👉یک لوکوموتیو راه‌آهن که قطاری </description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105045.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105045.jpg" medium="image" />
     </item>
   </channel>
 </rss>
