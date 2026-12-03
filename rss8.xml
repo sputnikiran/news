@@ -5,7 +5,7 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:18:37 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:48:42 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss8.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
@@ -13,10 +13,28 @@
       <link>https://sputnikiran.github.io/news/</link>
     </image>
     <item>
+      <title>یک هواپیما با یک خانه مسکونی در تگزاس برخورد کرد</title>
+      <link>https://sputnikiran.github.io/news/105117-یک-هواپیما-با-یک-خانه-مسک.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105117-یک-هواپیما-با-یک-خانه-مسک.html</guid>
+      <pubDate>Thu, 03 Dec 2026 06:48:42 GMT</pubDate>
+      <description>🔸به گزارش رسانه ها، به نقل از اداره هوانوردی فدرال آمریکا پس از برخورد هواپیما با یک خانه مسکونی آتش‌سوزی در محل رخ داده است. 🔸این هواپیمای کوچک از نوع «بیچ‌کرفت بارون» (Beechcraft Baron) در منطقه‌ای مسکونی در جنوب شرقی دالاس سقوط کرد. علت سقوط و تعداد سرنشینان هواپیما هنوز مشخص نشده است. 🔸نیروهای امدادی هم‌اکنون در محل حادثه حضور دارند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105117.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105117.jpg" medium="image" />
+    </item>
+    <item>
+      <title>گزارش‌ها: ساخت پایگاه نظامی آینده آمریکا در لهستان سال‌ها طول می کشد و نیازمند</title>
+      <link>https://sputnikiran.github.io/news/105116-گزارشها-ساخت-پایگاه-نظامی.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105116-گزارشها-ساخت-پایگاه-نظامی.html</guid>
+      <pubDate>Thu, 03 Dec 2026 03:48:42 GMT</pubDate>
+      <description>میلیارد دلار بودجه است 🔸رسانه آمریکایی به نقل از تحلیلی از سوی «فرماندهی اروپایی ایالات متحده آمریکا» گزارش داد که ساخت یک پایگاه نظامی دائمی برای آمریکا در لهستان احتمالاً تا سال 2035 به طول خواهد انجامید و دست‌ 8,6 میلیارد دلار هزینه در بر خواهد داشت. 🔸در این گزارش آمده است که انتظار می‌رود لهستان 4,6 میلیارد دلار از این هزینه‌ها را تأمین کند. 🔸در ماه ژوئن، لهستان رسماً به ایالات متحده آمریکا پیشنهاد داد که یک پایگاه نظامی دائمی در خاک لهستان ایجاد کند. در ماه اکتبر، «سزاری تومچیک»، معاون و</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105116.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105116.jpg" medium="image" />
+    </item>
+    <item>
       <title>وقوع آتش‌سوزی گسترده همراه با انفجار در یک کارخانه شیمیایی در آرژانتین</title>
       <link>https://sputnikiran.github.io/news/105115-وقوع-آتشسوزی-گسترده-همراه.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105115-وقوع-آتشسوزی-گسترده-همراه.html</guid>
-      <pubDate>Thu, 03 Dec 2026 06:18:37 GMT</pubDate>
+      <pubDate>Thu, 03 Dec 2026 00:48:42 GMT</pubDate>
       <description>🔸کارخانه‌ای متعلق به شرکت «پکام» (PeCom) — که به تولید و ذخیره‌سازی محصولات شیمیایی برای صنعت نفت و گاز می‌پردازد — در شهر «کومودورو ریواداویا» آرژانتین دچار آتش‌سوزی شده است. به گزارش رسانه‌های محلی، پس از وقوع یک انفجار، شعله‌های آتش به ارتفاعی بیش از 30 متر رسیدند. چندین تیم آتش‌نشانی در محل حضور دارند و واحدهای کمکی نیز از شهر همجوار، به منطقه اعزام شده‌اند. 🔸جزئیات مربوط به این حادثه و اطلاعات درباره تلفات احتمالی، در حال بررسی است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105115.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105115.jpg" medium="image" />
@@ -25,7 +43,7 @@
       <title>وزیر خارجه ایران در آستانه هجدهمین اجلاس سران اکو: همسایگان، اولویت ما هستند</title>
       <link>https://sputnikiran.github.io/news/105114-وزیر-خارجه-ایران-در-آستان.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105114-وزیر-خارجه-ایران-در-آستان.html</guid>
-      <pubDate>Thu, 03 Dec 2026 03:18:37 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 21:48:42 GMT</pubDate>
       <description></description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105114.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105114.jpg" medium="image" />
@@ -34,7 +52,7 @@
       <title>گزارش‌ها تصریح می کنند که کشورهای ناتو در به اشتراک‌گذاری سامانه‌های پدافند هوایی با بخش</title>
       <link>https://sputnikiran.github.io/news/105113-گزارشها-تصریح-می-کنند-که.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105113-گزارشها-تصریح-می-کنند-که.html</guid>
-      <pubDate>Thu, 03 Dec 2026 00:18:37 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 18:48:42 GMT</pubDate>
       <description>جناح شرقی اکراه دارند 📹 بر اساس گزارش رسانه‌های غربی، کشورهای عضو این ائتلاف به دلیل محدودیت ذخایر تسلیحاتی و همچنین بی‌میلی برای واگذاری این تجهیزات به فرماندهی ناتو، در ارسال سامانه‌های بیشتر تردید دارند. 📹در این گزارش آمده است که رومانی در ماه اکتبر، با استناد به وضعیت امنیتی در دریای سیاه، درخواست تجهیزات اضافی کرده بود، اما هنوز آن را دریافت نکرده است. 📹این گزارش می‌افزاید که وزیران خارجه ناتو قرار است درباره موضوع پدافند هوایی گفت‌وگو کنند. با این حال، بعید است که این نشست به تصمیم‌هایی</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105113.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105113.jpg" medium="image" />
@@ -43,7 +61,7 @@
       <title>وزیر خارجه آمریکا اذعان کرد که در سطح جهانی، موشک‌های رهگیر کافی برای تأمین نیاز اوکراین وجود ندارد</title>
       <link>https://sputnikiran.github.io/news/105112-وزیر-خارجه-آمریکا-اذعان-ک.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105112-وزیر-خارجه-آمریکا-اذعان-ک.html</guid>
-      <pubDate>Wed, 02 Dec 2026 21:18:37 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 15:48:42 GMT</pubDate>
       <description>🔸روبیو در مصاحبه‌ای با شبکه «آمریکایی» تأکید کرد که بسیاری از کشورهای غربی ظرفیت‌های صنعتی و تولیدی خود را از دست داده‌اند:«اوکراین خواهان موشک‌های رهگیر و سامانه‌های پدافند هوایی است. اما این تجهیزات باید تولید شوند و این امر مستلزم وجود کارخانه است. در حال حاضر تعداد کافی از این تجهیزات در اختیار نداریم، بنابراین ظرفیت تولید باید افزایش یابد.» 🔸پیش‌تر، زلنسکی گلایه کرده بود که کاهش یا تأخیر در ارسال موشک‌های «پاتریوت» به کی‌یف، به‌ویژه در شرایطی که گفتگوها درباره پایان دادن به مناقشه در جریا</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105112.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105112.jpg" medium="image" />
@@ -52,7 +70,7 @@
       <title>کاخ کرملین: روسیه منابع کافی برای ایستادگی در برابر فشار ناتو را در اختیار دارد</title>
       <link>https://sputnikiran.github.io/news/105111-کاخ-کرملین-روسیه-منابع-کا.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105111-کاخ-کرملین-روسیه-منابع-کا.html</guid>
-      <pubDate>Wed, 02 Dec 2026 18:18:37 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 12:48:42 GMT</pubDate>
       <description>🔸دیمیتری پسکوف، سخنگوی کرملین در سخنانی گفت: «اقتصاد — به‌ویژه بدنه اصلی اقتصاد — به ما اجازه می‌دهد چنین کاری انجام دهیم. اقتصاد باثبات است. توان نظامی روسیه نیز کاملاً شناخته‌شده است: این کشور یکی از قدرتمندترین ارتش‌های جهان را در اختیار دارد که هم‌اکنون در حال انجام عملیات ویژه نظامی است.» 🔸پسکوف افزود که ناتو سیاستی مبتنی بر تقابل و ضدیت با روسیه را دنبال می‌کند. علاوه بر این، کشورهای عضو ناتو از اوکراین برای تداوم رویکرد تقابلی خود علیه روسیه بهره می‌برند. 🔸وی در پایان اظهار داشت: «این </description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105111.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105111.jpg" medium="image" />
@@ -61,28 +79,10 @@
       <title>ماکرون و برنهام خواهان ادامه درگیری اوکراین تا سال</title>
       <link>https://sputnikiran.github.io/news/105110-ماکرون-و-برنهام-خواهان-اد.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105110-ماکرون-و-برنهام-خواهان-اد.html</guid>
-      <pubDate>Wed, 02 Dec 2026 15:18:37 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 09:48:42 GMT</pubDate>
       <description>هستند ▫️متن گفتگوی تلفنی 16 اکتبر میان امانوئل ماکرون، رئیس‌جمهور فرانسه، و اندی برنهام، نخست‌وزیر بریتانیا، در فضای مجازی دست‌به‌دست می‌شود. این مطلب را الکساندر کوتس، خبرنگار نظامی روسیه، با استناد…</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105110.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105110.jpg" medium="image" />
-    </item>
-    <item>
-      <title>باران شدید در تعدادی از مناطق مصر</title>
-      <link>https://sputnikiran.github.io/news/105107-باران-شدید-در-تعدادی-از-م.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105107-باران-شدید-در-تعدادی-از-م.html</guid>
-      <pubDate>Wed, 02 Dec 2026 12:18:37 GMT</pubDate>
-      <description>▫️تصاویری که در فضای مجازی دست‌به‌دست می‌شود، نشان می‌دهد که آب باران بخش‌های مختلفی از استان‌های مصر را فرا گرفته و موجب اختلال در تردد وسایل نقلیه شده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105107.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105107.jpg" medium="image" />
-    </item>
-    <item>
-      <title>کارشناس: بریتانیا به طور فعال به کارزار تروریستی اوکراین علیه روسیه می‌پیوندد</title>
-      <link>https://sputnikiran.github.io/news/105106-کارشناس-بریتانیا-به-طور-ف.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105106-کارشناس-بریتانیا-به-طور-ف.html</guid>
-      <pubDate>Wed, 02 Dec 2026 09:18:37 GMT</pubDate>
-      <description>🛰ایگور کوروتچنکو، تحلیلگر نظامی و سردبیر مجله روسی &amp;quot;دفاع ملی&amp;quot; به اسپوتنیک می‌گوید که بریتانیا سهم قابل توجهی در افزایش توانایی‌های نظامی و حملات اوکراین به خاک روسیه داشته است. ▫️بریتانیا موشک‌های کروز &amp;quot;استورم شادو&amp;quot;(سایه طوفان) ، پهپادها و قطعات پهپاد و همچنین قطعات مورد نیاز برای تولید موشک‌های فلامینگو را در اختیار اوکراین قرار می‌دهد. ▫️بریتانیا داده‌ها و اطلاعات هدف‌گیری را که اوکراین برای انجام حملات علیه روسیه استفاده می‌کند، فراهم می‌کند و حتی به برنامه‌ریزی چنین حملا</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105106.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105106.jpg" medium="image" />
     </item>
   </channel>
 </rss>
