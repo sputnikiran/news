@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 03 Dec 2026 09:18:54 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:48:26 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>مسئول سیاست خارجی اتحادیه اروپا: خواهان برگزاری مذاکرات با روسیه درباره حل‌وفصل مسئله اوکراین در خاک بی‌طرف هستیم</title>
+      <link>https://sputnikiran.github.io/news/105125-مسئول-سیاست-خارجی-اتحادیه.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105125-مسئول-سیاست-خارجی-اتحادیه.html</guid>
+      <pubDate>Thu, 03 Dec 2026 09:47:00 GMT</pubDate>
+      <description>🔸کایا کالاس، مسئول سیاست خارجی اتحادیه اروپا، روز پنجشنبه در پاسخ به پرسش خبرگزاری «اسپوتنیک» مبنی بر اینکه آیا نمایندگان اروپایی حاضرند برای انجام مذاکرات به روسیه سفر کنند یا خیر، این مطلب را بیان کرد. 🔸کالاس پیش از نشست شورای وزیران سازمان امنیت و همکاری اروپا در لوگانو گفت: «به نظرم مذاکرات باید در خاک بی‌طرف انجام شود... خوب است که این گفتگوها در ابوظبی یا مکان دیگری برگزار شود که طرفِ درگیر در مناقشه نباشد.» 🔸گفتنی است، ولادیمیر پوتین نیز در تاریخ 19 نوامبر، در گفتگو با خبرنگاران در شهر</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105125.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105125.jpg" medium="image" />
+    </item>
     <item>
       <title>اخبار مهم جهان تا ظهر پنج‌شنبه،</title>
       <link>https://sputnikiran.github.io/news/105124-اخبار-مهم-جهان-تا-ظهر-پنج.html</link>
@@ -450,15 +459,6 @@
       <description>🤩یک جگوار ماده بزرگ در باغ‌وحش زلین از دیدن برف بسیار خوشحال شد و تصمیم گرفت یک گلوله برفی درست کند. او موفق شد، حتی با وجود پنجه‌هایش. 😀این رفتار نخستین بار زمستان گذشته مشاهده شد، اما در آن زمان تصادفی تلقی شد. اکنون کارکنان باغ‌وحش گمان می‌کنند مایارا تنها جگوار جهان با چنین سرگرمی غیرعادی است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105070.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105070.jpg" medium="image" />
-    </item>
-    <item>
-      <title>غزه در پی طوفان شدید؛ بیش از</title>
-      <link>https://sputnikiran.github.io/news/105068-غزه-در-پی-طوفان-شدید؛-بیش.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105068-غزه-در-پی-طوفان-شدید؛-بیش.html</guid>
-      <pubDate>Wed, 02 Dec 2026 11:47:00 GMT</pubDate>
-      <description>هزار چادر آوارگان زیر آب رفت یا آسیب دید 🔶دفتر اطلاع‌رسانی دولت غزه اعلام کرد که نوار غزه پیامدهای یک طوفان شدید را تجربه می‌کند که در بحبوحه وخامت اوضاع انسانی، رنج غیرنظامیان را تشدید کرده است. خدمات دولتی و بشردوستانه درخواست‌های فوری کمک دریافت کرده‌اند و بیش از 20 هزار چادری که آوارگان در آنها پناه گرفته‌اند، زیر آب رفته یا آسیب دیده است. 🔶این طوفان تنها چند هفته پس از نخستین موج شدید باران‌های زمستانی در اوایل نوامبر به غزه رسید؛ در آن زمان نیز باران‌های سیل‌آسا حدود 70 هزار چادر و سرپنا</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105068.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105068.jpg" medium="image" />
     </item>
   </channel>
 </rss>
