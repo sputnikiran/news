@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:18:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:48:43 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>کارشناس: اربابان مکرون و بقیه اوروپایی ها سرنوشتی جز هیتلر و ناپلئون و بقیه ی فاشیست های جنایتگار نداشتند</title>
+      <link>https://sputnikiran.github.io/news/105130-کارشناس-اربابان-مکرون-و-ب.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105130-کارشناس-اربابان-مکرون-و-ب.html</guid>
+      <pubDate>Thu, 03 Dec 2026 11:47:00 GMT</pubDate>
+      <description>🔸روح الله مدبر کارشناس مسائل روسیه و اورآسیا در سخنانی تاکید کرد که اخیرا فایل گفتگوی دو تبهکار و‌ جنایتکار بین المللی به نام نخست وزیر بریتانیا و مکرون رئیس چمهور شبه همجنسگرای فرانسه افشا شده است که خدا را شکر بار دیگه ماهیت فاشیستی محور نئونازی انگلوساکسونی فرانسه، بریتانیا و آلمان را به جامعه جهانی نشان داده است. آنها خواهان صلح در اوکراین نیستند و ما بارها در این زمینه با شما گفتگو کرده بودیم که این سه کشور عامل اصلی بحران در اوکراین هستند و ملت اوکرین را به گروگان گرفتند و عروسک خیمه شباز</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105130.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105130.jpg" medium="image" />
+    </item>
     <item>
       <title>کارشناس: حملات به کلیساها در کرانه باختری، بخشی از زنجیره نقض حقوق مردم فلسطین است</title>
       <link>https://sputnikiran.github.io/news/105129-کارشناس-حملات-به-کلیساها.html</link>
@@ -450,15 +459,6 @@
       <description>🔶مسکو معتقد است که ارسال تسلیحات به اوکراین روند حل و فصل را مختل می‌کند، کشورهای ناتو را مستقیماً درگیر درگیری می‌سازد و «بازی با آتش» است. 🔶سرگئی لاوروف، وزیر خارجه روسیه، نیز اعلام کرده است که هر محموله‌ای که حاوی تسلیحات برای اوکراین باشد، هدف مشروع روسیه خواهد بود. 🔶کرملین نیز اعلام کرده است که تسلیح اوکراین از سوی غرب به مذاکرات کمک نمی‌کند و پیامدهای منفی خواهد داشت. 🛰 Sputnik Iran | Rubika | Bale | Web🔶</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105075.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105075.jpg" medium="image" />
-    </item>
-    <item>
-      <title>زاخارووا: اجرای عملیات پهپادی اوکراین علیه روسیه بدون حمایت کشورهای ناتو امکان‌پذیر نبود</title>
-      <link>https://sputnikiran.github.io/news/105074-زاخارووا-اجرای-عملیات-پهپ.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105074-زاخارووا-اجرای-عملیات-پهپ.html</guid>
-      <pubDate>Wed, 02 Dec 2026 12:48:00 GMT</pubDate>
-      <description>مهم‌ترین اظهارات ماریا زاخارووا، سخنگوی وزارت خارجه روسیه در نشست خبری: 🔶روسیه هیچ‌گونه «غرامتی» به اوکراین پرداخت نخواهد کرد. 🔶تسهیل قوانین صادرات سلاح از سوئیس، از دست رفتن وضعیت بی‌طرفی این کشور را تأیید می‌کند، زیرا سلاح‌های سوئیسی ممکن است به اوکراین برسند. 🔶کی‌یف دامنه حملات تروریستی خود علیه روسیه را گسترش می‌دهد و این موضوع اکنون مورد توجه حامیان این رژیم نیز قرار گرفته است. 🔶رژیم کی‌یف از نمایندگی‌های دیپلماتیک کشورهای دیگر به عنوان سپر استفاده می‌کند و امیدوار است که به یکی از آنها</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105074.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105074.jpg" medium="image" />
     </item>
   </channel>
 </rss>
