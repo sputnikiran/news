@@ -5,13 +5,40 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 03 Dec 2026 18:19:37 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:48:43 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>وزارت خارجه فرانسه در تلاش برای رد اصالت مکالمه مکرون و برنهام شکست خورد</title>
+      <link>https://sputnikiran.github.io/news/105151-وزارت-خارجه-فرانسه-در-تلا.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105151-وزارت-خارجه-فرانسه-در-تلا.html</guid>
+      <pubDate>Thu, 03 Dec 2026 18:48:00 GMT</pubDate>
+      <description>🔶وزارت امور خارجه فرانسه و دفتر نخست‌وزیر بریتانیا از پذیرش اصالت مکالمه امانوئل مکرون و اندی برنهام خودداری کردند. فرانسوی‌ها حتی تلاش کردند انتشار متن این مکالمه را رد کنند، اما در…</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105151.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105151.jpg" medium="image" />
+    </item>
+    <item>
+      <title>شکارچی «اسکات» در عملیات؛ شناسایی و انهدام مراکز فرماندهی پهپادهای اوکراین</title>
+      <link>https://sputnikiran.github.io/news/105150-شکارچی-اسکات-در-عملیات؛-ش.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105150-شکارچی-اسکات-در-عملیات؛-ش.html</guid>
+      <pubDate>Thu, 03 Dec 2026 18:48:00 GMT</pubDate>
+      <description>🔶اپراتورهای سامانه «اسکات-350ام» از گروه رزمی «شمال» روسیه، مراکز فرماندهی پهپادهای نیروهای مسلح اوکراین را همراه با خدمه آنها شناسایی کرده و آتش توپخانه را برای هدف قرار دادن آنها هدایت کردند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105150.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105150.jpg" medium="image" />
+    </item>
+    <item>
+      <title>پهپادهای ارزان تهران، آسیب‌پذیری پدافند آمریکا را آشکار کردند و کنگره را به فکر ترمز انداختند</title>
+      <link>https://sputnikiran.github.io/news/105149-پهپادهای-ارزان-تهران،-آسی.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105149-پهپادهای-ارزان-تهران،-آسی.html</guid>
+      <pubDate>Thu, 03 Dec 2026 18:48:00 GMT</pubDate>
+      <description>🔶گزارش اخیر پنتاگون درباره اینکه حسگرهای پدافند هوایی در پایگاه نظامی کویت، پهپاد ایرانی «شاهد» را که جان 6 نظامی آمریکایی را گرفت، به کلی شناسایی نکردند، فقط یک رسوایی بزرگ نبود؛ این حادثه به توهم آسیب‌ناپذیری فناورانه آمریکا در خاورمیانه پایان داد و بحران سیستمی کاخ سفید و پنتاگون را آشکار کرد. 🔶بن‌بست فناورانه در واقع، کل سامانه پدافند هوایی لایه‌ای و تبلیغ‌شده آمریکا که برای رهگیری موشک‌های بالستیک و هواپیماهای گران‌قیمت ساخته شده بود، برای جنگ نامتقارن ارزان با ایران آماده نبود. از کار اف</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105149.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105149.jpg" medium="image" />
+    </item>
     <item>
       <title>حمله کروکودیل به گردشگر در مکزیک؛ قطع دو انگشت و نجات او توسط گردشگران و امدادگران</title>
       <link>https://sputnikiran.github.io/news/105148-حمله-کروکودیل-به-گردشگر-د.html</link>
@@ -428,33 +455,6 @@
       <description>هستند ▫️متن گفتگوی تلفنی 16 اکتبر میان امانوئل ماکرون، رئیس‌جمهور فرانسه، و اندی برنهام، نخست‌وزیر بریتانیا، در فضای مجازی دست‌به‌دست می‌شود. ▫️طبق این سند، این دو رهبر درباره طولانی کردن مناقشه اوکراین تا سال 2029، تعلل عمدی در مذاکرات صلح و تضعیف روسیه گفتگو کرده‌اند. ▫️همچنین گفته می‌شود که برنهام پیشنهاد حمایت سرویس اطلاعاتی بریتانیا (MI6) را برای خنثی‌سازی مخالفان سیاسی در داخل اروپا مطرح کرده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105099.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105099.jpg" medium="image" />
-    </item>
-    <item>
-      <title>دیدار وزرای امور خارجه ایران و افغانستان</title>
-      <link>https://sputnikiran.github.io/news/105096-دیدار-وزرای-امور-خارجه-ای.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105096-دیدار-وزرای-امور-خارجه-ای.html</guid>
-      <pubDate>Wed, 02 Dec 2026 18:18:00 GMT</pubDate>
-      <description>▫️امیرخان متقی، وزیر امور خارجه افغانستان که در رأس هیئتی به منظور شرکت در هجدهمین نشست سران سازمان همکاری اقتصادی (اکو) در تهران حضور دارد، عصر امروز چهارشنبه با سید عباس عراقچی وزیر امور خارجه ایران دیدار و گفتگو کرد. ▫️هجدهمین اجلاس سران سازمان همکاری اقتصادی (اکو) در تاریخ 3 و 4 دسامبر 2026 در پایتخت ایران برگزار خواهد شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105096.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105096.jpg" medium="image" />
-    </item>
-    <item>
-      <title>کارشناس: پس از حمله به پل چرکاسی، نیروهای اوکراینی بخش حیاتی امکانات لجستیکی خود را از دست می دهند</title>
-      <link>https://sputnikiran.github.io/news/105095-کارشناس-پس-از-حمله-به-پل.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105095-کارشناس-پس-از-حمله-به-پل.html</guid>
-      <pubDate>Wed, 02 Dec 2026 18:18:00 GMT</pubDate>
-      <description>▫️سرهنگ بازنشسته آناتولی ماتویچوک به اسپوتنیک گفت که نیروهای روسیه با حمله به پل چرکاسی، یک نقطه کلیدی در سیستم لجستیک نظامی اوکراین را از کار انداختند. این کارشناس توضیح می‌دهد: «برای نیروهای مسلح اوکراین، این پل یک حلقه ارتباطی حیاتی بین مناطق غربی کشور - جایی که بخش عمده‌ای از سلاح‌ها، تجهیزات نظامی و سوخت از آنجا تأمین می‌شود - و صحنه شرقی عملیات نظامی، جایی که نیروهای اصلی نیروهای مسلح اوکراین در آن متمرکز هستند و عملیات رزمی فعال در حال انجام است، بود.» ▫️در اول دسامبر، نیروهای روسیه با اس</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105095.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105095.jpg" medium="image" />
-    </item>
-    <item>
-      <title>دویدن سگ رباتیک در بین دانشمندان جوان روسیه</title>
-      <link>https://sputnikiran.github.io/news/105094-دویدن-سگ-رباتیک-در-بین-دا.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105094-دویدن-سگ-رباتیک-در-بین-دا.html</guid>
-      <pubDate>Wed, 02 Dec 2026 17:47:00 GMT</pubDate>
-      <description>▫️مورس، سگ رباتیک، در حاشیه کنگره دانشمندان جوان در شهر سن پترزبورگ در حال دویدن در میان شرکت‌کنندگان مشاهده شد. ▫️ششمین کنگره دانشمندان جوان از 2 تا 4 دسامبر در سن پترزبورگ روسیه برگزار می‌شود. برنامه تجاری شآن…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105094.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105094.jpg" medium="image" />
     </item>
   </channel>
 </rss>
