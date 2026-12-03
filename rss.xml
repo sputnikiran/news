@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 03 Dec 2026 19:48:41 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 20:18:48 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>رونمایی از ربات سرباز انسان‌نمای چینی و پهپاد تهاجمی جدید پیش از نمایشگاه هوایی چین</title>
+      <link>https://sputnikiran.github.io/news/105154-رونمایی-از-ربات-سرباز-انس.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105154-رونمایی-از-ربات-سرباز-انس.html</guid>
+      <pubDate>Thu, 03 Dec 2026 20:17:00 GMT</pubDate>
+      <description>🤖یک ربات سرباز انسان‌نمای چینی و یک پهپاد تهاجمی جدید برای نخستین بار پیش از گشایش شانزدهمین نمایشگاه بین‌المللی هوافضای چین که قرار است در 7 دسامبر در شهر ژوهای استان گوانگدونگ در جنوب چین افتتاح شود، به عموم معرفی شدند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105154.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105154.jpg" medium="image" />
+    </item>
     <item>
       <title>تحلیلگر پیشین پنتاگون: افشای مکالمه مکرون و برنهام، کاستی‌های راهبرد غرب را آشکار کرد</title>
       <link>https://sputnikiran.github.io/news/105153-تحلیلگر-پیشین-پنتاگون-افش.html</link>
@@ -446,15 +455,6 @@
       <description>بیانیه وزارت خارجه ایران: ▫️ایران هرگونه محاصره دریایی، مسدودسازی بنادر یا ممانعت از صادرات نفت را تعرض آشکار به حاکمیت ملی می‌داند. ▫️رژیم آمریکا با اعمال زور، تحریم و محاصره، بند 4 ماده 2 منشور ملل متحد و حقوق ملت ایران را نقض کرده است. ▫️این اقدامات خصمانه، مطابق قطعنامه 3314 مجمع عمومی، مصداق عمل تجاوزکارانه است و مقابله با آن طبق ماده 51 منشور، حق ذاتی ایران محسوب می‌شود. ▫️ممنوعیت توسل به زور قاعده آمره است. همه کشورها، به‌ویژه کشورهای ساحلی خلیج فارس، موظفند نقض این قاعده توسط آمریکا را م</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105102.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105102.jpg" medium="image" />
-    </item>
-    <item>
-      <title>فرانسه و بریتانیا قصد دارند روسیه را منزوی کرده و کریمه و کالینینگراد را تصرف کنند</title>
-      <link>https://sputnikiran.github.io/news/105101-فرانسه-و-بریتانیا-قصد-دار.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105101-فرانسه-و-بریتانیا-قصد-دار.html</guid>
-      <pubDate>Wed, 02 Dec 2026 19:17:00 GMT</pubDate>
-      <description>▫️رسانه‌های غربی، از جمله نشریات آلمانی، فرانسوی و لهستانی، شروع به توزیع گزارشی حاوی متن کامل مکالمه تلفنی بین رهبران بریتانیای کبیر و فرانسه کرده‌اند که گفته می‌شود در 16…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105101.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105101.jpg" medium="image" />
     </item>
   </channel>
 </rss>
