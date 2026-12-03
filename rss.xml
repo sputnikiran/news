@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 03 Dec 2026 10:18:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:48:52 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>فرانسه و بریتانیا قصد دارند روسیه را منزوی کرده و کریمه و کالینینگراد را تصرف کنند</title>
+      <link>https://sputnikiran.github.io/news/105128-فرانسه-و-بریتانیا-قصد-دار.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105128-فرانسه-و-بریتانیا-قصد-دار.html</guid>
+      <pubDate>Thu, 03 Dec 2026 10:47:00 GMT</pubDate>
+      <description>▫️رسانه‌های غربی، از جمله نشریات آلمانی، فرانسوی و لهستانی، شروع به توزیع گزارشی حاوی متن کامل مکالمه تلفنی بین رهبران بریتانیای کبیر و فرانسه کرده‌اند که گفته می‌شود در 16…</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105128.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105128.jpg" medium="image" />
+    </item>
     <item>
       <title>وزارت دفاع روسیه: ما تحولات اوضاع در منطقه بالتیک را به‌دقت زیر نظر داریم</title>
       <link>https://sputnikiran.github.io/news/105127-وزارت-دفاع-روسیه-ما-تحولا.html</link>
@@ -450,15 +459,6 @@
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105073-مدینسکی-کییف-از-فهرست-روس.html</guid>
       <pubDate>Wed, 02 Dec 2026 12:48:00 GMT</pubDate>
       <description>اسیر اوکراینی، تنها 117 نفر را انتخاب کرد 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-    </item>
-    <item>
-      <title>زاخارووا: اگر موضع خود را در حقوق بین‌الملل تثبیت نکنید، شما را به سادگی حذف می‌کنند</title>
-      <link>https://sputnikiran.github.io/news/105072-زاخارووا-اگر-موضع-خود-را.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105072-زاخارووا-اگر-موضع-خود-را.html</guid>
-      <pubDate>Wed, 02 Dec 2026 12:47:00 GMT</pubDate>
-      <description>🔶ماریا زاخارووا، سخنگوی وزارت خارجه روسیه، افزود که اسناد حقوقی بین‌المللی به حفظ حقیقت تاریخی و اثبات حقانیت کمک می‌کنند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105072.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105072.jpg" medium="image" />
     </item>
   </channel>
 </rss>
