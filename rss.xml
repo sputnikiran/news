@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 03 Dec 2026 15:48:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:18:55 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>زاخارووا متن مکالمه بین برنهام و مکرون را شوونیستی خواند</title>
+      <link>https://sputnikiran.github.io/news/105143-زاخارووا-متن-مکالمه-بین-ب.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105143-زاخارووا-متن-مکالمه-بین-ب.html</guid>
+      <pubDate>Thu, 03 Dec 2026 16:17:00 GMT</pubDate>
+      <description>💬 ماریا زاخارووا، سخنگوی وزارت امور خارجه روسیه، در شبکه‌های اجتماعی نوشت: «سطحی تکان‌دهنده از شوونیسم&amp;#33; من دقیقاً همین تعریف را انتخاب کردم تا پاریس و لندن سریع‌تر آن را بفهمند. ظاهراً آنها همه کلمات…</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105143.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105143.jpg" medium="image" />
+    </item>
     <item>
       <title>کارشناس: جنگ طولانی اروپا تا سال</title>
       <link>https://sputnikiran.github.io/news/105142-کارشناس-جنگ-طولانی-اروپا.html</link>
@@ -446,15 +455,6 @@
       <description>▫️محسن مه آبادی زاده، دانش پژوه دکترای حکمرانی و تحلیلگر دفاعی و امنیتی در گفت‌وگو با اسپوتنیک اظهار داشت: فرصت بدست آمده در زمان آتش بس و قطع درگیری ،شرایط مساعدی برای تجدید قوا و انجام اصلاحات و تغییرات در سیاستها ، تاکتیکها و تجهیزات ایجاد می‌کند. ▫️وی در ادامه گفت: هدف قرار دادن اهداف مشخصی در کشورهای حاشیه خلیج فارس از منافع ایالات متحده به وسیله تسلیحات جدید نه صرفا طراحی و تولید جدید، بلکه به عنوان سورپرایز در استفاده از مدلهای دیگری از امکانات ایران در آفند و پدافند ، در همین راستا بود .</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105088.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105088.jpg" medium="image" />
-    </item>
-    <item>
-      <title>یک فوتی و</title>
-      <link>https://sputnikiran.github.io/news/105087-یک-فوتی-و.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105087-یک-فوتی-و.html</guid>
-      <pubDate>Wed, 02 Dec 2026 15:47:00 GMT</pubDate>
-      <description>مصدوم در واژگونی اتوبوس در جاده مشهد ـ تربت‌حیدریه در ایران 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105087.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105087.jpg" medium="image" />
     </item>
   </channel>
 </rss>
