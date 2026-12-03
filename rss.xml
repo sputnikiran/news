@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 03 Dec 2026 16:18:55 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:48:54 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>احضار سفیران فرانسه و بریتانیا به وزارت خارجه روسیه</title>
+      <link>https://sputnikiran.github.io/news/105144-احضار-سفیران-فرانسه-و-بری.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105144-احضار-سفیران-فرانسه-و-بری.html</guid>
+      <pubDate>Thu, 03 Dec 2026 16:47:00 GMT</pubDate>
+      <description>🔶ماریا زاخارووا، سخنگوی وزارت خارجه روسیه، اعلام کرد که سفیران فرانسه و بریتانیا به این وزارتخانه احضار شدند. 🔶موضوع گفتگو، انتشار متن مکالمه امانوئل مکرون و اندی برنهام در شبکه‌های اجتماعی است. 🛰 Sputnik…</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105144.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105144.jpg" medium="image" />
+    </item>
     <item>
       <title>زاخارووا متن مکالمه بین برنهام و مکرون را شوونیستی خواند</title>
       <link>https://sputnikiran.github.io/news/105143-زاخارووا-متن-مکالمه-بین-ب.html</link>
@@ -446,15 +455,6 @@
       <description>; ▫️صبح امروز چهارشنبه در استان هبی چین، یک خود رو &amp;quot;لندرور دیفندر&amp;quot; به معنای واقعی کلمه روی سقف یک ماشین دیگر درست در وسط خیابان &amp;quot;پارک&amp;quot; کرد. 😮 راننده لندرور دیفندر به ماشین جلویی برخورد کرد، وحشت زده شد، دنده عقب گرفت و با &amp;quot;مهارتی باورنکردنی&amp;quot; موفق شد این خودرو را درست روی یک مینی‌ون &amp;quot;هوندا اودیسه&amp;quot; پارک کند&amp;#33; 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105089.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105089.jpg" medium="image" />
-    </item>
-    <item>
-      <title>تحلیلگر: ایران با پهپادهای جت‌موتور، معادلات پدافندی آمریکا را به چالش می‌کشد</title>
-      <link>https://sputnikiran.github.io/news/105088-تحلیلگر-ایران-با-پهپادهای.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105088-تحلیلگر-ایران-با-پهپادهای.html</guid>
-      <pubDate>Wed, 02 Dec 2026 16:18:00 GMT</pubDate>
-      <description>▫️محسن مه آبادی زاده، دانش پژوه دکترای حکمرانی و تحلیلگر دفاعی و امنیتی در گفت‌وگو با اسپوتنیک اظهار داشت: فرصت بدست آمده در زمان آتش بس و قطع درگیری ،شرایط مساعدی برای تجدید قوا و انجام اصلاحات و تغییرات در سیاستها ، تاکتیکها و تجهیزات ایجاد می‌کند. ▫️وی در ادامه گفت: هدف قرار دادن اهداف مشخصی در کشورهای حاشیه خلیج فارس از منافع ایالات متحده به وسیله تسلیحات جدید نه صرفا طراحی و تولید جدید، بلکه به عنوان سورپرایز در استفاده از مدلهای دیگری از امکانات ایران در آفند و پدافند ، در همین راستا بود .</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105088.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105088.jpg" medium="image" />
     </item>
   </channel>
 </rss>
