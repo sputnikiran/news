@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:48:37 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:18:47 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>تصاویری کمیاب از یک پلنگ مادر و توله‌اش در شمال ایران</title>
+      <link>https://sputnikiran.github.io/news/105136-تصاویری-کمیاب-از-یک-پلنگ.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105136-تصاویری-کمیاب-از-یک-پلنگ.html</guid>
+      <pubDate>Thu, 03 Dec 2026 13:17:00 GMT</pubDate>
+      <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105136.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105136.jpg" medium="image" />
+    </item>
     <item>
       <title>پایان محاصره دریایی در اولویت راهبردی تهران قرار گرفت</title>
       <link>https://sputnikiran.github.io/news/105135-پایان-محاصره-دریایی-در-او.html</link>
@@ -450,15 +459,6 @@
       <description>▫️مورس، سگ رباتیک، در حاشیه کنگره دانشمندان جوان در شهر سن پترزبورگ در حال دویدن در میان شرکت‌کنندگان مشاهده شد. ▫️ششمین کنگره دانشمندان جوان از 2 تا 4 دسامبر در سن پترزبورگ روسیه برگزار می‌شود. برنامه تجاری شآن امل بیش از 100 رویداد اختصاص یافته به توسعه علوم بنیادی، هوش مصنوعی، فناوری‌های هسته‌ای، دیپلماسی علمی و اجرای تحقیقات در زمینه صنعت است. شرکت‌کنندگان شامل محققان جوان، نمایندگان سازمان‌های علمی، دانشگاه‌ها، شرکت‌های فناوری و سازمان‌های دولتی هستند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105081.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105081.jpg" medium="image" />
-    </item>
-    <item>
-      <title>به اوکراین &amp;quot;ناتو با مسئولیت محدود&amp;quot; پیشنهاد شد</title>
-      <link>https://sputnikiran.github.io/news/105080-به-اوکراین-quot-ناتو-با-م.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105080-به-اوکراین-quot-ناتو-با-م.html</guid>
-      <pubDate>Wed, 02 Dec 2026 14:17:00 GMT</pubDate>
-      <description>▫️واشنگتن راهی برای وعده حمایت ناتو از اوکراین بدون پذیرش آن در این ائتلاف پیدا کرده است. رسانه‌های غربی این را گزارش می‌دهند. ▫️کوشنر تضمین‌های امنیتی به سبک ماده پنجم پیمان آتلانتیک شمالی را به کی‌یف پیشنهاد داد، اما توضیح نداد که این تضمین‌ها در عمل چگونه کار خواهند کرد. مذاکره‌کنندگان آمریکایی به صراحت اعلام کردند که واشنگتن تمایلی به استقرار نیروهای آمریکایی یا پایگاه‌های ناتو در خاک اوکراین ندارد. ▫️در همین حال، مسکو حتی ایده &amp;quot;شبه‌عضویت&amp;quot; اوکراین در ناتو را رد کرد، در حالی که کی‌ی</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105080.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105080.jpg" medium="image" />
     </item>
   </channel>
 </rss>
