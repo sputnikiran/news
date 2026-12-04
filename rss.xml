@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 04 Dec 2026 17:18:44 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:48:35 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>گروشکو: وضعیت پیرامون کالینینگراد نشان‌دهنده آماده‌سازی کل ماشین نظامی غرب برای رویارویی مستقیم است</title>
+      <link>https://sputnikiran.github.io/news/105209-گروشکو-وضعیت-پیرامون-کالی.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105209-گروشکو-وضعیت-پیرامون-کالی.html</guid>
+      <pubDate>Fri, 04 Dec 2026 17:47:00 GMT</pubDate>
+      <description>🗣الکساندر گروشکو، معاون وزیر خارجه روسیه، اعلام کرد که وضعیت پیرامون کالینینگراد نشان می‌دهد کل ماشین نظامی غرب در حال آماده‌سازی برای یک رویارویی نظامی مستقیم است. وی افزود که موضع کشورهای اروپایی، مشارکت آنها در گفتگو درباره معماری امنیتی و همچنین خود این گفتگو را منتفی می‌کند. سایر اظهارات گروشکو: 🔶هیچ مذاکره‌ای درباره اوکراین با اروپایی‌ها وجود ندارد؛ اتحادیه اروپا فقط اولتیماتوم می‌دهد، نه پیشنهاد. 🔶هیچ سیگنالی از اروپایی‌ها درباره آمادگی برای سفر به مسکو دریافت نشده است. 🔶مسکو آماده‌سا</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105209.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105209.jpg" medium="image" />
+    </item>
     <item>
       <title>بقائی: برگزاری موفق اجلاس اکو در تهران نشانه عزم کشورهای عضو برای صیانت از استقلال سیاسی است</title>
       <link>https://sputnikiran.github.io/news/105208-بقائی-برگزاری-موفق-اجلاس.html</link>
@@ -444,15 +453,6 @@
       <description>🔶رهبر جمهوری دموکراتیک خلق کره روز چهارشنبه با قطار ویژه از پکن وارد تیانجین شد و وانگ هونینگ، مقام ارشد چین، از او استقبال کرد. 🔶در جریان این سفر، کیم از تالار نمایشگاه برنامه‌ریزی شهری تیانجین بازدید کرد و در «خیابان فرهنگ باستانی» (که دارای فروشگاه‌های سنتی است) گشت زد و همچنین یک تور شبانه دریایی در رودخانه هایخه داشت. 🔶گزارش‌ها حاکی است که رهبر کره شمالی از دستاوردهای چین در توسعه شهری و زیرساخت‌ها تمجید کرد. کیم جونگ اون روز سه‌شنبه به دعوت شی جین پینگ، رئیس‌جمهور چین، در نخستین سفر رسم</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105161.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105161.jpg" medium="image" />
-    </item>
-    <item>
-      <title>بارش برف در چندین استان ایران</title>
-      <link>https://sputnikiran.github.io/news/105158-بارش-برف-در-چندین-استان-ا.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105158-بارش-برف-در-چندین-استان-ا.html</guid>
-      <pubDate>Thu, 03 Dec 2026 21:18:00 GMT</pubDate>
-      <description>⛄️ویذیوهایی از بارش برف در ایران: ❄️بارش برف در غرب استان اصفهان، روستاهای این منطقه را سفیدپوش کرد. ❄️بارش برف در پل زنگوله جاده چالوس. ❄️بارش سنگین برف در فریدونشهر. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105158.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105158.jpg" medium="image" />
     </item>
   </channel>
 </rss>
