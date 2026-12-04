@@ -5,13 +5,29 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 04 Dec 2026 14:48:51 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:22:09 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>سفیر فرانسه پس از</title>
+      <link>https://sputnikiran.github.io/news/105202-سفیر-فرانسه-پس-از.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105202-سفیر-فرانسه-پس-از.html</guid>
+      <pubDate>Fri, 04 Dec 2026 15:18:00 GMT</pubDate>
+      <description>دقیقه وزارت امور خارجه روسیه را ترک کرد 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+    </item>
+    <item>
+      <title>بیل گیتس هوش مصنوعی را خطرناک‌ترین اختراع بشر خواند</title>
+      <link>https://sputnikiran.github.io/news/105201-بیل-گیتس-هوش-مصنوعی-را-خط.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105201-بیل-گیتس-هوش-مصنوعی-را-خط.html</guid>
+      <pubDate>Fri, 04 Dec 2026 15:18:00 GMT</pubDate>
+      <description>🔶بیل گیتس، بنیان‌گذار مایکروسافت، هشدار داد که جنگ‌ها در عصر هوش مصنوعی می‌توانند بسیار وحشتناک‌تر از گذشته باشند و خواستار تنظیم‌گری این فناوری شد. 🔶وی همچنین ابراز اطمینان کرد که بشریت می‌تواند برای استفاده ایمن از هوش مصنوعی تلاش‌های خود را متحد کند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105201.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105201.jpg" medium="image" />
+    </item>
     <item>
       <title>عنوان: مرحله تازه رقابت‌های پهپادی ایران و آمریکا؛ از مهندسی معکوس تا تولید انبوه</title>
       <link>https://sputnikiran.github.io/news/105200-عنوان-مرحله-تازه-رقابتهای.html</link>
@@ -439,24 +455,6 @@
       <description>دسامبر 🔹دمیتری پسکوف اعلام کرد که مکالمه مکرون و برنهام نشان می‌دهد آنها در واقع در حال برنامه‌ریزی برای جنگ هسته‌ای هستند. 🔹سفیران فرانسه و بریتانیا به وزارت خارجه روسیه احضار شدند. 🔹وزارت دفاع روسیه اعلام کرد که اروپا و کی‌یف قصد دارند استان کالینینگراد را با کمک پهپادها ضمیمه کنند. 🔹عباس عراقچی، وزیر امور خارجه ایران، به اظهارات وزیر دارایی سوریه درباره بدهی‌ها پاسخ داد. 🔹نیروهای مسلح روسیه به پست‌های برقی که صنایع مجتمع نظامی-صنعتی اوکراین را تأمین می‌کردند، حمله کردند. 🔹انصارالله از ح</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105152.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105152.jpg" medium="image" />
-    </item>
-    <item>
-      <title>وزارت خارجه فرانسه در تلاش برای رد اصالت مکالمه مکرون و برنهام شکست خورد</title>
-      <link>https://sputnikiran.github.io/news/105151-وزارت-خارجه-فرانسه-در-تلا.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105151-وزارت-خارجه-فرانسه-در-تلا.html</guid>
-      <pubDate>Thu, 03 Dec 2026 18:48:00 GMT</pubDate>
-      <description>🔶وزارت امور خارجه فرانسه و دفتر نخست‌وزیر بریتانیا از پذیرش اصالت مکالمه امانوئل مکرون و اندی برنهام خودداری کردند. فرانسوی‌ها حتی تلاش کردند انتشار متن این مکالمه را رد کنند، اما در…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105151.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105151.jpg" medium="image" />
-    </item>
-    <item>
-      <title>شکارچی «اسکات» در عملیات؛ شناسایی و انهدام مراکز فرماندهی پهپادهای اوکراین</title>
-      <link>https://sputnikiran.github.io/news/105150-شکارچی-اسکات-در-عملیات؛-ش.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105150-شکارچی-اسکات-در-عملیات؛-ش.html</guid>
-      <pubDate>Thu, 03 Dec 2026 18:48:00 GMT</pubDate>
-      <description>🔶اپراتورهای سامانه «اسکات-350ام» از گروه رزمی «شمال» روسیه، مراکز فرماندهی پهپادهای نیروهای مسلح اوکراین را همراه با خدمه آنها شناسایی کرده و آتش توپخانه را برای هدف قرار دادن آنها هدایت کردند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105150.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105150.jpg" medium="image" />
     </item>
   </channel>
 </rss>
