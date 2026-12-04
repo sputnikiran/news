@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 04 Dec 2026 14:19:50 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:48:51 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>عنوان: مرحله تازه رقابت‌های پهپادی ایران و آمریکا؛ از مهندسی معکوس تا تولید انبوه</title>
+      <link>https://sputnikiran.github.io/news/105200-عنوان-مرحله-تازه-رقابتهای.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105200-عنوان-مرحله-تازه-رقابتهای.html</guid>
+      <pubDate>Fri, 04 Dec 2026 14:47:00 GMT</pubDate>
+      <description>🔶ایران در مشهد از پهپاد انتحاری کوچکی رونمایی کرده که شبیه پهپاد آمریکایی «سوئیچ‌بلید 300» است و بخشی از رقابت گسترده دو کشور در فناوری پهپادی محسوب می‌شود. 🔶ایران طی بیش از یک دهه با الگوبرداری و مهندسی معکوس نمونه‌های خارجی مانند RQ-170 و اسکن‌ایگل، توان تولید داخلی خود را گسترش داده و آمریکا نیز در سال‌های اخیر از طراحی پهپاد «شاهد 136» ایران برای توسعه سامانه LUCAS الگوبرداری کرده است؛ بنابراین مهندسی معکوس دیگر فقط ابزاری برای جبران فاصله فناورانه نیست، بلکه به مؤلفه‌ای اصلی در رقابت قدرت</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105200.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105200.jpg" medium="image" />
+    </item>
     <item>
       <title>سیاستمدار فنلاندی: هلسینکی می‌تواند از تشدید تنش در روابط با روسیه اجتناب کند</title>
       <link>https://sputnikiran.github.io/news/105199-سیاستمدار-فنلاندی-هلسینکی.html</link>
@@ -448,15 +457,6 @@
       <description>🔶اپراتورهای سامانه «اسکات-350ام» از گروه رزمی «شمال» روسیه، مراکز فرماندهی پهپادهای نیروهای مسلح اوکراین را همراه با خدمه آنها شناسایی کرده و آتش توپخانه را برای هدف قرار دادن آنها هدایت کردند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105150.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105150.jpg" medium="image" />
-    </item>
-    <item>
-      <title>پهپادهای ارزان تهران، آسیب‌پذیری پدافند آمریکا را آشکار کردند و کنگره را به فکر ترمز انداختند</title>
-      <link>https://sputnikiran.github.io/news/105149-پهپادهای-ارزان-تهران،-آسی.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105149-پهپادهای-ارزان-تهران،-آسی.html</guid>
-      <pubDate>Thu, 03 Dec 2026 18:48:00 GMT</pubDate>
-      <description>🔶گزارش اخیر پنتاگون درباره اینکه حسگرهای پدافند هوایی در پایگاه نظامی کویت، پهپاد ایرانی «شاهد» را که جان 6 نظامی آمریکایی را گرفت، به کلی شناسایی نکردند، فقط یک رسوایی بزرگ نبود؛ این حادثه به توهم آسیب‌ناپذیری فناورانه آمریکا در خاورمیانه پایان داد و بحران سیستمی کاخ سفید و پنتاگون را آشکار کرد. 🔶بن‌بست فناورانه در واقع، کل سامانه پدافند هوایی لایه‌ای و تبلیغ‌شده آمریکا که برای رهگیری موشک‌های بالستیک و هواپیماهای گران‌قیمت ساخته شده بود، برای جنگ نامتقارن ارزان با ایران آماده نبود. از کار اف</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105149.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105149.jpg" medium="image" />
     </item>
   </channel>
 </rss>
