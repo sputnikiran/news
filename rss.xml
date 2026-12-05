@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 05 Dec 2026 11:18:37 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:48:26 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>کارشناس: اجلاس اکو، دیدارهای دو جانبه را برای ایران ایجاد می کند که ایران بتواند از انزوای سیاسی یا اقتصادی که محاصره یا تحریم برایش ایجاد کرده خارج شود</title>
+      <link>https://sputnikiran.github.io/news/105238-کارشناس-اجلاس-اکو،-دیداره.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105238-کارشناس-اجلاس-اکو،-دیداره.html</guid>
+      <pubDate>Sat, 05 Dec 2026 11:47:00 GMT</pubDate>
+      <description>🔸خبرنگار اسپوتنیک در تهران در گفتگو با پرستو بهرامی راد، کارشناس مسائل اقتصادی، در خصوص برگزاری اجلاس اکو در تهران و عضویت ایران در سازمانهایی چون بریکس، اکو، شانگهای و تاثیر این موارد بر تحریم های وضع شده علیه تهران و محاصره دریایی به گفتگو نشست: راجع به این اجلاس ها نباید خیلی بزرگنمایی کرد. ولی قرار نیست اتفاق بزرگ رقم بخورد. حتی با برگزاری اجلاس های بزرگ در تهران. به دلیل این که ما در تحریم های امریکا و محاصره قرار داریم که باعث شده که ما از زنجیره بازارهای جهانی خیلی عقب باشیم و خیلی روابط</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105238.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105238.jpg" medium="image" />
+    </item>
     <item>
       <title>کارشناس اردنی: روسیه باید پاسخی قاطع به تلاش‌ها برای تصرف بخشی از خاک خود بدهد</title>
       <link>https://sputnikiran.github.io/news/105237-کارشناس-اردنی-روسیه-باید.html</link>
@@ -444,13 +453,6 @@
       <description>🔶ماریا زاخارووا، سخنگوی وزارت خارجه روسیه، اعلام کرد که سفیران فرانسه و بریتانیا به این وزارتخانه احضار شدند. 🔶موضوع گفتگو، انتشار متن مکالمه امانوئل مکرون و اندی برنهام در شبکه‌های اجتماعی است. 🛰 Sputnik…</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105192.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105192.jpg" medium="image" />
-    </item>
-    <item>
-      <title>رسانه: هوانگ در جلسه استماع سنا اعتراف کرد که عملاً هیچ چیزی در مورد این مجوز امنیتی نمی‌دانسته است</title>
-      <link>https://sputnikiran.github.io/news/105191-رسانه-هوانگ-در-جلسه-استما.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105191-رسانه-هوانگ-در-جلسه-استما.html</guid>
-      <pubDate>Fri, 04 Dec 2026 12:48:00 GMT</pubDate>
-      <description>🔸جنسن هوانگ از سال 2019، دارای مجوز امنیتی برای دسترسی به اطلاعات طبقه‌بندی‌شده در مورد برنامه هسته‌ای ایالات متحده بوده است. او این مجوز را برای کار با آزمایشگاه…</description>
     </item>
   </channel>
 </rss>
