@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:18:27 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:49:32 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>ائتلاف به رهبری عربستان آغاز عملیات نظامی علیه انصارالله را اعلام کرد</title>
+      <link>https://sputnikiran.github.io/news/105252-ائتلاف-به-رهبری-عربستان-آ.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105252-ائتلاف-به-رهبری-عربستان-آ.html</guid>
+      <pubDate>Sat, 05 Dec 2026 15:48:00 GMT</pubDate>
+      <description>🔶سرتیپ ترکی المالکی، سخنگوی رسمی ائتلاف به رهبری ریاض، اعلام کرد: «ما عملیات تلافی‌جویانه قاطعی را علیه جنبش یمنی انصارالله (حوثی‌ها) آغاز کرده‌ایم. این اقدامات در پاسخ به حملات شورشیان…</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105252.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105252.jpg" medium="image" />
+    </item>
     <item>
       <title>ولادیمیر پوتین در مراسم به آب انداختن یخشکن اتمی «لنینگراد» در سنت پترزبورگ شرکت کرد</title>
       <link>https://sputnikiran.github.io/news/105251-ولادیمیر-پوتین-در-مراسم-ب.html</link>
@@ -442,15 +451,6 @@
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105202-سفیر-فرانسه-پس-از.html</guid>
       <pubDate>Fri, 04 Dec 2026 15:18:00 GMT</pubDate>
       <description>دقیقه وزارت امور خارجه روسیه را ترک کرد 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-    </item>
-    <item>
-      <title>بیل گیتس هوش مصنوعی را خطرناک‌ترین اختراع بشر خواند</title>
-      <link>https://sputnikiran.github.io/news/105201-بیل-گیتس-هوش-مصنوعی-را-خط.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105201-بیل-گیتس-هوش-مصنوعی-را-خط.html</guid>
-      <pubDate>Fri, 04 Dec 2026 15:18:00 GMT</pubDate>
-      <description>🔶بیل گیتس، بنیان‌گذار مایکروسافت، هشدار داد که جنگ‌ها در عصر هوش مصنوعی می‌توانند بسیار وحشتناک‌تر از گذشته باشند و خواستار تنظیم‌گری این فناوری شد. 🔶وی همچنین ابراز اطمینان کرد که بشریت می‌تواند برای استفاده ایمن از هوش مصنوعی تلاش‌های خود را متحد کند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105201.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105201.jpg" medium="image" />
     </item>
   </channel>
 </rss>
