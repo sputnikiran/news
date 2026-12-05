@@ -5,13 +5,20 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 05 Dec 2026 09:18:23 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 09:48:57 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>وزارت خارجه روسیه از سفیران بریتانیا و فرانسه خواست اصالت متن مکالمه مکرون و برنهام را تأیید یا رد کنند</title>
+      <link>https://sputnikiran.github.io/news/105233-وزارت-خارجه-روسیه-از-سفیر.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105233-وزارت-خارجه-روسیه-از-سفیر.html</guid>
+      <pubDate>Sat, 05 Dec 2026 09:48:00 GMT</pubDate>
+      <description>🔶وزارت امور خارجه روسیه از سفیران بریتانیا و فرانسه خواست تا اصالت متن مکالمه امانوئل مکرون و اندی برنهام را تأیید یا رد کنند. 🔶این وزارتخانه اعلام کرد…</description>
+    </item>
     <item>
       <title>جزئیات سقوط جنگنده اف-</title>
       <link>https://sputnikiran.github.io/news/105232-جزئیات-سقوط-جنگنده-اف.html</link>
@@ -442,15 +449,6 @@
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105186-غرق-شدن-کشتی-فلهبر-حامل-ذ.html</guid>
       <pubDate>Fri, 04 Dec 2026 11:47:00 GMT</pubDate>
       <description>خدمه مفقود و نجات 2 نفر 🔶یک کشتی فله‌بر حامل 2,800 تن ذرت وارداتی از روسیه که با نام تجاری «مروارید دریا» شناخته می‌شد، در لنگرگاه بندر انزلی غرق شد. علت اولیه این حادثه طوفان و مشکلات فنی کشتی اعلام شده. 🔶کوهساری،…</description>
-    </item>
-    <item>
-      <title>پسکوف: کرملین ادعاهای پاریس و لندن مبنی بر جعلی بودن ضبط مکالمه بین ماکرون و برنهام را باور نمی‌کند</title>
-      <link>https://sputnikiran.github.io/news/105185-پسکوف-کرملین-ادعاهای-پاری.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105185-پسکوف-کرملین-ادعاهای-پاری.html</guid>
-      <pubDate>Fri, 04 Dec 2026 11:47:00 GMT</pubDate>
-      <description>🛰سایر نکات اظهارات دمیتری پسکوف، سخنگوی کرملین: 💬حملات تروریستی نیروهای مسلح اوکراین در بالتیک حتی در اروپا نیز محکوم شده است، جایی که توافق وجود دارد که…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105185.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105185.jpg" medium="image" />
     </item>
   </channel>
 </rss>
