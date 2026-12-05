@@ -5,13 +5,20 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 05 Dec 2026 06:48:32 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:48:22 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>به گزارش رسانه‌های سوری، توپخانه اسرائیل اطراف روستای «جُباتا الخشب» در استان قنیطره را گلوله‌باران کرد</title>
+      <link>https://sputnikiran.github.io/news/105228-به-گزارش-رسانههای-سوری،-ت.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105228-به-گزارش-رسانههای-سوری،-ت.html</guid>
+      <pubDate>Sat, 05 Dec 2026 07:47:00 GMT</pubDate>
+      <description>🔸طی 24 ساعت گذشته، تنش‌ها در جنوب سوریه (در حوضه رود یرموک، استان درعا) افزایش یافته و هم‌زمان تحرکات دیپلماتیکی نیز از سوی دمشق صورت گرفته است. 🔸بر اساس بیانیه ارتش اسرائیل: • شش فرد مسلح در جریان درگیری‌ها در نزدیکی منطقه حائل در بلندی‌های جولان و ورود موقت به روستای «عابدین»، از پای درآمدند. • یک پهپاد اسرائیلی سرنگون شد و یک بالگرد رزمی نیز آسیب دید. • طرف اسرائیلی مسئولیت حفظ امنیت را متوجه دمشق دانسته و اعلام کرده است که عملیات‌ها ادامه خواهد یافت. تاکنون هیچ گروهی مسئولیت این حمله را بر</description>
+    </item>
     <item>
       <title>پهپاد اوکراینی طی شب گذشته در مناطق مختلف روسیه منهدم شدند</title>
       <link>https://sputnikiran.github.io/news/105227-پهپاد-اوکراینی-طی-شب-گذشت.html</link>
@@ -444,15 +451,6 @@
       <description></description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105181.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105181.jpg" medium="image" />
-    </item>
-    <item>
-      <title>پسکوف: کرملین ادعاهای پاریس و لندن مبنی بر جعلی بودن ضبط مکالمه بین ماکرون و برنهام را باور نمی‌کند</title>
-      <link>https://sputnikiran.github.io/news/105180-پسکوف-کرملین-ادعاهای-پاری.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105180-پسکوف-کرملین-ادعاهای-پاری.html</guid>
-      <pubDate>Fri, 04 Dec 2026 10:17:00 GMT</pubDate>
-      <description>🛰سایر نکات اظهارات دمیتری پسکوف، سخنگوی کرملین: 💬حملات تروریستی نیروهای مسلح اوکراین در بالتیک حتی در اروپا نیز محکوم شده است، جایی که توافق وجود دارد که گسترش جغرافیای درگیری خطرناک است. 💬با توجه به محتوای مکالمه بین ماکرون و برنهام، بحث در مورد توصیه مشارکت اروپا در مذاکرات مشکل‌ساز است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105180.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105180.jpg" medium="image" />
     </item>
   </channel>
 </rss>
