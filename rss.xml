@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 05 Dec 2026 10:48:44 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:18:37 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>کارشناس اردنی: روسیه باید پاسخی قاطع به تلاش‌ها برای تصرف بخشی از خاک خود بدهد</title>
+      <link>https://sputnikiran.github.io/news/105237-کارشناس-اردنی-روسیه-باید.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105237-کارشناس-اردنی-روسیه-باید.html</guid>
+      <pubDate>Sat, 05 Dec 2026 11:17:00 GMT</pubDate>
+      <description>🔸نضال الطعانی، تحلیلگر سیاسی و عضو پیشین پارلمان اردن، به خبرگزاری اسپوتنیک گفت: «مکالمه فاش‌شده میان رئیس‌جمهور فرانسه و نخست‌وزیر بریتانیا در مقطعی بسیار حساس ث برای کل جهان رخ داده و تهدیدی برای صلح جهانی محسوب می‌شود. 🔸این مسئله به ضرر شهروندان اتحادیه اروپا و کل جهان است؛ چرا که نشان‌دهنده طرحی برای ترسیم مجدد نقشه جهان از طریق تلاش برای تصرف بخش قابل‌توجهی از خاک روسیه است. 🔸تصرف بخش بزرگی از خاک روسیه تنها از طریق یک رویارویی جهانی ممکن خواهد بود؛ مناقشه‌ای که تمام ملت‌های روی زمین، از</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105237.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105237.jpg" medium="image" />
+    </item>
     <item>
       <title>ذخایر گاز فرانسه به پایین‌ترین سطح</title>
       <link>https://sputnikiran.github.io/news/105236-ذخایر-گاز-فرانسه-به-پایین.html</link>
@@ -442,15 +451,6 @@
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105191-رسانه-هوانگ-در-جلسه-استما.html</guid>
       <pubDate>Fri, 04 Dec 2026 12:48:00 GMT</pubDate>
       <description>🔸جنسن هوانگ از سال 2019، دارای مجوز امنیتی برای دسترسی به اطلاعات طبقه‌بندی‌شده در مورد برنامه هسته‌ای ایالات متحده بوده است. او این مجوز را برای کار با آزمایشگاه…</description>
-    </item>
-    <item>
-      <title>خبرنگار اسپوتنیک: تا کنون مقامات خیلی زیادی برای شرکت در هجدهمین اجلاس سران سازمان همکاری اقتصادی (اکو) وارد تهران شدند</title>
-      <link>https://sputnikiran.github.io/news/105190-خبرنگار-اسپوتنیک-تا-کنون.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105190-خبرنگار-اسپوتنیک-تا-کنون.html</guid>
-      <pubDate>Fri, 04 Dec 2026 12:48:00 GMT</pubDate>
-      <description>💬امام علی رحمان رئیس جمهور تاچیکستان، رئیس جمهور عراق به عنوان مهمان ویژه، نخست وزیر پاکستان، وزیر امور خارجه افغانستان، نخست وزیر جمهوری…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105190.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105190.jpg" medium="image" />
     </item>
   </channel>
 </rss>
