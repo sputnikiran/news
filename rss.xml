@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 05 Dec 2026 16:48:50 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 17:19:04 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>انهدام مواضع نیروهای مسلح اوکراینی توسط خدمه تانک‌های T-</title>
+      <link>https://sputnikiran.github.io/news/105255-انهدام-مواضع-نیروهای-مسلح.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105255-انهدام-مواضع-نیروهای-مسلح.html</guid>
+      <pubDate>Sat, 05 Dec 2026 17:18:00 GMT</pubDate>
+      <description>B3M گروه «ووستوک» روسیه 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105255.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105255.jpg" medium="image" />
+    </item>
     <item>
       <title>ویدیو منتشرشده از پرتاب مواد منفجره توسط یک پهپاد اسرائیلی در حومه شهرک برعشیت در جنوب لبنان</title>
       <link>https://sputnikiran.github.io/news/105254-ویدیو-منتشرشده-از-پرتاب-م.html</link>
@@ -444,15 +453,6 @@
       <description>🗣آلخاندرو سالگو والنسیا، دکترای علوم سیاسی از دانشگاه ملی خودمختار مکزیک، به اسپوتنیک گفت که دولت‌های اروپایی می‌خواهند درگیری با روسیه را طولانی کنند، زیرا وجود یک دشمن مشترک را برای بقای سیاسی اتحادیه اروپا ضروری می‌دانند. 🔶نکات کلیدی: 👉رهبری اتحادیه اروپا و دولت‌های فرانسه، آلمان و بریتانیا نیروهای اصلی حامی ادامه درگیری هستند. 👉ساختار سیاسی اتحادیه اروپا به طور فزاینده‌ای به چشم‌انداز جنگ برای جلب حمایت و حفظ کنترل تکیه می‌کند، در حالی که بسیاری از اروپایی‌ها خود این اتحادیه را مانعی برا</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105205.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105205.jpg" medium="image" />
-    </item>
-    <item>
-      <title>پزشکیان: کریدورهای ترانزیتی اکو مسیر اتصال شرق و غرب را تقویت می‌کنند</title>
-      <link>https://sputnikiran.github.io/news/105204-پزشکیان-کریدورهای-ترانزیت.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105204-پزشکیان-کریدورهای-ترانزیت.html</guid>
-      <pubDate>Fri, 04 Dec 2026 15:48:00 GMT</pubDate>
-      <description>🔶مسعود پزشکیان، رئیس‌جمهور ایران، در سخنرانی پایانی هجدهمین اجلاس اکو در تهران اعلام کرد که توسعه کریدورهای ترانزیتی، زیرساخت‌های حمل‌ونقل چندوجهی و دیجیتالی‌سازی مرزها می‌تواند جایگاه کشورهای عضو را در اتصال مسیرهای شرق به غرب و شمال به جنوب تقویت کند. 🔶وی افزود که در حوزه انرژی نیز توسعه تجارت، اتصال شبکه‌های برق و گاز و سرمایه‌گذاری مشترک در انرژی‌های تجدیدپذیر به تقویت امنیت انرژی و توسعه پایدار کمک می‌کند. 🔶پزشکیان همچنین تأکید کرد که بهره‌گیری از میراث تاریخی، ظرفیت‌های طبیعی و تسهیل تر</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105204.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105204.jpg" medium="image" />
     </item>
   </channel>
 </rss>
