@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 05 Dec 2026 08:48:44 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 09:18:23 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>جزئیات سقوط جنگنده اف-</title>
+      <link>https://sputnikiran.github.io/news/105232-جزئیات-سقوط-جنگنده-اف.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105232-جزئیات-سقوط-جنگنده-اف.html</guid>
+      <pubDate>Sat, 05 Dec 2026 09:17:00 GMT</pubDate>
+      <description>آمریکا در منطقه تنگه هرمز 🔸بر اساس گزارش رسانه های آمریکایی، این جنگنده در حین انجام مأموریت دچار سانحه شد. خلبان پیش از سقوط با چتر نجات بیرون پرید و پس از آن توسط یک شناور بدون سرنشین نیروی دریایی آمریکا از آب گرفته شد. 🔸رسانه غربی گزارش داد که پنتاگون گمان می‌برد علت سقوط این جنگنده، اصابت موشک پدافند هوایی ایران بوده باشد. 🔸دونالد ترامپ نجات خلبان را تأیید کرد، اما این احتمال را نیز رد نکرد که سقوط هواپیما بر اثر نقص فنی رخ داده باشد. بررسی‌ها برای تعیین علت دقیق حادثه ادامه دارد. 🛰 Sput</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105232.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105232.jpg" medium="image" />
+    </item>
     <item>
       <title>ترامپ: در توافق با اوکراین، دسترسی واشنگتن به فلزات کمیاب به ارزش میلیاردها دلار تضمین می شود</title>
       <link>https://sputnikiran.github.io/news/105231-ترامپ-در-توافق-با-اوکراین.html</link>
@@ -442,15 +451,6 @@
       <description>🛰سایر نکات اظهارات دمیتری پسکوف، سخنگوی کرملین: 💬حملات تروریستی نیروهای مسلح اوکراین در بالتیک حتی در اروپا نیز محکوم شده است، جایی که توافق وجود دارد که…</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105185.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105185.jpg" medium="image" />
-    </item>
-    <item>
-      <title>خلبان یک هواپیمای ایرباس A</title>
-      <link>https://sputnikiran.github.io/news/105184-خلبان-یک-هواپیمای-ایرباس.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105184-خلبان-یک-هواپیمای-ایرباس.html</guid>
-      <pubDate>Fri, 04 Dec 2026 11:17:00 GMT</pubDate>
-      <description>رعد و برق را به صورت معکوس ثبت کرد 🛩در طول پرواز، خدمه یک پدیده جوی نادر به نام &amp;quot;جت آبی&amp;quot; را مشاهده کردند. برخلاف رعد و برق معمولی، این نوع تخلیه به سمت پایین و به سمت زمین برخورد نمی‌کند، بلکه به سمت بالا، از بالای یک ابر رعد و برق مستقیماً به استراتوسفر، برخورد می‌کند. 🛩دیدن جت آبی از نزدیک یک اتفاق نادر است و ثبت آن با دوربین حتی دشوارتر است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105184.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105184.jpg" medium="image" />
     </item>
   </channel>
 </rss>
