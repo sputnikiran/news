@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:49:32 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:18:38 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>حمله نیروهای روسیه به پست‌های برق تأمین‌کننده تأسیسات نظامی-صنعتی اوکراین</title>
+      <link>https://sputnikiran.github.io/news/105253-حمله-نیروهای-روسیه-به-پست.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105253-حمله-نیروهای-روسیه-به-پست.html</guid>
+      <pubDate>Sat, 05 Dec 2026 16:17:00 GMT</pubDate>
+      <description>🔶وزارت دفاع روسیه گزارش داد که امروز نیروهای مسلح این کشور با استفاده از هواپیماهای بدون سرنشین، تأسیسات زیرساخت انرژی و یک کشتی مرتبط با نیروهای اوکراین را هدف قرار دادند. 🔶به گزارش این وزارتخانه، ایستگاه‌های توزیع برق در مناطق چرنیهیف و پولتاوا که برق تأسیسات نظامی-صنعتی اوکراین را تأمین می‌کردند، هدف قرار گرفتند. 🔶همچنین در نتیجه این حملات، یک کشتی باری حامل محموله‌های نظامی به مقصد اوکراین در شمال شرق اودسا در دریای سیاه مورد اصابت قرار گرفت. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105253.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105253.jpg" medium="image" />
+    </item>
     <item>
       <title>ائتلاف به رهبری عربستان آغاز عملیات نظامی علیه انصارالله را اعلام کرد</title>
       <link>https://sputnikiran.github.io/news/105252-ائتلاف-به-رهبری-عربستان-آ.html</link>
@@ -444,13 +453,6 @@
       <description>🔶محاسبات استراتژیک برخی از رهبران اروپایی در مورد ادامه درگیری در اوکراین با منافع بلندمدت جامعه اروپایی در تضاد است. نیکولوز مترولی، مدیر مرکز تاریخ، ژئوپلیتیک و تحقیقات اقتصادی قفقاز، این مطلب را ضمن اظهار نظر در مورد متن فاش شده تماس تلفنی امانوئل مکرون، رئیس‌جمهور فرانسه، و اندی برنهام، نخست‌وزیر بریتانیا، به رسانه‌ها اعلام کرد. 🔶مترولی گفت: &amp;quot;در مورد محاسبات استراتژیک احتمالی برخی از رهبران اروپایی، ادامه درگیری ممکن است توسط آنها به عنوان فرصتی برای تضعیف پتانسیل نظامی و اقتصادی روسی</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105203.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105203.jpg" medium="image" />
-    </item>
-    <item>
-      <title>سفیر فرانسه پس از</title>
-      <link>https://sputnikiran.github.io/news/105202-سفیر-فرانسه-پس-از.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105202-سفیر-فرانسه-پس-از.html</guid>
-      <pubDate>Fri, 04 Dec 2026 15:18:00 GMT</pubDate>
-      <description>دقیقه وزارت امور خارجه روسیه را ترک کرد 🛰 Sputnik Iran | Rubika | Bale | Web</description>
     </item>
   </channel>
 </rss>
