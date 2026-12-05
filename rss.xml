@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 05 Dec 2026 17:48:52 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:18:43 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>کارشناس: غرب رقابت ناعادلانه و رویارویی ژئوپلیتیک را به قطب شمال می‌کشاند</title>
+      <link>https://sputnikiran.github.io/news/105257-کارشناس-غرب-رقابت-ناعادلا.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105257-کارشناس-غرب-رقابت-ناعادلا.html</guid>
+      <pubDate>Sat, 05 Dec 2026 18:17:00 GMT</pubDate>
+      <description>🗣ایرینا استرلنیکووا، مدیر مرکز مطالعات میان‌رشته‌ای قطب شمال، به اسپوتنیک گفت که اگرچه شورای قطب شمال همچنان به عنوان تنها پلتفرم باقی‌مانده برای تعامل کشورهای این منطقه عمل می‌کند، اما گفتگوی جامع در آن برای سال‌های آینده غیرممکن خواهد بود. 🔶سایر کشورهای قطب شمال که همگی عضو ناتو هستند، بر دشمنی و «مهار» روسیه در منطقه قطب شمال متمرکز شده‌اند و این موضوع روسیه را به واکنش متقابل واداشته است. 🔶استرلنیکووا تأکید کرد: «قطب شمال در حال تبدیل شدن به عرصه رقابت ناعادلانه و رویارویی ژئوپلیتیک است، </description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105257.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105257.jpg" medium="image" />
+    </item>
     <item>
       <title>تحلیلگر کامرونی: فرانسه و بریتانیا خواهان جنگ با روسیه هستند اما آمادگی آن را ندارند</title>
       <link>https://sputnikiran.github.io/news/105256-تحلیلگر-کامرونی-فرانسه-و.html</link>
@@ -444,15 +453,6 @@
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105207-لاوروف-در-اجلاس-سران-گروه.html</guid>
       <pubDate>Fri, 04 Dec 2026 16:48:00 GMT</pubDate>
       <description>در میامی ریاست هیئت روسی را بر عهده خواهد داشت 🔶نشست رهبران گروه 20 در 14 تا 15 دسامبر در فلوریدا برگزار می شود. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-    </item>
-    <item>
-      <title>اوکراین، سپر راهبردی اروپا برای خرید زمان هسته‌ای؟</title>
-      <link>https://sputnikiran.github.io/news/105206-اوکراین،-سپر-راهبردی-اروپ.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105206-اوکراین،-سپر-راهبردی-اروپ.html</guid>
-      <pubDate>Fri, 04 Dec 2026 16:48:00 GMT</pubDate>
-      <description>🔶سميه پسندیده، کارشناس سیاسی، انتشار متن گفتگوی رهبران اروپایی درباره تداوم مناقشه اوکراین تا سال 2029 نشان می‌دهد که پاریس و لندن در کنار اهداف ژئوپلیتیکی، احتمالاً به دنبال خرید زمان برای نوسازی و ارتقای توان بازدارندگی هسته‌ای فرانسه هستند و اوکراین در این میان به ابزاری برای پیشبرد رقابت بلندمدت امنیتی غرب با روسیه تبدیل می‌شود. 🔶این راهبرد که ترکیبی از فرسایش توان نظامی و اقتصادی روسیه از طریق جنگ نیابتی و تقویت جایگاه اروپا در نظم امنیتی آینده است، با تناقضی اساسی روبروست، زیرا طولانی کر</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105206.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105206.jpg" medium="image" />
     </item>
   </channel>
 </rss>
