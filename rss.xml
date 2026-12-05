@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 05 Dec 2026 10:18:32 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 10:48:44 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>ذخایر گاز فرانسه به پایین‌ترین سطح</title>
+      <link>https://sputnikiran.github.io/news/105236-ذخایر-گاز-فرانسه-به-پایین.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105236-ذخایر-گاز-فرانسه-به-پایین.html</guid>
+      <pubDate>Sat, 05 Dec 2026 10:47:00 GMT</pubDate>
+      <description>سال اخیر رسید ⛽️بر اساس داده‌های «گاز اینفراستراکچر اروپا»، ذخایر گاز فرانسه به زیر 70 درصد رسیده است که دومین سطح پایین برای اواخر پاییز از سال 2011 تاکنون محسوب می‌شود. ⛽️بر اساس آخرین آمار، ذخایر آلمان نیز در سطح…</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105236.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105236.jpg" medium="image" />
+    </item>
     <item>
       <title>روسیه چگونه مواضع اوکراین در منطقه زاپوروژیه را بمباران می کند؟</title>
       <link>https://sputnikiran.github.io/news/105235-روسیه-چگونه-مواضع-اوکراین.html</link>
@@ -442,15 +451,6 @@
       <description>💬امام علی رحمان رئیس جمهور تاچیکستان، رئیس جمهور عراق به عنوان مهمان ویژه، نخست وزیر پاکستان، وزیر امور خارجه افغانستان، نخست وزیر جمهوری…</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105190.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105190.jpg" medium="image" />
-    </item>
-    <item>
-      <title>رئیس دومای دولتی روسیه: ما یک درخواست رسمی را برای پارلمان اروپا، فرانسه و بریتانیا تهیه خواهیم کرد</title>
-      <link>https://sputnikiran.github.io/news/105189-رئیس-دومای-دولتی-روسیه-ما.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105189-رئیس-دومای-دولتی-روسیه-ما.html</guid>
-      <pubDate>Fri, 04 Dec 2026 12:18:00 GMT</pubDate>
-      <description>🗣ویاچسلاو ولودین، رئیس دومای دولتی اعلام کرد که روز دوشنبه، نمایندگان دومای دولتی روسیه توجه پارلمان‌های فرانسه و بریتانیا را به بیانیه مکرون و برنهام در مورد سرنوشت روسیه جلب خواهند کرد. 🗣ولودین گفت: وقتی آنها درباره مسائل مربوط به سلاح‌های هسته‌ای بحث می‌کنند، این یک جنایت علیه بشریت است. 🛰Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105189.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105189.jpg" medium="image" />
     </item>
   </channel>
 </rss>
