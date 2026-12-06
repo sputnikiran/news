@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 06 Dec 2026 17:18:48 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 17:48:19 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>سخنگوی وزارت خارجه روسیه، زلنسکی را تجسم «سه‌گانه سایکوپاتی، خودشیفتگی و ماکیاولیسم» می‌داند</title>
+      <link>https://sputnikiran.github.io/news/105309-سخنگوی-وزارت-خارجه-روسیه،.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105309-سخنگوی-وزارت-خارجه-روسیه،.html</guid>
+      <pubDate>Sun, 06 Dec 2026 17:47:00 GMT</pubDate>
+      <description>🔸ماریا زاخارووا، سخنگوی وزارت امور خارجه روسیه، به نارضایتی ولودیمیر زلنسکی از دعوت دونالد ترامپ از ولادیمیر پوتین، رئیس‌جمهور روسیه، برای شرکت در اجلاس گروه 20 در میامی واکنش نشان داد؛ دعوتی که برای خود زلنسکی ارسال نشده است. 🔸زلنسکی که از این موضوع ناخشنود بود، در شبکه‌های اجتماعی اعلام کرد که واشنگتن احتمالاً به این دلیل از دعوت او خودداری کرده که نگران بوده در صورت حضور او، روسیه از شرکت در اجلاس سر باز زند. 🔸قرار است اجلاس گروه 20 در روزهای 14 و 15 دسامبر در میامی برگزار شود. 🛰 Sputnik </description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105309.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105309.jpg" medium="image" />
+    </item>
     <item>
       <title>سپاه: دهمین پهپاد آمریکایی MQM-</title>
       <link>https://sputnikiran.github.io/news/105308-سپاه-دهمین-پهپاد-آمریکایی.html</link>
@@ -450,15 +459,6 @@
       <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105254.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105254.jpg" medium="image" />
-    </item>
-    <item>
-      <title>حمله نیروهای روسیه به پست‌های برق تأمین‌کننده تأسیسات نظامی-صنعتی اوکراین</title>
-      <link>https://sputnikiran.github.io/news/105253-حمله-نیروهای-روسیه-به-پست.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105253-حمله-نیروهای-روسیه-به-پست.html</guid>
-      <pubDate>Sat, 05 Dec 2026 16:17:00 GMT</pubDate>
-      <description>🔶وزارت دفاع روسیه گزارش داد که امروز نیروهای مسلح این کشور با استفاده از هواپیماهای بدون سرنشین، تأسیسات زیرساخت انرژی و یک کشتی مرتبط با نیروهای اوکراین را هدف قرار دادند. 🔶به گزارش این وزارتخانه، ایستگاه‌های توزیع برق در مناطق چرنیهیف و پولتاوا که برق تأسیسات نظامی-صنعتی اوکراین را تأمین می‌کردند، هدف قرار گرفتند. 🔶همچنین در نتیجه این حملات، یک کشتی باری حامل محموله‌های نظامی به مقصد اوکراین در شمال شرق اودسا در دریای سیاه مورد اصابت قرار گرفت. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105253.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105253.jpg" medium="image" />
     </item>
   </channel>
 </rss>
