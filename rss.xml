@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 06 Dec 2026 08:19:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 08:48:39 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>گزارش: طوفان، خسارات گسترده‌ای را در ایالت اوکلاهاما در آمریکا به جا گذاشت</title>
+      <link>https://sputnikiran.github.io/news/105280-گزارش-طوفان،-خسارات-گسترد.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105280-گزارش-طوفان،-خسارات-گسترد.html</guid>
+      <pubDate>Sun, 06 Dec 2026 08:47:00 GMT</pubDate>
+      <description>🌧خانه‌ها به شدت آسیب دیده‌اند و در برخی فقط دیوارها به جا مانده‌اند. همچنین، به تعدادی از خودروها نیز خسارت وارد شده است. 🌧در این ایالت، تگرگ‌هایی به اندازه توپ تنیس بارید. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105280.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105280.jpg" medium="image" />
+    </item>
     <item>
       <title>کارشناس: طرح‌های مکرون و برنهام در مورد کریمه و کالینینگرادِ روسیه، مضحک هستند</title>
       <link>https://sputnikiran.github.io/news/105279-کارشناس-طرحهای-مکرون-و-بر.html</link>
@@ -446,13 +455,6 @@
       <description>🔸 نمایندگان واشنگتن پای بیانیه مشترکی را که در آن کشورها از مسکو خواسته بودند وارد مذاکرات شود و تاریخ دور بعدی گفت‌وگوها را تعیین کند، امضا نکردند. 🔸 پیشتر جرد کوشنر فرستاده ترامپ اعلام کرد که آمریکا با اوکراین و کشورهای اروپایی درباره گام‌های بعدی برای حل‌وفصل مسالمت‌آمیز درگیری به توافق خواهند رسید. 🔸 به گفته وی، در نشستی با حضور نمایندگان اوکراین، فرانسه، آلمان، بریتانیا، ایتالیا، لهستان، ناتو و اتحادیه اروپا، نتایج تماس‌های اخیر با روسیه، تضمین‌های امنیتی و طرح بازسازی پس از جنگ اوکراین </description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105229.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105229.jpg" medium="image" />
-    </item>
-    <item>
-      <title>به گزارش رسانه‌های سوری، توپخانه اسرائیل اطراف روستای «جُباتا الخشب» در استان قنیطره را گلوله‌باران کرد</title>
-      <link>https://sputnikiran.github.io/news/105228-به-گزارش-رسانههای-سوری،-ت.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105228-به-گزارش-رسانههای-سوری،-ت.html</guid>
-      <pubDate>Sat, 05 Dec 2026 07:47:00 GMT</pubDate>
-      <description>🔸طی 24 ساعت گذشته، تنش‌ها در جنوب سوریه (در حوضه رود یرموک، استان درعا) افزایش یافته و هم‌زمان تحرکات دیپلماتیکی نیز از سوی دمشق صورت گرفته است. 🔸بر اساس بیانیه ارتش اسرائیل: • شش فرد مسلح در جریان درگیری‌ها در نزدیکی منطقه حائل در بلندی‌های جولان و ورود موقت به روستای «عابدین»، از پای درآمدند. • یک پهپاد اسرائیلی سرنگون شد و یک بالگرد رزمی نیز آسیب دید. • طرف اسرائیلی مسئولیت حفظ امنیت را متوجه دمشق دانسته و اعلام کرده است که عملیات‌ها ادامه خواهد یافت. تاکنون هیچ گروهی مسئولیت این حمله را بر</description>
     </item>
   </channel>
 </rss>
