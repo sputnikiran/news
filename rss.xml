@@ -5,13 +5,31 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 06 Dec 2026 09:48:30 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 10:18:50 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>سیل ناشی از باران‌های شدید، دست‌کم</title>
+      <link>https://sputnikiran.github.io/news/105286-سیل-ناشی-از-بارانهای-شدید.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105286-سیل-ناشی-از-بارانهای-شدید.html</guid>
+      <pubDate>Sun, 06 Dec 2026 10:18:00 GMT</pubDate>
+      <description>کشته در اکوادور برجای گذاشت 🔸طبق گزارش مقامات چندین منطقه از استان ساحلی مانابی در اکوادور، پس از باران‌های شدید در روز شنبه (5 دسامبر)، دچار سیل شد. این حادثه، دست‌کم سه کشته و چندین مفقود شده برجای گذاشت و به حدود 450 خانه آسیب رساند،. 🔸این حادثه، بخشی از مجموعه‌ای از سیل‌ها است که با «ال نینو» مرتبط است و از زمان صدور هشدار قرمز در 29 آگوست، 38 کشته در اکوادور برجای گذاشته است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105286.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105286.jpg" medium="image" />
+    </item>
+    <item>
+      <title>پسکوف: مکرون و برنهام در حال برنامه‌ریزی‌های تهاجمی علیه روسیه هستند؛ این دیگر فقط یک صحبت ساده نیست</title>
+      <link>https://sputnikiran.github.io/news/105285-پسکوف-مکرون-و-برنهام-در-ح.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105285-پسکوف-مکرون-و-برنهام-در-ح.html</guid>
+      <pubDate>Sun, 06 Dec 2026 10:18:00 GMT</pubDate>
+      <description>🛰دمیتری پسکوف، دبیر مطبوعاتی ریاست جمهوری روسیه، خاطرنشان کرد که امانوئل مکرون، رئیس جمهور فرانسه، و اندی برنهام، نخست وزیر بریتانیا، تقریباً همان حرف‌ها و با همان کلماتی را در مورد روس‌ها زدند که رهبران نازی رایش سوم می‌گفتند. سایر اظهارات دمیتری پسکوف: 💬روسیه بخش جدایی‌ناپذیر فرهنگ اروپایی است. 💬توضیح جسارت و حماقت امانوئل مکرون، رئیس جمهور فرانسه، و اندی برنهام، نخست وزیر بریتانیا، دشوار است. 💬اظهارات امانوئل مکرون، رئیس جمهور فرانسه، و اندی برنهام، نخست وزیر بریتانیا، در مورد آسیایی‌ها، </description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105285.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105285.jpg" medium="image" />
+    </item>
     <item>
       <title>وزارت دفاع روسیه: نیروهای مسلح روسیه به پست‌های برق در «کریوی روگ» و نیژین حمله کردند</title>
       <link>https://sputnikiran.github.io/news/105284-وزارت-دفاع-روسیه-نیروهای.html</link>
@@ -439,22 +457,6 @@
       <description>🔸آنتونیو گوترش در سخنانی گفت که از میان پنج عضو دائم شورای امنیت، سه کشور اروپایی هستند؛ در حالی که آفریقا و آمریکای لاتین هیچ‌گونه نماینده‌ای ندارند و آسیا نیز تنها دارای یک نماینده است. این ساختار بازتاب‌دهنده واقعیت‌های سال 1945 است، نه واقعیت‌های جهان امروز دارد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105234.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105234.jpg" medium="image" />
-    </item>
-    <item>
-      <title>وزارت خارجه روسیه از سفیران بریتانیا و فرانسه خواست اصالت متن مکالمه مکرون و برنهام را تأیید یا رد کنند</title>
-      <link>https://sputnikiran.github.io/news/105233-وزارت-خارجه-روسیه-از-سفیر.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105233-وزارت-خارجه-روسیه-از-سفیر.html</guid>
-      <pubDate>Sat, 05 Dec 2026 09:48:00 GMT</pubDate>
-      <description>🔶وزارت امور خارجه روسیه از سفیران بریتانیا و فرانسه خواست تا اصالت متن مکالمه امانوئل مکرون و اندی برنهام را تأیید یا رد کنند. 🔶این وزارتخانه اعلام کرد…</description>
-    </item>
-    <item>
-      <title>جزئیات سقوط جنگنده اف-</title>
-      <link>https://sputnikiran.github.io/news/105232-جزئیات-سقوط-جنگنده-اف.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105232-جزئیات-سقوط-جنگنده-اف.html</guid>
-      <pubDate>Sat, 05 Dec 2026 09:17:00 GMT</pubDate>
-      <description>آمریکا در منطقه تنگه هرمز 🔸بر اساس گزارش رسانه های آمریکایی، این جنگنده در حین انجام مأموریت دچار سانحه شد. خلبان پیش از سقوط با چتر نجات بیرون پرید و پس از آن توسط یک شناور بدون سرنشین نیروی دریایی آمریکا از آب گرفته شد. 🔸رسانه غربی گزارش داد که پنتاگون گمان می‌برد علت سقوط این جنگنده، اصابت موشک پدافند هوایی ایران بوده باشد. 🔸دونالد ترامپ نجات خلبان را تأیید کرد، اما این احتمال را نیز رد نکرد که سقوط هواپیما بر اثر نقص فنی رخ داده باشد. بررسی‌ها برای تعیین علت دقیق حادثه ادامه دارد. 🛰 Sput</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105232.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105232.jpg" medium="image" />
     </item>
   </channel>
 </rss>
