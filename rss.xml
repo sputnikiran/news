@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 06 Dec 2026 16:18:37 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:48:32 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>در شهر ازمیر ترکیه، یک اتوبوس از جاده منحرف شد و در مسیری شیب‌دار به پایین سفوط کرد</title>
+      <link>https://sputnikiran.github.io/news/105306-در-شهر-ازمیر-ترکیه،-یک-ات.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105306-در-شهر-ازمیر-ترکیه،-یک-ات.html</guid>
+      <pubDate>Sun, 06 Dec 2026 16:47:00 GMT</pubDate>
+      <description>🔸این اتوبوس پس از ‌شکستن یک دیوار حائل، با سه خودروی پارک‌شده، چندین درخت و یک تیر چراغ برق برخورد کرد. 🔸راننده و یکی از مسافران مجروح شدند؛ هر دو دچار جراحات جزئی شدند. این حادثه توسط دوربین‌های نظارتی ضبط شده است. بر اساس اطلاعات اولیه، راننده پدال‌ها را با هم اشتباه گرفته است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105306.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105306.jpg" medium="image" />
+    </item>
     <item>
       <title>رژه سنتی و تماشایی، خیابان‌های سوئیس را غرق در نور کرد</title>
       <link>https://sputnikiran.github.io/news/105304-رژه-سنتی-و-تماشایی،-خیابا.html</link>
@@ -450,15 +459,6 @@
       <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105251.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105251.jpg" medium="image" />
-    </item>
-    <item>
-      <title>ائتلاف به رهبری عربستان آغاز عملیات نظامی علیه انصارالله را اعلام کرد</title>
-      <link>https://sputnikiran.github.io/news/105250-ائتلاف-به-رهبری-عربستان-آ.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105250-ائتلاف-به-رهبری-عربستان-آ.html</guid>
-      <pubDate>Sat, 05 Dec 2026 15:17:00 GMT</pubDate>
-      <description>🔶سرتیپ ترکی المالکی، سخنگوی رسمی ائتلاف به رهبری ریاض، اعلام کرد: «ما عملیات تلافی‌جویانه قاطعی را علیه جنبش یمنی انصارالله (حوثی‌ها) آغاز کرده‌ایم. این اقدامات در پاسخ به حملات شورشیان به غیرنظامیان و اهداف غیرنظامی در خاک عربستان سعودی انجام شده است.» 🔶فرماندهی نیروهای مشترک ائتلاف از غیرنظامیان خواست تا از مناطق شرکت نفت یمن و نیروگاه مرکزی الصباح در صنعا تخلیه شوند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105250.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105250.jpg" medium="image" />
     </item>
   </channel>
 </rss>
