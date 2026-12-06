@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 06 Dec 2026 11:48:52 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:19:19 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>در عربستان سعودی، یک فوتبالیست به موشی که به داخل زمین دویده بود لگد زد</title>
+      <link>https://sputnikiran.github.io/news/105293-در-عربستان-سعودی،-یک-فوتب.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105293-در-عربستان-سعودی،-یک-فوتب.html</guid>
+      <pubDate>Sun, 06 Dec 2026 12:18:00 GMT</pubDate>
+      <description>🐀این حادثه در جریان یک مسابقه آماتور 5 به 5 رخ داد. ضربه باعث شد موش به بیرون از زمین پرتاب شود و داور بلافاصله به فوتبالیست کارت قرمز داد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105293.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105293.jpg" medium="image" />
+    </item>
     <item>
       <title>پوتین: «متجاوزان واقعی، آغازگران جنگ، از طریق نیروهای نیابتی برای تضعیف و درهم شکستن روسیه تلاش می‌کنند، اما این امرهرگز اتفاق نیفتاده و نخواهد افتاد»</title>
       <link>https://sputnikiran.github.io/news/105292-پوتین-متجاوزان-واقعی،-آغا.html</link>
@@ -448,15 +457,6 @@
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105240-به-گزارش-رسانههای-سوری،-ت.html</guid>
       <pubDate>Sat, 05 Dec 2026 12:47:00 GMT</pubDate>
       <description>🔸طی 24 ساعت گذشته، تنش‌ها در جنوب سوریه (در حوضه رود یرموک، استان درعا) افزایش یافته و هم‌زمان تحرکات دیپلماتیکی نیز از سوی دمشق صورت گرفته است. 🔸بر اساس…</description>
-    </item>
-    <item>
-      <title>تعداد</title>
-      <link>https://sputnikiran.github.io/news/105239-تعداد.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105239-تعداد.html</guid>
-      <pubDate>Sat, 05 Dec 2026 12:18:00 GMT</pubDate>
-      <description>نفر در آتش‌سوزی یک تونل جاده‌ای در چین جان باختند 🔸 این حادثه بامداد 5 دسامبر در استان فوجیان چین رخ داد. در یک بزرگراه، یک کامیون نیمه‌تریلر دچار آتش‌سوزی شد و در پی آن، سایر خودروها در تونل پر از دود گرفتار و مسدود شدند. 🔸 به گزارش رسانه‌های محلی،…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105239.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105239.jpg" medium="image" />
     </item>
   </channel>
 </rss>
