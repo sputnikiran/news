@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 06 Dec 2026 10:18:50 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 10:48:28 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>سردار رادان: افسران زن برای آموزش موتورسواری بانوان آماده شدند</title>
+      <link>https://sputnikiran.github.io/news/105287-سردار-رادان-افسران-زن-برا.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105287-سردار-رادان-افسران-زن-برا.html</guid>
+      <pubDate>Sun, 06 Dec 2026 10:47:00 GMT</pubDate>
+      <description>🗣فرمانده کل انتظامی ایران در مراسم آغاز صدور گواهینامه موتورسیکلت بانوان: موتورسیکلت از وسایل نقلیه پرخطر محسوب می‌شود و پلیس موظف است با تعیین ضوابط ایمنی، حوادث احتمالی را به حداقل برساند؛ در طرح صدور گواهینامه موتورسیکلت بانوان، شرایط ایمنی و حجم مناسب موتور پیش‌بینی شده است. 🗣جزئیات ثبت‌نام، آموزش‌های نظری و عملی و نحوه دریافت گواهینامه در روزهای آینده اطلاع‌رسانی می‌شود؛ افسران زن پلیس نیز آموزش‌های لازم را گذرانده و مربیان برای اجرای طرح آماده شده‌اند. 🗣رئیس پلیس راهور فراجا گفت که از ا</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105287.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105287.jpg" medium="image" />
+    </item>
     <item>
       <title>سیل ناشی از باران‌های شدید، دست‌کم</title>
       <link>https://sputnikiran.github.io/news/105286-سیل-ناشی-از-بارانهای-شدید.html</link>
@@ -448,15 +457,6 @@
       <description>🔸وزارت دفاع روسیه در تصاویری می‌دهد که حملات دقیق گروه رزمی وستوک روسیه با موفقیت پایگاه‌های پرتاب پهپاد نیروهای مسلح اوکراین را منهدم کرد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105235.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105235.jpg" medium="image" />
-    </item>
-    <item>
-      <title>دبیرکل سازمان ملل، معتقد است که حضور سه کشور عضو اتحادیه اروپا در شورای امنیت سازمان ملل، بیش از حد است</title>
-      <link>https://sputnikiran.github.io/news/105234-دبیرکل-سازمان-ملل،-معتقد.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105234-دبیرکل-سازمان-ملل،-معتقد.html</guid>
-      <pubDate>Sat, 05 Dec 2026 10:17:00 GMT</pubDate>
-      <description>🔸آنتونیو گوترش در سخنانی گفت که از میان پنج عضو دائم شورای امنیت، سه کشور اروپایی هستند؛ در حالی که آفریقا و آمریکای لاتین هیچ‌گونه نماینده‌ای ندارند و آسیا نیز تنها دارای یک نماینده است. این ساختار بازتاب‌دهنده واقعیت‌های سال 1945 است، نه واقعیت‌های جهان امروز دارد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105234.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105234.jpg" medium="image" />
     </item>
   </channel>
 </rss>
