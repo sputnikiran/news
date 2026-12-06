@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 06 Dec 2026 12:48:39 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:18:25 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>کارشناس: طولانی شدن درگیری در اوکراین، کشورهای حوزه بالتیک را بیش از پیش در فقر فرو می‌برد</title>
+      <link>https://sputnikiran.github.io/news/105296-کارشناس-طولانی-شدن-درگیری.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105296-کارشناس-طولانی-شدن-درگیری.html</guid>
+      <pubDate>Sun, 06 Dec 2026 13:17:00 GMT</pubDate>
+      <description>🔸روسلان پانکراتوف، معاون پیشین شورای شهر ریگا، به خبرگزاری اسپوتنیک گفت که تداوم درگیری‌ها در اوکراین می‌تواند موجب بی‌ثباتی اقتصاد کشورهای حوزه بالتیک، افزایش فقر و بحران جمعیتی در این منطقه شود. 🔸پانکراتوف با اشاره به گفتگویی که گفته می‌شود میان امانوئل مکرون، و اندی برنهام، نخست‌وزیر، فاش شده است، هشدار داد که طولانی شدن این مناقشه تا سال 2029، فشار مضاعفی را بر استونی، لتونی و لیتوانی وارد خواهد کرد. 🔸 او گفت: «طولانی شدن درگیری، پیش از هر چیز به اقتصاد کشورهای حوزه بالتیک ضربه خواهد زد. </description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105296.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105296.jpg" medium="image" />
+    </item>
     <item>
       <title>در ایتالیا، کشاورزان با استفاده از تراکتور درخت کریسمس ساختند</title>
       <link>https://sputnikiran.github.io/news/105294-در-ایتالیا،-کشاورزان-با-ا.html</link>
@@ -450,15 +459,6 @@
       <description>🔶سرگئی لاوروف، وزیر امور خارجه روسیه، همچنین گفت که در دیدار دوجانبه پوتین و ترامپ، موضوعات اوکراین و ایران نیز مطرح شدند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105243.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105243.jpg" medium="image" />
-    </item>
-    <item>
-      <title>نمایش قدرت دریایی چین با رونمایی از ناوشکن جدید تیپ</title>
-      <link>https://sputnikiran.github.io/news/105241-نمایش-قدرت-دریایی-چین-با.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105241-نمایش-قدرت-دریایی-چین-با.html</guid>
-      <pubDate>Sat, 05 Dec 2026 13:17:00 GMT</pubDate>
-      <description>🔸 با الحاق ناوشکن موشک‌انداز تیپ 055 نیروی دریایی ارتش چین (بدنه 183)، شمار ناوشکن‌های این کلاس در ناوگان چین به 11 فروند رسید. این ناو جنگی برای نخستین حضور خود در نمایشگاه هوایی چین 2026 وارد بندر گائولان در ژوهای شده است؛ رخدادی که برای اولین بار حوزه دریایی را نیز به این نمایشگاه اضافه می‌کند. 🔸 این ناوشکن کلاس 10 هزار تنی به سامانه‌های تسلیحاتی و راداری پیشرفته مجهز است. 🔸 گسترش این ناوگان نشان‌دهنده تلاش چین برای ساخت نیروی دریایی اقیانوس‌پیما با توان عملیات در فواصل بسیار دورتر از سواح</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105241.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105241.jpg" medium="image" />
     </item>
   </channel>
 </rss>
