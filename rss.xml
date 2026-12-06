@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 06 Dec 2026 14:48:25 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:18:23 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>چین همزمان با توسعه سیستم‌های جنگی رباتیک، از «ترمیناتور پهپاد» رونمایی می‌کند</title>
+      <link>https://sputnikiran.github.io/news/105300-چین-همزمان-با-توسعه-سیستم.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105300-چین-همزمان-با-توسعه-سیستم.html</guid>
+      <pubDate>Sun, 06 Dec 2026 15:17:00 GMT</pubDate>
+      <description>🔸 این سیستم که بر روی یک ربات چهارچرخ نصب شده و با تسمه تغذیه می‌شود، برای درگیری با پهپادها در فواصل تا صد متر طراحی شده و صد گلوله حمل می‌کند. 🔸 سیستم جدید دیگری که «ببر ربات» نامیده می‌شود، دارای دو راکت‌انداز و یک نارنجک‌انداز است که نشان‌دهنده تلاش چین برای دستیابی به پلتفرم‌های بدون سرنشین مسلح است. 🔸 این نمایشگاه همچنین در حالی برگزار می‌شود که نیروی دریایی ارتش آزادی‌بخش خلق چین در حال آماده‌سازی برای بهره‌برداری از سیچوان، کشتی تهاجمی آبی-خاکی جدید چین از نوع 076 است که پیش از این آز</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105300.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105300.jpg" medium="image" />
+    </item>
     <item>
       <title>بیش از</title>
       <link>https://sputnikiran.github.io/news/105299-بیش-از.html</link>
@@ -450,15 +459,6 @@
       <description>🔶سرگئی لاوروف، وزیر امور خارجه روسیه، در پاسخ به این پرسش که راهبرد روسیه در جهان را چگونه توصیف می‌کند، پاسخی صریح داد: «ما را به حال خودمان بگذارید، همان‌طور که ما همه را به حال خودشان می‌گذاریم.» 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105247.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105247.jpg" medium="image" />
-    </item>
-    <item>
-      <title>ولادیمیر پوتین در مراسم به آب انداختن یخشکن اتمی «لنینگراد» در سنت پترزبورگ شرکت کرد</title>
-      <link>https://sputnikiran.github.io/news/105246-ولادیمیر-پوتین-در-مراسم-ب.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105246-ولادیمیر-پوتین-در-مراسم-ب.html</guid>
-      <pubDate>Sat, 05 Dec 2026 14:17:00 GMT</pubDate>
-      <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105246.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105246.jpg" medium="image" />
     </item>
   </channel>
 </rss>
