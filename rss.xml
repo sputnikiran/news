@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:48:40 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:18:46 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>خرس‌های قطبی در شمالی‌ترین نقطه قاره‌ای اوراسیا، آسیا و روسیه به دیدار کاوشگران قطبی رفتند</title>
+      <link>https://sputnikiran.github.io/news/105353-خرسهای-قطبی-در-شمالیترین.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105353-خرسهای-قطبی-در-شمالیترین.html</guid>
+      <pubDate>Mon, 07 Dec 2026 13:17:00 GMT</pubDate>
+      <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105353.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105353.jpg" medium="image" />
+    </item>
     <item>
       <title>اسلامی: آمریکا دسترسی کشورها به فناوری هسته‌ای را محدود می‌کند</title>
       <link>https://sputnikiran.github.io/news/105352-اسلامی-آمریکا-دسترسی-کشور.html</link>
@@ -452,15 +461,6 @@
       <description>خانواده در پاراگوئه تحت تأثیر سیل قرار گرفته‌اند. 🔸اسکار گونزالس، وزیر دفاع پاراگوئه اظهار داشت که حدود 25000 نفر بر اثر بارندگی‌های شدیدِ مرتبط با پدیده «ال نینو» آسیب دیده‌اند. 🔸به گفته مقامات، آسیب‌پذیرترین افراد در برابر این فاجعه، به پناهگاه‌های موقت منتقل می شوند. 🔸این فرآیند جابه‌جایی ممکن است ماه‌ها به طول انجامد، چرا که پیش‌بینی می‌شود تأثیرات پدیده «ال نینو» تا سال آینده ادامه داشته باشد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105299.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105299.jpg" medium="image" />
-    </item>
-    <item>
-      <title>آتشفشان «کیلاویا» در هاوایی نشانه‌هایی از فعالیت بروز داده و احتمال فوران مجدد گدازه وجود دارد</title>
-      <link>https://sputnikiran.github.io/news/105298-آتشفشان-کیلاویا-در-هاوایی.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105298-آتشفشان-کیلاویا-در-هاوایی.html</guid>
-      <pubDate>Sun, 06 Dec 2026 14:17:00 GMT</pubDate>
-      <description>🔸دوربین‌های نظارتی نصب‌شده در آتشفشان کیلاویا (ایالات متحده آمریکا)، فوران گدازه و انتشار گاز را در دهانه «هاله‌مااومااو» ثبت کرده‌اند. 🔸سازمان زمین‌شناسی ایالات متحده آمریکا برای هفته آینده پیش‌بینی فوران جدیدی این آتشفشان را کرده است. در ماه نوامبر، ارتفاع فواره‌های گدازه به حدود 200 متر رسید. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105298.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105298.jpg" medium="image" />
     </item>
   </channel>
 </rss>
