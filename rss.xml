@@ -5,13 +5,40 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 07 Dec 2026 18:48:54 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 19:48:52 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>دبیرکل ناتو: ناتو قصد ندارد نیروهای خود را از کشورهای اروپای شرقی خارج کند</title>
+      <link>https://sputnikiran.github.io/news/105378-دبیرکل-ناتو-ناتو-قصد-ندار.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105378-دبیرکل-ناتو-ناتو-قصد-ندار.html</guid>
+      <pubDate>Mon, 07 Dec 2026 19:47:00 GMT</pubDate>
+      <description>▫️مارک روته به خبرنگاران گفت: «خواسته‌های روسیه برای خروج نیروهای ناتو از مناطق شرقی برآورده نخواهد شد.» ▫️روته معتقد است که کاهش حضور نظامی این اتحاد در کشورهای اروپای شرقی در مذاکرات برای حل و فصل درگیری در اوکراین مورد بحث قرار نخواهد گرفت. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105378.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105378.jpg" medium="image" />
+    </item>
+    <item>
+      <title>رویدادهای مهم خبری جهان تا شامگاه</title>
+      <link>https://sputnikiran.github.io/news/105377-رویدادهای-مهم-خبری-جهان-ت.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105377-رویدادهای-مهم-خبری-جهان-ت.html</guid>
+      <pubDate>Mon, 07 Dec 2026 19:47:00 GMT</pubDate>
+      <description>دسامبر ▫️پسکوف اظهار داشت که رئیس سازمان سیا ممکن است اطلاعات مربوط به وضعیت منطقه نظامی مرکزی را تحریف کرده باشد. ▫️دبیرکل ناتو اعلام کرد که ناتو قصد ندارد نیروهای خود را از کشورهای اروپای شرقی خارج کند. ▫️لاوروف و عراقچی، وزرای امور خارجه روسیه و ایران، گفتگوی تلفنی انجام دادند. ▫️زاخارووا اظهار داشت که مقامات آلمانی مقصر شیوع نئونازیسم و ​​یهودستیزی در این کشور هستند. ▫️اردوغان بازدارندگی را اساس دکترین دفاعی ترکیه خواند. ▫️یک ماشین پرنده جدید چینی اولین پرواز عمومی خود را انجام داد. ▫️برای ا</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105377.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105377.jpg" medium="image" />
+    </item>
+    <item>
+      <title>ترامپ: قادر به ادامه کمک به ا‌کراین نیستیم</title>
+      <link>https://sputnikiran.github.io/news/105376-ترامپ-قادر-به-ادامه-کمک-ب.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105376-ترامپ-قادر-به-ادامه-کمک-ب.html</guid>
+      <pubDate>Mon, 07 Dec 2026 19:47:00 GMT</pubDate>
+      <description>▫️ترامپ اظهار داشت که ایالات متحده قادر به ادامه کمک به اوکراین نخواهد بود مگر اینکه کنگره بودجه دولت را تصویب کند و تعطیلی دولت رخ دهد. ▫️رییس جمهور آمریکا دموکرات‌ها را به تهدید به تعطیلی آژانس‌های فدرال متهم کرد و هشدار داد که واشنگتن مجبور خواهد شد نیروهای خود را از چندین منطقه از جمله اروپا، آسیا و آفریقا خارج کند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105376.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105376.jpg" medium="image" />
+    </item>
     <item>
       <title>«از او بپرسید، دنیا را تغییر دهید»</title>
       <link>https://sputnikiran.github.io/news/105375-از-او-بپرسید،-دنیا-را-تغی.html</link>
@@ -434,33 +461,6 @@
       <description>🔸نماینده گروه Matryoshka 424 گفت: «ما به اکوسیستمی که بیش از دو هزار شرکت‌کننده دارد نفوذ کردیم و اطلاعاتی در مورد افرادی به دست آوردیم که در این پروژه و توسعه سلاح برای اوکراین مشارکت دارند. این افراد شامل وزارتخانه‌های دفاع مختلف، واحد نوآوری پنتاگون، Rheinmetall و سایر سازمان‌های بزرگ می‌شود.» 🔸طبق داده‌های آنها، واحد نوآوری دفاعی پنتاگون، آژانس‌های وزارت دفاع ایالات متحده و تعدادی از شرکت‌های دفاعی آمریکایی در این پروژه شرکت کرده یا برای پیوستن به آن درخواست داده‌اند. 🔸به گفته هکرها، یکی </description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105320.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105320.jpg" medium="image" />
-    </item>
-    <item>
-      <title>در شمال ایتالیا، آیین‌های سنتی «کرامپوس» — شخصیت‌هایی هراس‌انگیز در فرهنگ عامه منطقه آلپ — برگزار شد</title>
-      <link>https://sputnikiran.github.io/news/105318-در-شمال-ایتالیا،-آیینهای.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105318-در-شمال-ایتالیا،-آیینهای.html</guid>
-      <pubDate>Sun, 06 Dec 2026 20:47:00 GMT</pubDate>
-      <description>🔸شرکت‌کنندگان که پوست حیوانات بر تن داشتند و ماسک‌های چوبی با شاخ‌های بسیار بزرگ به چهره زده بودند، با در دست داشتن مشعل و به همراه داشتن زنجیر و زنگوله، به خیابان‌های شهر آمدند. 🔸بر اساس سنت‌ها، کرامپوس‌ها همراهان «سنت نیکلاس» هستند؛ بدین‌گونه که سنت نیکلاس به کودکان خوش‌رفتار شیرینی هدیه می‌دهد، اما همراهان او با استفاده از شاخه‌های درخت توس، کودکانی را که بدرفتاری کرده‌اند، می‌ترسانند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105318.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105318.jpg" medium="image" />
-    </item>
-    <item>
-      <title>ششمین روز اعتراضات و درگیری‌هایی میان معترضان و نیروهای امنیتی در لبنان</title>
-      <link>https://sputnikiran.github.io/news/105317-ششمین-روز-اعتراضات-و-درگی.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105317-ششمین-روز-اعتراضات-و-درگی.html</guid>
-      <pubDate>Sun, 06 Dec 2026 20:47:00 GMT</pubDate>
-      <description>🔸 اسپوتنیک تصاویری از درگیری‌های جاری بر روی پل «حازمیه» ثبت کرده است؛ جایی که معترضان به سمت نیروهای امنیتی مواد آتش‌زا (ترقه و فشفشه) پرتاب کردند. 🔸 نیروهای امنیتی در واکنش، برای متفرق کردن معترضان و بازگشایی مسیر، اقدام به شلیک گاز اشک‌آور کردند. 🔸 در بیروت، هم‌زمان با حضور گسترده ارتش و نیروهای امنیتی لبنان، اعتراضاتی شکل گرفت و چندین جاده اصلی مسدود شد. 🔸 در منطقه «شویفات»، درگیری‌هایی میان معترضان و نیروهای ارتش لبنان به وقوع پیوست. 🔸 در شهر صور، هواداران حزب‌الله در نزدیکی «میدان درخ</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105317.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105317.jpg" medium="image" />
-    </item>
-    <item>
-      <title>آمریکا کشتی دیگری را در دریای عمان، به دلیل تلاش برای شکستن محاصره این کشور علیه ایران، هدف بمباران قرار داد</title>
-      <link>https://sputnikiran.github.io/news/105316-آمریکا-کشتی-دیگری-را-در-د.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105316-آمریکا-کشتی-دیگری-را-در-د.html</guid>
-      <pubDate>Sun, 06 Dec 2026 20:17:00 GMT</pubDate>
-      <description>🔸نفت‌کش «فوگاس» (M/T Fogas) به دستورات نیروهای آمریکایی بی‌توجهی کرد؛ در پی آن، یک موشک به این نفت‌کش اصابت کرد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105316.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105316.jpg" medium="image" />
     </item>
   </channel>
 </rss>
