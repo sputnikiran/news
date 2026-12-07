@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 07 Dec 2026 14:19:17 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:49:24 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>ماشین پرنده جدید چینی اولین پرواز عمومی خود را به پایان رساند</title>
+      <link>https://sputnikiran.github.io/news/105359-ماشین-پرنده-جدید-چینی-اول.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105359-ماشین-پرنده-جدید-چینی-اول.html</guid>
+      <pubDate>Mon, 07 Dec 2026 14:48:00 GMT</pubDate>
+      <description>▫️این وسیله نقلیه توسط XPENG ARIDGE توسعه داده شده است. رونمایی از آن در جزیره بالی اندونزی انجام شد. ▫️به گزارش پورتال خبری اندونزیایی BeritaSatu، این دستگاه به دو بخش اصلی تقسیم می‌شود: یک وسیله نقلیه زمینی هیبریدی با برد طولانی و یک ماژول پرواز که می‌تواند به طور خودکار جدا و دوباره وصل شود. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105359.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105359.jpg" medium="image" />
+    </item>
     <item>
       <title>کارشناس آمریکایی: اروپا آماده است تا برای آغاز جنگی غیرضروری با روسیه به اقدامات تحریک‌آمیز متوسل شود</title>
       <link>https://sputnikiran.github.io/news/105358-کارشناس-آمریکایی-اروپا-آم.html</link>
@@ -452,15 +461,6 @@
       <description>🔸این حریق در مرکز تاریخی شهر «کیوتا» واقع در منطقه «والپارایسو» رخ داد و دوازده واحد تجاری را درگیر کرد. به گزارش رسانه‌های محلی، ده مورد از این واحدها به‌طور کامل در آتش سوختند و از بین رفتند. 🔸 بر اساس گزارش‌های اولیه، یکی از آتش‌نشانان دچار مصدومیت شده است. همچنین، جریان برق قطع شده و نزدیک به صد نفر نیز منبع درآمد و کسب‌وکار خود را از دست داده‌اند. 🔸در حال حاضر، منشأ این آتش‌سوزی هنوز مشخص نشده است. تیم‌های تخصصی در حال انجام تحقیقات برای تعیین علت دقیق این حادثه هستند. 🛰 Sputnik Iran | </description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105303.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105303.jpg" medium="image" />
-    </item>
-    <item>
-      <title>هشدار سیاستمدار فنلاندی: حمایت بریتانیا از طرح موشکی لهستان، خطر گسترش درگیری را به همراه دارد</title>
-      <link>https://sputnikiran.github.io/news/105302-هشدار-سیاستمدار-فنلاندی-ح.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105302-هشدار-سیاستمدار-فنلاندی-ح.html</guid>
-      <pubDate>Sun, 06 Dec 2026 15:47:00 GMT</pubDate>
-      <description>🔸آرماندو مِما، سیاستمدار فنلاندی از حزب «اتحاد آزادی» در شبکه اجتماعی «ایکس» نوشت که دولت بریتانیا بار دیگر به دنبال راه‌هایی برای تشدید درگیری‌ها در اوکراین است. 🔸 مِما نوشت: «بریتانیا کاملاً خود را برای جنگ مستقیم با روسیه آماده می‌کند. این یادآوریِ مهمی است که در صورت وقوع جنگ هسته‌ای، هیچ برنده‌ای وجود نخواهد داشت.» 🔸این اظهارات در پی انتشار گزارش‌هایی مطرح شد مبنی بر اینکه لندن از پیشنهاد لهستان برای سرنگونی موشک‌های روسیه بر فراز خاک اوکراین حمایت می‌کند؛ مشروط بر اینکه این عملیات با هم</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105302.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105302.jpg" medium="image" />
     </item>
   </channel>
 </rss>
