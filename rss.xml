@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 07 Dec 2026 06:18:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:48:59 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>مقامات محلی: گردبادی بیش از</title>
+      <link>https://sputnikiran.github.io/news/105328-مقامات-محلی-گردبادی-بیش-ا.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105328-مقامات-محلی-گردبادی-بیش-ا.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:48:00 GMT</pubDate>
+      <description>ساختمان را در یکی از شهرهای آمریکا ویران کرد 🌪️گردبادی قدرتمند سیلوام اسپرینگز، آرکانزاس را درنوردید. سی و شش نفر به شدت مجروح شدند. 🌪طبق گزارش‌های اولیه، سی و پنج ساختمان آپارتمانی به طور کامل ویران شده و حداقل چهار مدرسه، یک کلیسا، خانه‌ها و ده‌ها محل کسب آسیب دیده‌اند. حدود نیمی از شهر بدون برق مانده است. فرماندار آرکانزاس وضعیت اضطراری اعلام کرد تا منابع اضافی را به مقابله با گردباد اختصاص دهد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105328.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105328.jpg" medium="image" />
+    </item>
     <item>
       <title>وزارت دفاع روسیه: نیروهای مسلح روسیه به حملات پهپادی خود علیه تأسیسات مجتمع نظامی-صنعتی اوکراین ادامه دادند</title>
       <link>https://sputnikiran.github.io/news/105327-وزارت-دفاع-روسیه-نیروهای.html</link>
@@ -452,15 +461,6 @@
       <description>🔥این حادثه در محله «سانتا ماریا اینسورخنتس» (Santa María Insurgentes)، واقع در منطقه «کواوتِمُک» (Cuauhtémoc) در بخش مرکزی شهر رخ داد؛ منطقه‌ای که از شمال با ناحیه «گوستاوو آ. مادرو» و از غرب با ناحیه «آزکاپوتزالکو» هم‌مرز است. 🔥به گفته کلارا بروگادا، رئیس دولت شهری، شعله‌های آتش به دو ساختمان مجاور نیز سرایت کرد که منجر به تخلیه 120 نفر شد. او در شبکه اجتماعی «ایکس» نوشت: «اولویت ما حفظ جان و ایمنی مردم است. از شما می‌خواهم که از این محدوده دوری کنید و به دستورالعمل‌های مقامات عمل نمایید.» 🔥</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105271.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105271.jpg" medium="image" />
-    </item>
-    <item>
-      <title>رسانه‌ها: جنگنده اف-</title>
-      <link>https://sputnikiran.github.io/news/105270-رسانهها-جنگنده-اف.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105270-رسانهها-جنگنده-اف.html</guid>
-      <pubDate>Sun, 06 Dec 2026 05:47:00 GMT</pubDate>
-      <description>آمریکایی در تنگه هرمز ممکن است توسط آتش خودی سرنگون شده باشد 🔸یک مقام رسمی گفت: این احتمال وجود دارد که یک اف-16 دوم در حال گشت‌زنی، یک موشک ایرانی را هدف قرار داده و متوجه نشده که روی یک اف-16 دیگر قفل کرده است که ممکن است آن هم سعی در سرنگونی موشک داشته باشد.» 🔸با این حال، این نشریه خاطرنشان کرد که ارتش هیچ آتش دشمنی را به سمت جت‌های جنگنده شناسایی نکرده است. نظریه دیگر این است که این هواپیما ممکن است توسط یک موشک زمین به هوای ایرانی سرنگون شده باشد. 🔸به گفته برخی رسانه‌ها، ایالات متحده در </description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105270.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105270.jpg" medium="image" />
     </item>
   </channel>
 </rss>
