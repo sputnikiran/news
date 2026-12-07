@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 07 Dec 2026 17:19:21 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:48:59 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>اردوغان، بازدارندگی را اساس دکترین دفاعی ترکیه خواند</title>
+      <link>https://sputnikiran.github.io/news/105368-اردوغان،-بازدارندگی-را-اس.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105368-اردوغان،-بازدارندگی-را-اس.html</guid>
+      <pubDate>Mon, 07 Dec 2026 17:48:00 GMT</pubDate>
+      <description>▫️رجب طیب اردوغان، رئیس جمهور ترکیه، اظهار داشت: بازدارندگی اساس دکترین دفاعی ترکیه است که به دنبال تقویت قدرت آن برای محافظت از حاکمیت و امنیت شهروندانش است. ▫️اردوغان در سخنرانی خود پس از جلسه کابینه خطاب به ملت گفت: «بازدارندگی جوهره دکترین دفاعی ماست. درک ما از بازدارندگی رفتار تهاجمی را پیش‌فرض نمی‌گیرد. ما می‌خواهیم قوی باشیم نه برای حمله به دیگران، بلکه برای تضمین صلح مردم، حاکمیت دولت و آینده کشورمان.» 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105368.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105368.jpg" medium="image" />
+    </item>
     <item>
       <title>گفتگو تلفنی وزرای امور خارجه ایران و روسیه</title>
       <link>https://sputnikiran.github.io/news/105367-گفتگو-تلفنی-وزرای-امور-خا.html</link>
@@ -452,15 +461,6 @@
       <description>🔸اهداف مورد اصابت قرار گرفته عبارتند از: ▫️ یک تانک آلمانی «لئوپارد 1A5» ▫️ خودروها ▫️ سامانه‌های رباتیک زمینی ▫️ اجزای سامانه‌های ارتباطی و جنگ الکترونیک (EW) ▫️ یک انبار تدارکاتی میدانی ▫️ انواع مختلف پهپادهای دشمن 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105313.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105313.jpg" medium="image" />
-    </item>
-    <item>
-      <title>مهم‌ترین اخبار شامگاه</title>
-      <link>https://sputnikiran.github.io/news/105312-مهمترین-اخبار-شامگاه.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105312-مهمترین-اخبار-شامگاه.html</guid>
-      <pubDate>Sun, 06 Dec 2026 19:18:00 GMT</pubDate>
-      <description>دسامبر: 🔸پوتین: «متجاوزان واقعی — یعنی جنگ‌طلبان — با استفاده از دیگران این جنگ را به راه انداخته‌اند تا روسیه را تضعیف کرده و درهم بشکنند؛ اما چنین اتفاقی هرگز رخ نداده و هرگز هم رخ نخواهد داد.» 🔸پسکوف: «مکرون و برنهام در حال طراحی نقشه‌هایی خصمانه علیه روسیه هستند؛ این دیگر صرفاً در حد گفتگو نیست.» 🔸ماریا زاخارووا، زلنسکی را تجسم «سه‌گانه تاریک» (شامل سایکوپاتی، خودشیفتگی و ماکیاولیسم) توصیف کرد. 🔸ارتش اسرائیل مدعی شد که یکی از فرماندهان ارشد حماس در جریان حمله به یک ساختمان مسکونی در شهر </description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105312.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105312.jpg" medium="image" />
     </item>
   </channel>
 </rss>
