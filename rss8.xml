@@ -5,7 +5,7 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:49:29 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:18:33 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss8.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
@@ -13,10 +13,28 @@
       <link>https://sputnikiran.github.io/news/</link>
     </image>
     <item>
+      <title>رسانه: مایکروسافت به همکاری با اسرائیل در جاسوسی از فلسطینی‌ها متهم شد</title>
+      <link>https://sputnikiran.github.io/news/105333-رسانه-مایکروسافت-به-همکار.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105333-رسانه-مایکروسافت-به-همکار.html</guid>
+      <pubDate>Mon, 07 Dec 2026 08:18:33 GMT</pubDate>
+      <description>🔸فعالان حقوق بشر شکایتی رسمی علیه شرکت آمریکایی مایکروسافت به دلیل پردازش داده‌های شخصی ساکنان کرانه باختری در مرکز داده‌های آن در هلند ارائه کرده‌اند. 🔸طبق اسناد داخلی شرکت که توسط یک افشاگر ارائه شده است، این شکایت مربوط به جمع‌آوری اطلاعات شخصی، عکس‌ها و داده‌های موقعیت مکانی فلسطینی‌ها است. شاکیان این اقدام را نقض مقررات عمومی حفاظت از داده‌های اتحادیه اروپا می‌دانند که می‌تواند منجر به جریمه تا 4٪ از درآمد سالانه این شرکت شود. 🔸این جاسوسی از طریق برنامه Al Munasseq که توسط دولت اسرائیل ا</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105333.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105333.jpg" medium="image" />
+    </item>
+    <item>
+      <title>گزارش: سازمان اطلاعات آلمان مختصات اهداف در روسیه را به کی‌یف ارسال کرده و متخصصانی را به اوکراین اعزام خواهد کرد</title>
+      <link>https://sputnikiran.github.io/news/105332-گزارش-سازمان-اطلاعات-آلما.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105332-گزارش-سازمان-اطلاعات-آلما.html</guid>
+      <pubDate>Mon, 07 Dec 2026 05:18:33 GMT</pubDate>
+      <description>🔸ساختار جدیدی ایجاد شده است که در شناسایی اهداف برای حملات احتمالی تخصص دارد. این ساختار جدید از اول ژانویه مختصات را ارسال خواهد کرد. 🔸علاوه بر این، این سرویس اطلاعاتی قصد دارد واحدی را برای تقویت حضور خود در اوکراین ایجاد کند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105332.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105332.jpg" medium="image" />
+    </item>
+    <item>
       <title>یونیسف حمله موشکی به مدرسه شجره طیبه میناب ایران را محکوم کرد</title>
       <link>https://sputnikiran.github.io/news/105331-یونیسف-حمله-موشکی-به-مدرس.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105331-یونیسف-حمله-موشکی-به-مدرس.html</guid>
-      <pubDate>Mon, 07 Dec 2026 07:49:29 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 02:18:33 GMT</pubDate>
       <description>🗣ادوارد بیگ‌بدر، مدیر منطقه‌ای یونیسف در میناب: حمله موشکی به مدرسه شجره طیبه میناب و شهادت و مجروحیت دانش‌آموزان محکوم است و خواستار پاسخگویی عاملان نقض حقوق کودکان هستیم. 🗣مدارس باید محل یادگیری و امنیت باشند نه ترس و آسیب و عاملان نقض حقوق کودکان باید پاسخگو باشند. 🗣یونیسف به همکاری با مراجع ذی‌ربط برای حمایت از کودکان و خانواده‌های آسیب‌دیده ادامه می‌دهد؛ هیچ کودکی نباید بهای جنگ را بپردازد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105331.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105331.jpg" medium="image" />
@@ -25,7 +43,7 @@
       <title>نرخ ارز، سکه و طلا تا ساعت</title>
       <link>https://sputnikiran.github.io/news/105330-نرخ-ارز،-سکه-و-طلا-تا-ساع.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105330-نرخ-ارز،-سکه-و-طلا-تا-ساع.html</guid>
-      <pubDate>Mon, 07 Dec 2026 04:49:29 GMT</pubDate>
+      <pubDate>Sun, 06 Dec 2026 23:18:33 GMT</pubDate>
       <description>:00 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105330.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105330.jpg" medium="image" />
@@ -34,7 +52,7 @@
       <title>رسانه اوکراینی: سیرسکی، فرمانده کل سابق نیروهای مسلح اوکراین، اظهار داشت که نیروهای مسلح اوکراین، مانند جامعه اوکراین، از سال‌ها درگیری خسته شده‌اند</title>
       <link>https://sputnikiran.github.io/news/105329-رسانه-اوکراینی-سیرسکی،-فر.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105329-رسانه-اوکراینی-سیرسکی،-فر.html</guid>
-      <pubDate>Mon, 07 Dec 2026 01:49:29 GMT</pubDate>
+      <pubDate>Sun, 06 Dec 2026 20:18:33 GMT</pubDate>
       <description>💬او خاطرنشان کرد که کیفیت آموزش پرسنل بسیج‌شده کاهش یافته است، با وجود اینکه زمان آموزش آنها &amp;quot;دو و نیم برابر&amp;quot; افزایش یافته است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105329.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105329.jpg" medium="image" />
@@ -43,7 +61,7 @@
       <title>مقامات محلی: گردبادی بیش از</title>
       <link>https://sputnikiran.github.io/news/105328-مقامات-محلی-گردبادی-بیش-ا.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105328-مقامات-محلی-گردبادی-بیش-ا.html</guid>
-      <pubDate>Sun, 06 Dec 2026 22:49:29 GMT</pubDate>
+      <pubDate>Sun, 06 Dec 2026 17:18:33 GMT</pubDate>
       <description>ساختمان را در یکی از شهرهای آمریکا ویران کرد 🌪️گردبادی قدرتمند سیلوام اسپرینگز، آرکانزاس را درنوردید. سی و شش نفر به شدت مجروح شدند. 🌪طبق گزارش‌های اولیه، سی و پنج ساختمان آپارتمانی به طور کامل ویران شده و حداقل چهار مدرسه، یک کلیسا، خانه‌ها و ده‌ها محل کسب آسیب دیده‌اند. حدود نیمی از شهر بدون برق مانده است. فرماندار آرکانزاس وضعیت اضطراری اعلام کرد تا منابع اضافی را به مقابله با گردباد اختصاص دهد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105328.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105328.jpg" medium="image" />
@@ -52,7 +70,7 @@
       <title>وزارت دفاع روسیه: نیروهای مسلح روسیه به حملات پهپادی خود علیه تأسیسات مجتمع نظامی-صنعتی اوکراین ادامه دادند</title>
       <link>https://sputnikiran.github.io/news/105327-وزارت-دفاع-روسیه-نیروهای.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105327-وزارت-دفاع-روسیه-نیروهای.html</guid>
-      <pubDate>Sun, 06 Dec 2026 19:49:29 GMT</pubDate>
+      <pubDate>Sun, 06 Dec 2026 14:18:33 GMT</pubDate>
       <description>▫️این حملات به کشتی‌های نیروی دریایی که به نفع نیروهای مسلح اوکراین مستقر شده بودند، نیز حمله کردند. سایر اهداف مورد حمله: 💥شرکت Marine System در «کریوی روگ»، استان دنیپروپتروفسک، که تعمیر و نگهداری شناورهای لندینگ کرافت و قایق‌های موتوری تهاجمی را انجام می‌دهد؛ 💥یک کشتی باری خشک حامل سلاح و تجهیزات نظامی در بندر چورنومورسک، واقع در جنوب غرب اودسا. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105327.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105327.jpg" medium="image" />
@@ -61,28 +79,10 @@
       <title>نمایشگاه هوایی چین</title>
       <link>https://sputnikiran.github.io/news/105326-نمایشگاه-هوایی-چین.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105326-نمایشگاه-هوایی-چین.html</guid>
-      <pubDate>Sun, 06 Dec 2026 16:49:29 GMT</pubDate>
+      <pubDate>Sun, 06 Dec 2026 11:18:33 GMT</pubDate>
       <description>در «ژوهای» آغاز به کار کرد ⚠️در شانزدهمین دوره نمایشگاه هوایی چین در شهر «ژوهای» بیش از 3000 وسیله هوایی نمایش داده شده است. این رویداد که از 7 تا 13 دسامبر برگزار می‌شود، همزمان با سی‌امین سالگرد تأسیس آن است. بیش از 1100 شرکت از حدود 50 کشور در این نمایشگاه حضور دارند. ✈️ارتش آزادی‌بخش خلق چین جدیدترین سامانه‌های رزمی خود را به نمایش می‌گذارد؛ نیروی هوایی بیش از 60 فروند هواگرد را عرضه کرده و نیروی دریایی نیز برای نخستین بار، بخشی را به تجهیزات دریایی اختصاص داده است. ⚠️شرکت‌های دفاعی روسیه 26</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105326.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105326.jpg" medium="image" />
-    </item>
-    <item>
-      <title>آسمان اوزاکا با درخششی بنفش روشن شد و ساکنان محلی را وحشت‌زده کرد</title>
-      <link>https://sputnikiran.github.io/news/105325-آسمان-اوزاکا-با-درخششی-بن.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105325-آسمان-اوزاکا-با-درخششی-بن.html</guid>
-      <pubDate>Sun, 06 Dec 2026 13:49:29 GMT</pubDate>
-      <description>🔶ساکنان شهر صدایی شبیه به انفجار را گزارش کردند. طبق گزارش‌های اولیه، این غرش می‌توانسته ناشی از یک رعد و برق قدرتمند باشد: حدود ساعت 7 صبح، سیستم هواشناسی تخلیه‌ای را در منطقه اوزاکا ثبت کرد. 🔶با این حال، ارتباط بین رعد و برق و درخشش بنفش غیرمعمول در فیلمی که به صورت آنلاین در حال پخش است، هنوز به طور قطعی تأیید نشده است. اعتقاد بر این است که این رنگ غیرمعمول ناشی از خطای انتقال رنگ در یک دوربین نظارتی بوده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105325.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105325.jpg" medium="image" />
-    </item>
-    <item>
-      <title>رهگیری و انهدام</title>
-      <link>https://sputnikiran.github.io/news/105324-رهگیری-و-انهدام.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105324-رهگیری-و-انهدام.html</guid>
-      <pubDate>Sun, 06 Dec 2026 10:49:29 GMT</pubDate>
-      <description>پهپاد اوکراینی بر فراز خاک روسیه ▫️وزارت دفاع روسیه اعلام کرد که سامانه های پدافند هوایی این کشور طی شب گذشته 210 پهپاد اوکراینی را بر فراز مناطق مختلف روسیه سرنگون کرده اند. ▫️اسپوتنیک تاریخچهٔ درگیری اوکراین را در اینجا برای شما گردآوری کرده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105324.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105324.jpg" medium="image" />
     </item>
   </channel>
 </rss>
