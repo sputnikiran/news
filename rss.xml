@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 07 Dec 2026 05:18:28 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:48:33 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>رهگیری و انهدام</title>
+      <link>https://sputnikiran.github.io/news/105324-رهگیری-و-انهدام.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105324-رهگیری-و-انهدام.html</guid>
+      <pubDate>Mon, 07 Dec 2026 05:47:00 GMT</pubDate>
+      <description>پهپاد اوکراینی بر فراز خاک روسیه ▫️وزارت دفاع روسیه اعلام کرد که سامانه های پدافند هوایی این کشور طی شب گذشته 210 پهپاد اوکراینی را بر فراز مناطق مختلف روسیه سرنگون کرده اند. ▫️اسپوتنیک تاریخچهٔ درگیری اوکراین را در اینجا برای شما گردآوری کرده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105324.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105324.jpg" medium="image" />
+    </item>
     <item>
       <title>زلنسکی خواهان گسترش چتر هسته‌ای بریتانیا به اوکراین بود</title>
       <link>https://sputnikiran.github.io/news/105323-زلنسکی-خواهان-گسترش-چتر-ه.html</link>
@@ -452,15 +461,6 @@
       <description>نفر زخمی شدند ☔این سیل شدید خانه‌های مسکونی را زیر آب برد و باعث رانش زمین شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105267.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105267.jpg" medium="image" />
-    </item>
-    <item>
-      <title>لحظه روشن شدن درخت کریسمس در میدان المهد بیت‌لحم</title>
-      <link>https://sputnikiran.github.io/news/105266-لحظه-روشن-شدن-درخت-کریسمس.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105266-لحظه-روشن-شدن-درخت-کریسمس.html</guid>
-      <pubDate>Sat, 05 Dec 2026 20:47:00 GMT</pubDate>
-      <description>🎄میدان المهد در شهر بیت‌لحم، شامگاه روز شنبه، شاهد مراسم روشن شدن درخت کریسمس سال 2026 تحت شعار «بخوان ای بیت‌لحم و شادی آسمان را اعلام کن» بود؛ این مراسم در فضایی جشن و به نشانه آغاز فصل کریسمس برگزار شد. 🎄مراسم امسال پیام شادی، امید و صلح را در حالی حمل می‌کند که فلسطینی‌ها در آرزوی بازگشت فضای کریسمس و رونق گردشگری مذهبی در این شهر، پس از دوره‌های دشواری که به بخش گردشگری آسیب زد، به سر می‌برند. میدان المهد جایگاه خود را از ارتباط با کلیسای المهد (کلیسای تولد حضرت مسیح) می‌گیرد که از سال 20</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105266.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105266.jpg" medium="image" />
     </item>
   </channel>
 </rss>
