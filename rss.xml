@@ -5,13 +5,40 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 07 Dec 2026 10:48:39 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:19:08 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>کرملین: سوالات شهروندان روسیه از رئیس‌جمهور مشخص شده است</title>
+      <link>https://sputnikiran.github.io/news/105347-کرملین-سوالات-شهروندان-رو.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105347-کرملین-سوالات-شهروندان-رو.html</guid>
+      <pubDate>Mon, 07 Dec 2026 11:18:00 GMT</pubDate>
+      <description>🛰پوتین روزانه سوالات شهروندان را در خط مستقیم دریافت می‌کند. امسال، آنها بیشتر نگران وضعیت بین‌المللی و کشورهای غیردوست که روسیه را احاطه کرده‌اند. 🛰شهروندان همچنین پیام‌های حمایتی زیادی را برای رئیس‌جمهور…</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105347.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105347.jpg" medium="image" />
+    </item>
+    <item>
+      <title>کرملین: سوالات شهروندان روسیه از رئیس‌جمهور مشخص شده است</title>
+      <link>https://sputnikiran.github.io/news/105346-کرملین-سوالات-شهروندان-رو.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105346-کرملین-سوالات-شهروندان-رو.html</guid>
+      <pubDate>Mon, 07 Dec 2026 11:18:00 GMT</pubDate>
+      <description>🛰پوتین روزانه سوالات شهروندان را در خط مستقیم دریافت می‌کند. امسال، آنها بیشتر نگران وضعیت بین‌المللی و کشورهای غیردوست که روسیه را احاطه کرده‌اند. 🛰شهروندان همچنین پیام‌های حمایتی زیادی را برای رئیس‌جمهور ارسال می‌کنند. 🛰خط مستقیم تاکنون 1.5 میلیون سوال دریافت کرده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105346.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105346.jpg" medium="image" />
+    </item>
+    <item>
+      <title>آیا موجودات فضایی از کوه‌های تاترا بازدید می‌کنند؟</title>
+      <link>https://sputnikiran.github.io/news/105345-آیا-موجودات-فضایی-از-کوهه.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105345-آیا-موجودات-فضایی-از-کوهه.html</guid>
+      <pubDate>Mon, 07 Dec 2026 11:18:00 GMT</pubDate>
+      <description>🔶فیلمی مسحورکننده از کوه‌های تاترا*، ستون خورشیدی را نشان می‌دهد. این پدیده نوری جوی، رگه‌ای عمودی از نور است که هنگام غروب یا طلوع خورشید به سوی آسمان امتداد می‌یابد. 🔶کاربران اینترنت به شوخی می‌گویند که موجودات فضایی از فضا آمده‌اند تا از کوه‌های معروف و محبوب تاترا بازدید کنند. 🔶*کوه‌های تاترا بلندترین بخش کوه‌های کارپات هستند، رشته‌کوهی که در امتداد مرز اسلواکی و لهستان امتداد دارد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105345.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105345.jpg" medium="image" />
+    </item>
     <item>
       <title>روس‌کاسموس: فضاپیمای جدید روسی قابل استفاده مجدد، آزمایش‌های فرود را آغاز می‌کند</title>
       <link>https://sputnikiran.github.io/news/105344-روسکاسموس-فضاپیمای-جدید-ر.html</link>
@@ -434,33 +461,6 @@
       <description>🛰سایر نکات اظهارات رئیس جمهور روسیه در کنگره حزب روسیه متحد: 💬در جامعه روسیه در مورد همه ارزش‌های اساسی اجماع ایجاد شده است؛ 💬مردم با این باور به روسیه متحد رأی دادند که این امر مفید خواهد بود؛ ما باید دائماً ثابت کنیم که واقعاً چنین است؛ 💬نتایج انتخابات دومای دولتی و مشارکت بالای مردم، قدرت و انعطاف‌پذیری مردم روسیه را نشان داد؛ با وجود فشارها و تهدیدهای خارجی، مردم به روسیه رأی دادند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105292.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105292.jpg" medium="image" />
-    </item>
-    <item>
-      <title>مورخ روسیه: اتحادیه اروپا و ناتو در حال احیای تاکتیک‌های دوران نازی علیه روسیه هستند</title>
-      <link>https://sputnikiran.github.io/news/105291-مورخ-روسیه-اتحادیه-اروپا.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105291-مورخ-روسیه-اتحادیه-اروپا.html</guid>
-      <pubDate>Sun, 06 Dec 2026 11:48:00 GMT</pubDate>
-      <description>🛰اولگ ماتویف، مورخ حوزه اطلاعاتی روسیه، به خبرگزاری اسپوتنیک گفت که اتحادیه اروپا و ناتو راهبردی مشابه طرح‌های آلمان نازی را دنبال می‌کنند که هدف آن استفاده از کشورهای حوزه بالتیک علیه روسیه است. 🛰ماتویف به «طرح جامع شرق» (Generalplan Ost) هیتلر اشاره کرد؛ طرحی که در آن پیش‌بینی شده بود از استونیایی‌ها، لتونیایی‌ها و لیتوانیایی‌ها برای اداره سرزمین‌های اشغال‌شده شوروی و اجرای اقداماتی علیه روس‌ها، تحت نظارت آلمان، استفاده شود. 🛰ارهارد وتزل، از مقامات رژیم نازی، در سال 1942 نوشته بود: «در این </description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105291.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105291.jpg" medium="image" />
-    </item>
-    <item>
-      <title>ارتش ایران: آتش‌سوزی نفتکش متخلف در شرق تنگه هرمز</title>
-      <link>https://sputnikiran.github.io/news/105290-ارتش-ایران-آتشسوزی-نفتکش.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105290-ارتش-ایران-آتشسوزی-نفتکش.html</guid>
-      <pubDate>Sun, 06 Dec 2026 11:17:00 GMT</pubDate>
-      <description>🔸روابط عمومی ارتش ایران: یک نفتکش متخلف که با خاموش کردن سامانه‌های رهگیری و شناسایی، نقض دستورالعمل‌های ابلاغی و بی‌اعتنا به اخطارهای صادرشده، وارد محدوده ممنوعه شرق تنگه هرمز شد بود، با مین دریایی برخورد کرد و دچار آتش سوزی شد. 🔸امنیت تردد دریایی در گرو پایبندی شناورها به الزامات ایمنی و دستورالعمل‌های عبور و مرور است و هرگونه اقدام خارج از چارچوب‌های تعیین‌شده، می‌تواند پیامدهای جبران‌ناپذیری به همراه داشته باشد. 🔸مسئولیت این پیامدها نیز بر عهده عوامل و متصدیان شناورهای متخلف خواهد بود. 🛰</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105290.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105290.jpg" medium="image" />
-    </item>
-    <item>
-      <title>اسپانیا برای جلوگیری از ورود مهاجران غیرقانونی، مرز دریایی خود با مراکش در سئوتا را تقویت کرد</title>
-      <link>https://sputnikiran.github.io/news/105288-اسپانیا-برای-جلوگیری-از-و.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105288-اسپانیا-برای-جلوگیری-از-و.html</guid>
-      <pubDate>Sun, 06 Dec 2026 11:17:00 GMT</pubDate>
-      <description>🧱اسپانیا در حال حاضر در حال ساخت یک دیوار بتنی در ساحل سئوتا است تا از عبور غیرقانونی از مرز مراکش جلوگیری کند. موج‌شکن‌ها نیز در حال گسترش و تقویت هستند و موانع شناور نصب می‌شوند. 🧱در بحبوحه بحران مهاجران، در رسانه‌های اجتماعی نیز درخواست‌هایی برای ساخت دیوارها در امتداد تمام مرزهای اروپایی برای محافظت از شهروندان و امنیت ایالت‌های خود مطرح شده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105288.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105288.jpg" medium="image" />
     </item>
   </channel>
 </rss>
