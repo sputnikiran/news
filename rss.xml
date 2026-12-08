@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 08 Dec 2026 19:48:57 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:20:49 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>دانشمندان نقشه‌ای دقیق از بزرگ‌ترین جنگل استوایی زیرآبی جهان در سواحل برزیل تهیه کرده‌اند</title>
+      <link>https://sputnikiran.github.io/news/105444-دانشمندان-نقشهای-دقیق-از.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105444-دانشمندان-نقشهای-دقیق-از.html</guid>
+      <pubDate>Tue, 08 Dec 2026 20:18:00 GMT</pubDate>
+      <description>▫️این زیست‌بوم مساحتی بالغ بر 14500 کیلومتر مربع را در بر می‌گیرد و میزان تولید خالص اولیه در آن به حدود 500000 تن کربن در سال می‌رسد. ▫️این جنگل دریایی استوایی که با نام «آبرولیوس بانک» (Abrolhos Bank) شناخته می‌شود، عمدتاً از جلبک‌های قهوه‌ای تشکیل شده است. ارتفاع این جلبک‌ها می‌تواند به یک متر برسد و زیستگاهی را برای گونه‌های متنوعی از ماهیان فراهم می‌کنند. این منطقه که در سواحل ایالت‌های «باهیای جنوبی» و «اسپیریتو سانتوی شمالی» واقع شده، تا عمق 60 متری امتداد دارد و فاصله‌ی آن از ساحل به 200</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105444.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105444.jpg" medium="image" />
+    </item>
     <item>
       <title>یک درخت کریسمس در شهر هاربین چین، ضیافتی واقعی برای گنجشک‌ها شده است</title>
       <link>https://sputnikiran.github.io/news/105443-یک-درخت-کریسمس-در-شهر-هار.html</link>
@@ -446,15 +455,6 @@
       <description>در نمایشگاه هوایی چین 2026 در ژوهای رونمایی شد 🔶این یک پهپاد بال ثابت، کم یاب و ساخت چین است که توسط CASC توسعه داده شده است. این پهپاد در درجه اول برای شناسایی استراتژیک، نظارت و جمع‌آوری اطلاعات الکترونیکی در محیط‌های پدافند هوایی طراحی شده است. 🔶اولین پرواز آن در 15 دسامبر 2025 انجام شد. هنوز وارد خدمت نشده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105389.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105389.jpg" medium="image" />
-    </item>
-    <item>
-      <title>وزارت دفاع روسیه: حملات روسیه به یک مجتمع معدنی در اوکراین/ اصابت به کشتی حامل تسلیحات در نزدیکی اودسا</title>
-      <link>https://sputnikiran.github.io/news/105388-وزارت-دفاع-روسیه-حملات-رو.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105388-وزارت-دفاع-روسیه-حملات-رو.html</guid>
-      <pubDate>Tue, 08 Dec 2026 05:47:00 GMT</pubDate>
-      <description>▫️وزارت دفاع روسیه اعلام کرد که نیروهای این کشور به تأسیسات «مجتمع مرکزی استخراج و فرآوری مواد معدنی» در «کریوی روگ»، واقع در منطقه «دنیپروپتروفسک» اوکراین، حمله کرده‌اند. ▫️همچنین یک کشتی باری حامل سلاح و تجهیزات نظامی برای ارتش اوکراین، در بندر «یوژنی» منطقه اودسا مورد هدف قرار گرفت. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105388.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105388.jpg" medium="image" />
     </item>
   </channel>
 </rss>
