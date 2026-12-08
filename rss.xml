@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 08 Dec 2026 06:48:43 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:19:19 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>یک هواپیمای دولتی آمریکا از ریگا وارد مسکو شد</title>
+      <link>https://sputnikiran.github.io/news/105392-یک-هواپیمای-دولتی-آمریکا.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105392-یک-هواپیمای-دولتی-آمریکا.html</guid>
+      <pubDate>Tue, 08 Dec 2026 07:18:00 GMT</pubDate>
+      <description>🔸این دومین حادثه از این دست تنها در چند روز است - همین هواپیما در 6 دسامبر از پایتخت لتونی به روسیه پرواز کرد. 🔸در ژانویه، این هواپیما نیکولاس مادورو، رئیس جمهور ونزوئلا را که توسط آمریکایی‌ها ربوده شده بود، از خلیج گوانتانامو به نیویورک منتقل کرد. 🔸واشنگتن رسماً در مورد این پرواز اظهار نظر نکرده است. مشخص نیست چه کسانی ممکن است در هواپیما بوده باشند یا هدف از سفر آنها چه بوده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105392.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105392.jpg" medium="image" />
+    </item>
     <item>
       <title>خدمه پهپاد تهاجمی از یگان «شمال» نیروهای مسلح روسیه یک نقطه توزیع تدارکات میدانی دشمن را در استان «سومی» نابود کرد</title>
       <link>https://sputnikiran.github.io/news/105391-خدمه-پهپاد-تهاجمی-از-یگان.html</link>
@@ -452,15 +461,6 @@
       <description>🔶هونگهو 2، 2.05 متر ارتفاع و 100 کیلوگرم وزن دارد. این ربات برای عملیات خودکار در تأسیسات صنعتی و مهندسی طراحی شده و قادر به حمل بارهایی بیش از 50 کیلوگرم است. 🔶این ربات مجهز به پوست الکترونیکی با 100000 عنصر حسگر در هر سانتی‌متر مربع است که حتی ضربات جزئی به کوچکی 0.005 نیوتن را نیز تشخیص می‌دهد. فرکانس درک لمسی آن به 1500 هرتز می‌رسد و سرعت واکنش آن، طبق گفته توسعه‌دهندگان، از سرعت واکنش انسان فراتر می‌رود. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105335.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105335.jpg" medium="image" />
-    </item>
-    <item>
-      <title>بقائی: کشورهای عضو اکو بر توسعه همکاری‌های اقتصادی تأکید کردند</title>
-      <link>https://sputnikiran.github.io/news/105334-بقائی-کشورهای-عضو-اکو-بر.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105334-بقائی-کشورهای-عضو-اکو-بر.html</guid>
-      <pubDate>Mon, 07 Dec 2026 08:47:00 GMT</pubDate>
-      <description>🗣سخنگوی وزارت امور خارجه ایران: حضور هیئت‌های عالی‌رتبه هر 10 کشور عضو در این اجلاس، نشان‌دهنده اهمیت همکاری‌های منطقه‌ای در توسعه اقتصادی، تجارت و تقویت امنیت و رفاه کشورهای عضو است. 🗣ظرفیت‌های اقتصادی گسترده و مکمل کشورهای عضو، زمینه مناسبی برای توسعه همکاری‌های منطقه‌ای فراهم کرده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105334.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105334.jpg" medium="image" />
     </item>
   </channel>
 </rss>
