@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 08 Dec 2026 16:19:48 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:48:52 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>تحلیلگر: اروپا در واقع به مذاکرات در مورد اوکراین علاقه‌ای ندارد</title>
+      <link>https://sputnikiran.github.io/news/105431-تحلیلگر-اروپا-در-واقع-به.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105431-تحلیلگر-اروپا-در-واقع-به.html</guid>
+      <pubDate>Tue, 08 Dec 2026 16:48:00 GMT</pubDate>
+      <description>▫️اروپا در واقع علاقه‌ای به مذاکرات در مورد اوکراین و معماری امنیتی در اروپا ندارد. این مطلب را الکساندر مرکوریس، تحلیلگر بریتانیایی، به رسانه‌ها بیان کرد. این کارشناس افزود: &amp;quot;اگر مذاکرات در مورد معماری امنیتی در اروپا باشد، اروپایی‌ها، در تئوری، باید در این زمینه حق رأی داشته باشند. با این حال، اروپایی‌ها باید تمایل خود را برای شرکت در گفتگوی سازنده نشان دهند - اما آنها این کار را نمی‌کنند. آنها مذاکره‌کننده ارشدی را منصوب نمی‌کنند، پیشنهادهایی را که بتوان روی آنها کار کرد، ارائه نمی‌دهند.</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105431.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105431.jpg" medium="image" />
+    </item>
     <item>
       <title>حملات روسیه صنایع نظامی اوکراین را در هم کوبید</title>
       <link>https://sputnikiran.github.io/news/105430-حملات-روسیه-صنایع-نظامی-ا.html</link>
@@ -452,15 +461,6 @@
       <description>دسامبر ▫️پسکوف اظهار داشت که رئیس سازمان سیا ممکن است اطلاعات مربوط به وضعیت منطقه نظامی مرکزی را تحریف کرده باشد. ▫️دبیرکل ناتو اعلام کرد که ناتو قصد ندارد نیروهای خود را از کشورهای اروپای شرقی خارج کند. ▫️لاوروف و عراقچی، وزرای امور خارجه روسیه و ایران، گفتگوی تلفنی انجام دادند. ▫️زاخارووا اظهار داشت که مقامات آلمانی مقصر شیوع نئونازیسم و ​​یهودستیزی در این کشور هستند. ▫️اردوغان بازدارندگی را اساس دکترین دفاعی ترکیه خواند. ▫️یک ماشین پرنده جدید چینی اولین پرواز عمومی خود را انجام داد. ▫️برای ا</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105377.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105377.jpg" medium="image" />
-    </item>
-    <item>
-      <title>ترامپ: قادر به ادامه کمک به ا‌کراین نیستیم</title>
-      <link>https://sputnikiran.github.io/news/105376-ترامپ-قادر-به-ادامه-کمک-ب.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105376-ترامپ-قادر-به-ادامه-کمک-ب.html</guid>
-      <pubDate>Mon, 07 Dec 2026 19:47:00 GMT</pubDate>
-      <description>▫️ترامپ اظهار داشت که ایالات متحده قادر به ادامه کمک به اوکراین نخواهد بود مگر اینکه کنگره بودجه دولت را تصویب کند و تعطیلی دولت رخ دهد. ▫️رییس جمهور آمریکا دموکرات‌ها را به تهدید به تعطیلی آژانس‌های فدرال متهم کرد و هشدار داد که واشنگتن مجبور خواهد شد نیروهای خود را از چندین منطقه از جمله اروپا، آسیا و آفریقا خارج کند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105376.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105376.jpg" medium="image" />
     </item>
   </channel>
 </rss>
