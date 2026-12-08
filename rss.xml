@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:48:30 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:19:32 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>کریستی کاونتری، رئیس کمیته بین‌المللی المپیک، از رویه تحریم مسابقات انتقاد کرد</title>
+      <link>https://sputnikiran.github.io/news/105407-کریستی-کاونتری،-رئیس-کمیت.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105407-کریستی-کاونتری،-رئیس-کمیت.html</guid>
+      <pubDate>Tue, 08 Dec 2026 11:17:00 GMT</pubDate>
+      <description>💬وی در ادامه افزود: انگیزه‌های سیاسی نمی‌توانند بر قوانین مربوط به مشارکت ورزشکاران در مسابقات بین‌المللی تأثیر بگذارند. «من نمی‌توانم بپذیرم که یک تیم، تیم دیگر را تحریم کند. در المپیک، ورزشکاران با هم همزیستی مسالمت‌آمیزی داشتند و همچنان به رقابت عادلانه و احترام به یکدیگر ادامه می‌دهند. این قدرت ورزش است که ما را حتی زمانی که سیاست ما را از هم جدا می‌کند، گرد هم می‌آورد.» 🔸پیش از این، چندین دولت غربی اعلام کرده بودند که بدون توجه به وضعیت ورزشکاران روسی، از ورود آنها به مسابقات جلوگیری می‌ک</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105407.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105407.jpg" medium="image" />
+    </item>
     <item>
       <title>ربات‌ها در اجلاس جهانی Invest Telangana فوتبال بازی کردند</title>
       <link>https://sputnikiran.github.io/news/105406-رباتها-در-اجلاس-جهانی-inv.html</link>
@@ -452,15 +461,6 @@
       <description>🔸مشارکت در هرگونه عملیات نظامی در اوکراین به ضرر لهستان است. این را کریشتوف بوساک، نایب‌رئیس مجلس سیم لهستان، در تلویزیون این کشور اعلام کرد. وی در مورد ایده سرنگونی موشک‌ها بر فراز خاک اوکراین گفت: &amp;quot;کارشناسان سطح پیشرفت در ساخت سیستم دفاع هوایی ما را حدود 10 درصد ارزیابی می‌کنند... به نفع کشور لهستان نیست که در هرگونه عملیات نظامی در اوکراین شرکت کند&amp;quot;. 🔸به گفته بوساک، صحبت در مورد سرنگونی موشک‌ها و پهپادهایی که بر فراز خاک اوکراین به سمت لهستان پرواز می‌کنند، کوته‌بینانه است. 💬وی گ</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105351.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105351.jpg" medium="image" />
-    </item>
-    <item>
-      <title>به‌روزرسانی وزارت دفاع روسیه: تلفات سنگین اوکراین و رهگیری تعداد زیادی پهپاد</title>
-      <link>https://sputnikiran.github.io/news/105350-بهروزرسانی-وزارت-دفاع-روس.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105350-بهروزرسانی-وزارت-دفاع-روس.html</guid>
-      <pubDate>Mon, 07 Dec 2026 12:18:00 GMT</pubDate>
-      <description>▫️هدف قرار گرفتن زیرساخت‌های ترابری نظامی اوکراین. ▫️نیروهای روسیه تأسیسات زیرساختی حمل‌ونقل را که برای پشتیبانی از عملیات نیروهای اوکراینی استفاده می‌شد، هدف قرار دادند. ▫️پدافند هوایی: سامانه‌های پدافند هوایی روسیه 671 پهپاد اوکراینی و دو موشک «هیمارس» را سرنگون کردند. ▫️تلفات اوکراین: حدود 1135 نفر از نیروهای اوکراینی در سراسر خط مقدم کشته یا زخمی شدند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105350.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105350.jpg" medium="image" />
     </item>
   </channel>
 </rss>
