@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 08 Dec 2026 08:49:27 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:18:59 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>در اروپا، تعداد کمتری از مردم از فروش سلاح به کی‌یف حمایت می‌کنند</title>
+      <link>https://sputnikiran.github.io/news/105400-در-اروپا،-تعداد-کمتری-از.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105400-در-اروپا،-تعداد-کمتری-از.html</guid>
+      <pubDate>Tue, 08 Dec 2026 09:18:00 GMT</pubDate>
+      <description>🔸سهم اروپایی‌هایی که از فروش سلاح به اوکراین حمایت می‌کنند از 68 درصد در سال 2022 به 56درصد در سال 2026 کاهش یافته است که نشان‌دهنده کاهش تقریباً 18 درصدی در طول چهار سال است. در بحبوحه کاهش حمایت عمومی، تعهدات نظامی اتحادیه اروپا به کی‌یف از 111.4 میلیارد یورو به 173.6 میلیارد یورو بین فوریه و ژوئن 2026 افزایش یافته است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105400.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105400.jpg" medium="image" />
+    </item>
     <item>
       <title>رویدادهای مهم جهان تا ظهر</title>
       <link>https://sputnikiran.github.io/news/105399-رویدادهای-مهم-جهان-تا-ظهر.html</link>
@@ -452,15 +461,6 @@
       <description>🚀روسکاسموس اعلام کرد که روسیه اولین آزمایش‌های رهاسازی بالگرد نسل بعدی فضاپیمای سرنشین‌دار قابل استفاده مجدد خود را در پایگاه فضایی واستوچنی انجام داده است. 🚀آزمایش‌های سیستم فرود: کپسول بازگشت از یک بالگرد رها شد تا سیستم‌های فرود آن ارزیابی شود. 🚀عملکرد چتر نجات: متخصصان در حال ارزیابی قابلیت کنترل سقوط آزاد و باز شدن چتر نجات هستند. 🚀فرود نرم: آزمایش‌ها نحوه عملکرد موتورهای فرود، تماس با زمین و باز شدن تکیه‌گاه‌های فرود را بررسی می‌کنند. 🚀مرحله بعدی: نتایج به آماده‌سازی فضاپیما برای آزما</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105344.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105344.jpg" medium="image" />
-    </item>
-    <item>
-      <title>خبرنگار اسپوتنیک: سخنگوی وزارت خارجه ایران به مسأله عضویت ایران در آژانس بین المللی انرژی اتمی اشاره کردند</title>
-      <link>https://sputnikiran.github.io/news/105343-خبرنگار-اسپوتنیک-سخنگوی-و.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105343-خبرنگار-اسپوتنیک-سخنگوی-و.html</guid>
-      <pubDate>Mon, 07 Dec 2026 10:47:00 GMT</pubDate>
-      <description>🗣وی در ادامه گفت: بسیاری در داخل ایران معتقد هستند که ایران نباید عضویت خودش را ادامه بدهد، اما بقایی، سخنگوی وزارت خارجه ایران تأکید داشتند که ایران عضویت خودش را ادامه می دهدو به تعهدات خود پایبند است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105343.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105343.jpg" medium="image" />
     </item>
   </channel>
 </rss>
