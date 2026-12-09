@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 09 Dec 2026 08:48:56 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:18:28 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>تصاویری از حملات پهپادهای روسی که نیروهای دشمن را نابود می‌کنند</title>
+      <link>https://sputnikiran.github.io/news/105462-تصاویری-از-حملات-پهپادهای.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105462-تصاویری-از-حملات-پهپادهای.html</guid>
+      <pubDate>Wed, 09 Dec 2026 09:17:00 GMT</pubDate>
+      <description>▫️اپراتورهای پهپادهای تهاجمی روسیه از گروه رزمی وستوک، سنگرهای اوکراینی را نابود کرده و به پرسنل نظامی آن در نزدیکی زاپوروژیه حمله کردند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105462.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105462.jpg" medium="image" />
+    </item>
     <item>
       <title>گردشگران در گواتمالا فوران تماشایی آتشفشان «فوئگو» را به تصویر کشیدند</title>
       <link>https://sputnikiran.github.io/news/105459-گردشگران-در-گواتمالا-فورا.html</link>
@@ -442,15 +451,6 @@
       <description>🛰سایر نکات کلیدی اظهارات دمیتری پسکوف، سخنگوی کرملین: 💬آلمان در حال افزایش سطح دخالت مستقیم خود در درگیری اوکراین است و روسیه این موضوع را در نظر خواهد گرفت؛ 💬گسترش احتمالی ناتو به اوکراین یکی از دلایل اصلی عملیات ویژه نظامی بود؛ 💬هیچکس نباید شک کند که حتی بدون چشم‌اندازی برای حل و فصل مسالمت‌آمیز، روسیه به دستیابی به اهداف خود از طریق عملیات ویژه نظامی ادامه خواهد داد؛ 💬اگر کمک‌های غرب به اوکراین و مانع‌تراشی رهبران اروپایی نبود، این درگیری زودتر پایان می‌یافت؛ 💬بسیاری از کشورهای اروپایی </description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105405.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105405.jpg" medium="image" />
-    </item>
-    <item>
-      <title>قالیباف: ما همهٔ ارتش آمریکا را ساقط نکردیم اما در میدان او را شکست دادیم</title>
-      <link>https://sputnikiran.github.io/news/105404-قالیباف-ما-همهٔ-ارتش-آمری.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105404-قالیباف-ما-همهٔ-ارتش-آمری.html</guid>
-      <pubDate>Tue, 08 Dec 2026 10:47:00 GMT</pubDate>
-      <description>🗣ما با همهٔ توانمان به میدان آمدیم و او هم با همه توانش به میدان آمد. ما در یک جنگ متقارن، که صحنهٔ جنگ را خودمان انتخاب کردیم، شجاعانه جنگیدیم و در میدان جنگ او را شکست دادیم. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105404.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105404.jpg" medium="image" />
     </item>
   </channel>
 </rss>
