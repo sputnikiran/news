@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:18:35 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:48:21 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>کریگ موری به اسپوتنیک: «ادعای آمریکایی‌ها مبنی بر اینکه آن‌ها کنترل تنگه هرمز را در دست دارند، دروغ است»</title>
+      <link>https://sputnikiran.github.io/news/105470-کریگ-موری-به-اسپوتنیک-ادع.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105470-کریگ-موری-به-اسپوتنیک-ادع.html</guid>
+      <pubDate>Wed, 09 Dec 2026 11:47:00 GMT</pubDate>
+      <description>🔸کریگ موری، دیپلمات بلندرتبه پیشین بریتانیا، در گفتگوی اختصاصی با اسپوتنیک گفت که آمریکا و اسرائیل در جنگ علیه ایران شکست خورده‌اند و از جمله مجدد به ایران هراس دارند 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105470.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105470.jpg" medium="image" />
+    </item>
     <item>
       <title>سخنگوی کرملین: اوشاکوف و کوشنر دیروز با یکدیگر گفتگو کردند</title>
       <link>https://sputnikiran.github.io/news/105469-سخنگوی-کرملین-اوشاکوف-و-ک.html</link>
@@ -440,15 +449,6 @@
       <description>درصد رشد کرد که تقاضای مصرف‌کننده عامل اصلی آن بود 🛰رئیس‌جمهور روسیه در نشستی پیرامون مسائل اقتصادی اظهار داشت که وضعیت کنونی اقتصاد روسیه باثبات است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105414.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105414.jpg" medium="image" />
-    </item>
-    <item>
-      <title>طبیعت بهترین هنرمند است/عکس‌های باورنکردنی از ساخالین در فضای مجازی به سرعت در حال پخش شدن است</title>
-      <link>https://sputnikiran.github.io/news/105413-طبیعت-بهترین-هنرمند-است-ع.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105413-طبیعت-بهترین-هنرمند-است-ع.html</guid>
-      <pubDate>Tue, 08 Dec 2026 12:47:00 GMT</pubDate>
-      <description>🛰ساخالین بزرگترین جزیره روسیه است که در سواحل شرقی آسیا واقع شده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105413.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105413.jpg" medium="image" />
     </item>
   </channel>
 </rss>
