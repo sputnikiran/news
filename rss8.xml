@@ -5,7 +5,7 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:18:56 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:48:49 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss8.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
@@ -13,10 +13,19 @@
       <link>https://sputnikiran.github.io/news/</link>
     </image>
     <item>
+      <title>تحلیل اسپوتنیک؛ تله جزیره‌ای برای ارتش آمریکا</title>
+      <link>https://sputnikiran.github.io/news/105490-تحلیل-اسپوتنیک؛-تله-جزیره.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105490-تحلیل-اسپوتنیک؛-تله-جزیره.html</guid>
+      <pubDate>Wed, 09 Dec 2026 17:48:49 GMT</pubDate>
+      <description>▫️یک معمای لجستیکی در خاورمیانه در حال آشکار شدن است، معمایی بسیار ناامیدکننده برای پنتاگون. منابع گزارش می‌دهند که حملات ماه فوریه ایران به پایگاه ناوگان پنجم ایالات متحده در بحرین، ارتش ایالات متحده را مجبور کرد تا مرکز اصلی تدارکات خود را به دیگو گارسیا، در فاصله 2200 مایلی از منطقه درگیری، منتقل کند. ▫️با این حال، معلوم می‌شود که خودِ شاهرگ حیاتی نیروی دریایی ایالات متحده به نخی آویزان است. ▫️وضعیت پیرامون دیگو گارسیا، شبکه‌ای درهم‌تنیده از تناقضات ژئوپلیتیکی است که کل عملیات ایالات متحده عل</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105490.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105490.jpg" medium="image" />
+    </item>
+    <item>
       <title>حملات روسیه به زیرساخت‌های کلیدی تأمین‌کننده صنعت دفاعی اوکراین</title>
       <link>https://sputnikiran.github.io/news/105489-حملات-روسیه-به-زیرساختهای.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105489-حملات-روسیه-به-زیرساختهای.html</guid>
-      <pubDate>Wed, 09 Dec 2026 17:18:56 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 14:48:49 GMT</pubDate>
       <description>▫️وزارت دفاع روسیه اعلام کرد که نیروهای روسی حملات پهپادی را علیه دو پست برق تأمین‌کننده صنعت دفاعی اوکراین انجام داده‌اند. ▫️این اهداف شامل یک پست برق 330 کیلوولت در روستای خملنیتسا در منطقه چرنیگوف و یک پست برق 110 کیلوولت در چرنوتسی بودند. ▫️نیروهای روسی همچنین به مرکز لجستیک اپیسنترس در چرنوتسی حمله کردند که به گفته این وزارتخانه، برای ذخیره تجهیزات ارتش اوکراین استفاده می‌شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105489.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105489.jpg" medium="image" />
@@ -25,7 +34,7 @@
       <title>در بسته هدیه‌ای که برای نشست خبری «نتایج سال» پوتین تدارک دیده شده، چه چیزهایی وجود دارد؟</title>
       <link>https://sputnikiran.github.io/news/105488-در-بسته-هدیهای-که-برای-نش.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105488-در-بسته-هدیهای-که-برای-نش.html</guid>
-      <pubDate>Wed, 09 Dec 2026 14:18:56 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 11:48:49 GMT</pubDate>
       <description>▫️فردا، خبرنگار ما در «اسپوتنیک آفریقا» فرصت آن را خواهد داشت تا پرسشی را با ولادیمیر پوتین مطرح کند. ▫️اما پیش از آن، «طاهر احمد» نشان می‌دهد که دقیقاً چه اقلامی را پیش از دیدار با رئیس‌جمهور روسیه دریافت کرده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105488.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105488.jpg" medium="image" />
@@ -34,7 +43,7 @@
       <title>رسانه‌: دموکرات‌های آمریکا برای بازگرداندن کمک‌ها به اوکراین با مشکل مواجه خواهند شد</title>
       <link>https://sputnikiran.github.io/news/105487-رسانه-دموکراتهای-آمریکا-ب.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105487-رسانه-دموکراتهای-آمریکا-ب.html</guid>
-      <pubDate>Wed, 09 Dec 2026 11:18:56 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 08:48:49 GMT</pubDate>
       <description>🔸حتی با ترکیب جدید کنگره آمریکا، حزب دموکرات در تلاش خود برای بازگرداندن کمک‌ها به اوکراین با مخالفت دولت مواجه خواهد شد. یک رسانه معتبر آمریکایی در این مورد مطلبی نوشته است. 🔸به گفته نویسندگان این مقاله، کاخ سفید حمایت خود از رژیم کی‌یف را حتی پیش از این، در اوایل سال 2025 به طور قابل توجهی کاهش داده است - از آن زمان، این حمایت عمدتاً به اشتراک‌گذاری اطلاعات و فروش اسلحه به متحدان اروپایی برای انتقال بعدی به کی‌یف، محدود شده است. 🔸روز قبل، دونالد ترامپ، رئیس‌جمهور، تهدید کرد که اگر کنگره تا </description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105487.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105487.jpg" medium="image" />
@@ -43,7 +52,7 @@
       <title>کارشناس: همانطور که در این</title>
       <link>https://sputnikiran.github.io/news/105486-کارشناس-همانطور-که-در-این.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105486-کارشناس-همانطور-که-در-این.html</guid>
-      <pubDate>Wed, 09 Dec 2026 08:18:56 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 05:48:49 GMT</pubDate>
       <description>سال گذشته با شکست مواجه شده از این به بعد هم با شکست خواهد رسید 🔸امروز وزیر خزانه داری امریکا گرافه گویایی هایی کرده که نیاز مند پاسخ می باشد و گفته است که ایران را از نظر حالا با مصدود سازی بیشتر جریان های مالی بتواند به زانو در بیاورد و تسلیم بکند. این صحبت ها و سخنانی که از روی شکست هست نشان می دهد که امریکا روز به روز به اون نقطه اوج استیصال خود نزیک می شود. امریکا سال هاست که ایران، جمهوری اسلامی را از طریق اقتصادی و تحریم های ظالمانه سعی کرده که تحت فشار قرار بدهد، ولی تمام این راه ها به </description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105486.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105486.jpg" medium="image" />
@@ -52,7 +61,7 @@
       <title>رئیس سرویس اطلاعات خارجی روسیه: اروپا به سرعت در حال افزایش بودجه برای توسعه نظامی خود است</title>
       <link>https://sputnikiran.github.io/news/105485-رئیس-سرویس-اطلاعات-خارجی.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105485-رئیس-سرویس-اطلاعات-خارجی.html</guid>
-      <pubDate>Wed, 09 Dec 2026 05:18:56 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 02:48:49 GMT</pubDate>
       <description>🔸سرگئی ناریشکین، رئیس سرویس اطلاعات خارجی روسیه گفت، اتحادیه اروپا با سرعت در حال افزایش بودجه طرح‌های توسعه نظامی، به‌ویژه طرح‌هایی است که کارایی خود را در مناقشه اوکراین نشان داده‌اند، از جمله فناوری‌های پهپادی و هوش مصنوعی. 🔸 اتحادیه اروپا در حال کار بر روی ایجاد یک «دیوار پهپادی» در امتداد مرزهای شرقی خود است. 🔸 ناتو به‌طور تهاجمی در حال تقویت توانمندی‌های نظامی خود در جناح شرقی است. 🔸 رهبران اروپایی واقعاً به مفهوم «تشدید کنترل‌شده تنش» — یا همان راهبرد «لبه پرتگاه» — باور دارند. 🔸 ایا</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105485.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105485.jpg" medium="image" />
@@ -61,7 +70,7 @@
       <title>«راسوِت» — یک سامانه ارتباطات ماهواره‌ای روسی در مدار نزدیک زمین</title>
       <link>https://sputnikiran.github.io/news/105484-راسوِت-یک-سامانه-ارتباطات.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105484-راسوِت-یک-سامانه-ارتباطات.html</guid>
-      <pubDate>Wed, 09 Dec 2026 02:18:56 GMT</pubDate>
+      <pubDate>Tue, 08 Dec 2026 23:48:49 GMT</pubDate>
       <description>🔸در 3 دسامبر 2026، روسیه سومین سری از ماهواره‌های «راسوِت» را به فضا پرتاب کرد؛ شبکه‌ای که اغلب به عنوان جایگزین روسیِ «استارلینک» توصیف می‌شود. #داده_نمایی 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105484.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105484.jpg" medium="image" />
@@ -70,19 +79,10 @@
       <title>وزارت امور خارجه روسیه: تا سال جاری، حدود</title>
       <link>https://sputnikiran.github.io/news/105483-وزارت-امور-خارجه-روسیه-تا.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105483-وزارت-امور-خارجه-روسیه-تا.html</guid>
-      <pubDate>Tue, 08 Dec 2026 23:18:56 GMT</pubDate>
+      <pubDate>Tue, 08 Dec 2026 20:48:49 GMT</pubDate>
       <description>شهروند روس در زندان‌های ایالات متحده آمریکا به سر می‌برند 🔸وزارت خارجه روسیه در مورد نقض حقوق شهروندان روس در خارج از کشور گزارش داد، حقوق شهروندان روس در ایالات متحده آمریکا دائماً نقض می‌شود؛ آنها بدون دلیل در سلول انفرادی قرار می‌گیرند و از مراقبت‌های پزشکی محروم می‌شوند. 🔸 در سال‌های اخیر، «روس‌هراسی» (ترس یا خصومت نسبت به روسیه) به عنصری نهادینه در سیاست‌های دولتیِ شماری از کشورها تبدیل شده است. 🔸 روس‌هراسی در اوکراین و کشورهای حوزه بالتیک نمودِ بیشتری دارد و اخیراً در مولداوی نیز به‌طور</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105483.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105483.jpg" medium="image" />
-    </item>
-    <item>
-      <title>سخنگوی وزارت امور خارجه روسیه: روسیه برنامه‌های ژاپن برای استقرار موشک‌های میان‌برد را اقدامی خصمانه تلقی می‌کند</title>
-      <link>https://sputnikiran.github.io/news/105482-سخنگوی-وزارت-امور-خارجه-ر.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105482-سخنگوی-وزارت-امور-خارجه-ر.html</guid>
-      <pubDate>Tue, 08 Dec 2026 20:18:56 GMT</pubDate>
-      <description>🔸ماریا زاخارووا، سخنگوی وزارت امور خارجه روسیه اظهار داشت، مسکو استقرار موشک‌هایی در جزیره هوکایدو توسط ژاپن را اقدامی خصمانه و عامدانه می‌داند که تهدیدی بسیار جدی برای روسیه محسوب می‌شود 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105482.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105482.jpg" medium="image" />
     </item>
   </channel>
 </rss>

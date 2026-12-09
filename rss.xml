@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:18:56 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:48:49 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>تحلیل اسپوتنیک؛ تله جزیره‌ای برای ارتش آمریکا</title>
+      <link>https://sputnikiran.github.io/news/105490-تحلیل-اسپوتنیک؛-تله-جزیره.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105490-تحلیل-اسپوتنیک؛-تله-جزیره.html</guid>
+      <pubDate>Wed, 09 Dec 2026 17:47:00 GMT</pubDate>
+      <description>▫️یک معمای لجستیکی در خاورمیانه در حال آشکار شدن است، معمایی بسیار ناامیدکننده برای پنتاگون. منابع گزارش می‌دهند که حملات ماه فوریه ایران به پایگاه ناوگان پنجم ایالات متحده در بحرین، ارتش ایالات متحده را مجبور کرد تا مرکز اصلی تدارکات خود را به دیگو گارسیا، در فاصله 2200 مایلی از منطقه درگیری، منتقل کند. ▫️با این حال، معلوم می‌شود که خودِ شاهرگ حیاتی نیروی دریایی ایالات متحده به نخی آویزان است. ▫️وضعیت پیرامون دیگو گارسیا، شبکه‌ای درهم‌تنیده از تناقضات ژئوپلیتیکی است که کل عملیات ایالات متحده عل</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105490.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105490.jpg" medium="image" />
+    </item>
     <item>
       <title>حملات روسیه به زیرساخت‌های کلیدی تأمین‌کننده صنعت دفاعی اوکراین</title>
       <link>https://sputnikiran.github.io/news/105489-حملات-روسیه-به-زیرساختهای.html</link>
@@ -442,15 +451,6 @@
       <description>▫️الکسی آنپیلوگوف، کارشناس نظامی و متخصص انرژی هسته‌ای، به اسپوتنیک گفت: آزمایش اخیر ناو هواپیمابر یو اس اس جان اف کندی به عنوان منبع تغذیه پشتیبان در ایستگاه دریایی نورفولک، محدودیت‌های استفاده از کشتی‌های جنگی هسته‌ای برای تأمین انرژی تأسیسات ساحلی را برجسته می‌کند. رآکتورهای ناو هواپیمابر از اورانیوم غنی‌شده با غلظت بالا استفاده می‌کنند که سوخت‌گیری آنها را بسیار گران می‌کند. بنابراین، او تأکید کرد: «تولید برق از این طریق مانند سوزاندن شمش طلا است، فقط برای گرم نگه داشتن». ▫️رآکتورهای ناو هوا</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105437.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105437.jpg" medium="image" />
-    </item>
-    <item>
-      <title>گفتگوی نمایندگان روسیه و آمریکا در مورد تبادل اسیران بین روسیه و اوکراین</title>
-      <link>https://sputnikiran.github.io/news/105436-گفتگوی-نمایندگان-روسیه-و.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105436-گفتگوی-نمایندگان-روسیه-و.html</guid>
-      <pubDate>Tue, 08 Dec 2026 18:18:00 GMT</pubDate>
-      <description>▫️ویتکاف و کوشنر، نمایندگان ترامپ با اوشاکوف، دستیار پوتین در مورد تبادل اسیران بین روسیه و اوکراین که ممکن است قبل از عید کریسمس انجام شود، گفتگو کردند. ▫️کوشنر گزارش داد که در طول گفتگو با اوشاکوف، تماس‌ها بین روسیه و اروپا و ایده‌هایی برای معماری امنیتی پس از درگیری نیز مورد بحث قرار گرفته است. ▫️به گفته وی، ایالات متحده انتظار دارد اروپا نقش رهبری در تضمین امنیت اوکراین پس از درگیری را ایفا کند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105436.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105436.jpg" medium="image" />
     </item>
   </channel>
 </rss>
