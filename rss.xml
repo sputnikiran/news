@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 09 Dec 2026 10:48:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:18:35 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>سخنگوی کرملین: اوشاکوف و کوشنر دیروز با یکدیگر گفتگو کردند</title>
+      <link>https://sputnikiran.github.io/news/105469-سخنگوی-کرملین-اوشاکوف-و-ک.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105469-سخنگوی-کرملین-اوشاکوف-و-ک.html</guid>
+      <pubDate>Wed, 09 Dec 2026 11:17:00 GMT</pubDate>
+      <description>🔸دیمیتری پسکوف تاکید کرد که در گفتگو میان فرستاده ویژه ترامپ و دستیار پوتین، از جمله به احتمال مشارکت طرف‌های اروپایی در مذاکرات مربوط به حل‌وفصل مناقشه در اوکراین پرداخته شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105469.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105469.jpg" medium="image" />
+    </item>
     <item>
       <title>پوتین جلسه‌ای با گراسیموف برگزار کرد</title>
       <link>https://sputnikiran.github.io/news/105468-پوتین-جلسهای-با-گراسیموف.html</link>
@@ -440,15 +449,6 @@
       <description>🛰ساخالین بزرگترین جزیره روسیه است که در سواحل شرقی آسیا واقع شده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105413.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105413.jpg" medium="image" />
-    </item>
-    <item>
-      <title>آب و هوای نامساعد در غزه، بحران انسانی را تشدید کرده است</title>
-      <link>https://sputnikiran.github.io/news/105412-آب-و-هوای-نامساعد-در-غزه،.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105412-آب-و-هوای-نامساعد-در-غزه،.html</guid>
-      <pubDate>Tue, 08 Dec 2026 12:17:00 GMT</pubDate>
-      <description>🌧باران‌های شدید که برای ششمین روز در نوار غزه ادامه دارد، وضعیت آوارگان را بدتر می‌کند. طبق گزارش کمیته اضطراری زمستانی، بیش از 37000 خانواده یا تقریباً 144000 نفر تحت تأثیر قرار گرفته‌اند. بیش از…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105412.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105412.jpg" medium="image" />
     </item>
   </channel>
 </rss>
