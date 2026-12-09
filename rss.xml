@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 09 Dec 2026 16:18:46 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:48:57 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>در بسته هدیه‌ای که برای نشست خبری «نتایج سال» پوتین تدارک دیده شده، چه چیزهایی وجود دارد؟</title>
+      <link>https://sputnikiran.github.io/news/105488-در-بسته-هدیهای-که-برای-نش.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105488-در-بسته-هدیهای-که-برای-نش.html</guid>
+      <pubDate>Wed, 09 Dec 2026 16:47:00 GMT</pubDate>
+      <description>▫️فردا، خبرنگار ما در «اسپوتنیک آفریقا» فرصت آن را خواهد داشت تا پرسشی را با ولادیمیر پوتین مطرح کند. ▫️اما پیش از آن، «طاهر احمد» نشان می‌دهد که دقیقاً چه اقلامی را پیش از دیدار با رئیس‌جمهور روسیه دریافت کرده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105488.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105488.jpg" medium="image" />
+    </item>
     <item>
       <title>رسانه‌: دموکرات‌های آمریکا برای بازگرداندن کمک‌ها به اوکراین با مشکل مواجه خواهند شد</title>
       <link>https://sputnikiran.github.io/news/105487-رسانه-دموکراتهای-آمریکا-ب.html</link>
@@ -440,15 +449,6 @@
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105435-ناسا-اولین-تصاویر-از-quot.html</guid>
       <pubDate>Tue, 08 Dec 2026 17:47:00 GMT</pubDate>
       <description>▫️این تلسکوپ در حال حاضر کیهان را از مداری در فاصله 1.5 میلیون کیلومتری از زمین مطالعه می‌کند. این تلسکوپ همان سطح وضوح تلسکوپ فضایی مشهور هابل را ارائه می‌دهد، اما میدان دید آن بیش از صد برابر بزرگتر است. ▫️قرار است از این تلسکوپ برای تصویربرداری مستقیم از سیارات فراخورشیدی واقع در خارج از منظومه شمسی استفاده شود. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-    </item>
-    <item>
-      <title>انتشار تصاویری از انفجار دو نفتکش در شرق تنگه هرمز</title>
-      <link>https://sputnikiran.github.io/news/105434-انتشار-تصاویری-از-انفجار.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105434-انتشار-تصاویری-از-انفجار.html</guid>
-      <pubDate>Tue, 08 Dec 2026 17:47:00 GMT</pubDate>
-      <description></description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105434.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105434.jpg" medium="image" />
     </item>
   </channel>
 </rss>
