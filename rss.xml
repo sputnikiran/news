@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:48:45 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:19:10 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>استفاده از لیزر برای رهگیری پهپادهای نیروهای مسلح اوکراین</title>
+      <link>https://sputnikiran.github.io/news/105458-استفاده-از-لیزر-برای-رهگی.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105458-استفاده-از-لیزر-برای-رهگی.html</guid>
+      <pubDate>Wed, 09 Dec 2026 08:17:00 GMT</pubDate>
+      <description>▫️الکسی کریوروچکو، معاون وزیر دفاع روسیه، در مصاحبه‌ای با یک شبکه تلویزیونی روسیه گفت که نیروهای روسیه در منطقه «عملیات نظامی ویژه» از لیزر برای رهگیری پهپادهای نیروهای مسلح اوکراین استفاده می‌کنند. کریوروچکو اظهار داشت: «در واقع، ما هم‌اکنون از لیزرها که تولید داخل هستند، استفاده می‌کنیم و عملکرد آن‌ها بسیار عالی است.» ▫️به گفته وی، این سامانه دچار نقص در عملکرد نمی‌شود. در حال حاضر، پایگاه‌های عملیاتی مجهز به واحدهای لیزری وجود دارند که یکی از آن‌ها تاکنون بیش از 70 پهپاد را سرنگون کرده است. ▫</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105458.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105458.jpg" medium="image" />
+    </item>
     <item>
       <title>نارضایتی بروکسل از روند اصلاحات در اوکراین</title>
       <link>https://sputnikiran.github.io/news/105457-نارضایتی-بروکسل-از-روند-ا.html</link>
@@ -442,15 +451,6 @@
       <description>▫️نیروهای روسیه تأسیسات زیرساختی حمل‌ونقل و انرژی را هدف قرار دادند که در خدمت نیروهای اوکراینی بودند. ▫️پدافند هوایی: سامانه‌های پدافند هوایی روسیه 539 پهپاد اوکراینی و چهار موشک «هیمارس» را سرنگون کردند. ▫️تلفات اوکراین: حدود 1085 نفر از نیروها کشته یا زخمی شدند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105403.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105403.jpg" medium="image" />
-    </item>
-    <item>
-      <title>رسانه بریتانیا: شرکت‌های غربی در طول جنگ اوکراین در روسیه میلیاردها دلار درآمد کسب می‌کنند</title>
-      <link>https://sputnikiran.github.io/news/105402-رسانه-بریتانیا-شرکتهای-غر.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105402-رسانه-بریتانیا-شرکتهای-غر.html</guid>
-      <pubDate>Tue, 08 Dec 2026 09:47:00 GMT</pubDate>
-      <description>🔸فیلیپ موریس، پپسی‌کو، مارس، نستله و سایر شرکت‌هایی که به فعالیت خود ادامه می‌دهند، از سال 2022 تاکنون 80 میلیارد دلار مالیات پرداخت کرده‌اند. 🔸سال گذشته، شرکت‌های چندملیتی نزدیک به 146 میلیارد دلار درآمد در روسیه کسب کردند و در مجموع 3.8 میلیارد دلار مالیات شرکتی پرداخت کردند. این اتفاق در بحبوحه کاهش نرخ خروج شرکت‌ها از این کشور رخ داد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105402.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105402.jpg" medium="image" />
     </item>
   </channel>
 </rss>
