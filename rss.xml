@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 10 Dec 2026 07:50:15 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:18:46 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>حضور روسیه در انتخاب رهبری «انجمن کمیته‌های ملی المپیک» در هنگ کنگ</title>
+      <link>https://sputnikiran.github.io/news/105513-حضور-روسیه-در-انتخاب-رهبر.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105513-حضور-روسیه-در-انتخاب-رهبر.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:18:00 GMT</pubDate>
+      <description>🔸هیئتی از کمیته المپیک روسیه به سرپرستی مارات فیلیپوف، نایب‌رئیس این کمیته و عضو کمیته اجرایی ژیمناستیک اروپا، در مجمع عمومی «انجمن کمیته‌های ملی المپیک» که از 7 تا 10 دسامبر در هنگ‌کنگ برگزار شد، شرکت کرد. محور اصلی این رویداد، انتخاب رهبری «انجمن کمیته‌های ملی المپیک» برای دوره‌ای بود که در سال 2030 به پایان می‌رسد. 🔸در حاشیه این مجمع عمومی، مارات فیلیپوف با رئیس تازه منتخب «انجمن کمیته‌های ملی المپیک»، مصطفی براف از الجزایر، دیدار کرد؛ کسی که متعهد شد از حقوق تمامی ورزشکاران، بدون هیچ‌گونه </description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105513.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105513.jpg" medium="image" />
+    </item>
     <item>
       <title>ارتباط مستقیم سالانه ولادیمیر پوتین</title>
       <link>https://sputnikiran.github.io/news/105512-ارتباط-مستقیم-سالانه-ولاد.html</link>
@@ -446,15 +455,6 @@
       <description>▫️الکسی کریوروچکو، معاون وزیر دفاع روسیه، در مصاحبه‌ای با یک شبکه تلویزیونی روسیه گفت که نیروهای روسیه در منطقه «عملیات نظامی ویژه» از لیزر برای رهگیری پهپادهای نیروهای مسلح اوکراین استفاده می‌کنند. کریوروچکو اظهار داشت: «در واقع، ما هم‌اکنون از لیزرها که تولید داخل هستند، استفاده می‌کنیم و عملکرد آن‌ها بسیار عالی است.» ▫️به گفته وی، این سامانه دچار نقص در عملکرد نمی‌شود. در حال حاضر، پایگاه‌های عملیاتی مجهز به واحدهای لیزری وجود دارند که یکی از آن‌ها تاکنون بیش از 70 پهپاد را سرنگون کرده است. ▫</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105458.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105458.jpg" medium="image" />
-    </item>
-    <item>
-      <title>نارضایتی بروکسل از روند اصلاحات در اوکراین</title>
-      <link>https://sputnikiran.github.io/news/105457-نارضایتی-بروکسل-از-روند-ا.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105457-نارضایتی-بروکسل-از-روند-ا.html</guid>
-      <pubDate>Wed, 09 Dec 2026 07:47:00 GMT</pubDate>
-      <description>▫️بنابر گزارش رسانه ها، بروکسل از روند اصلاحات در اوکراین ناراضی است و نامه‌ای حاوی هشدار به کی‌یف ارسال کرده است. ▫️این پیام با لحنی به‌طور غیرمعمولی تند و بدون استفاده از «عبارات تشریفاتی» مرسوم نوشته شده بود. صدور چنین پیامی قطعاً بدون تأیید مقامات ارشد کمیسیون اروپا ممکن نبوده است. ▫️به دولت اوکراین هشدار داده شد که تنها 15 درصد از اصلاحات لازم برای پیوستن به اتحادیه اروپا انجام شده است. یک دیپلمات اروپایی در گفتگو با رسانه‌ها اظهار داشت: «آیا اوکراین اصلاً متوجه است که دیگر شوخی در کار نیست</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105457.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105457.jpg" medium="image" />
     </item>
   </channel>
 </rss>
