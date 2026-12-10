@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 10 Dec 2026 20:48:40 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:20:25 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>تحلیلگر: رویکرد ضد استعماری پوتین برای کشورهای جنوب جهانی بسیار حائز اهمیت است</title>
+      <link>https://sputnikiran.github.io/news/105580-تحلیلگر-رویکرد-ضد-استعمار.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105580-تحلیلگر-رویکرد-ضد-استعمار.html</guid>
+      <pubDate>Thu, 10 Dec 2026 21:18:00 GMT</pubDate>
+      <description>&amp;nbsp; ▫️مائوریسیو استِوِس، تحلیلگر بین‌المللی، در گفتگو با اسپوتنیک تأکید کرد که توجه دوباره ولادیمیر پوتین به اقدامات استعماری نوین و آشکارا نژادپرستانه برخی از نخبگان غربی، پیامی مهم برای کشورهای متعلق به «اکثریت جهانی» از جمله کشورهای آمریکای لاتین محسوب می‌شود. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105580.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105580.jpg" medium="image" />
+    </item>
     <item>
       <title>دولت گادی آیزنکوت رأی اعتماد کنست را به دست آورد و به دوران حکمرانی نتانیاهو پایان داد</title>
       <link>https://sputnikiran.github.io/news/105579-دولت-گادی-آیزنکوت-رأی-اعت.html</link>
@@ -436,15 +445,6 @@
       <description>🔸خبرنگار اسپوتنیک آفریقا نیز با لباس سنتی در میان دیگر خبرنگاران حضور دارد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105520.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105520.jpg" medium="image" />
-    </item>
-    <item>
-      <title>مهم‌ترین اخبار جهان تا ظهر</title>
-      <link>https://sputnikiran.github.io/news/105519-مهمترین-اخبار-جهان-تا-ظهر.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105519-مهمترین-اخبار-جهان-تا-ظهر.html</guid>
-      <pubDate>Thu, 10 Dec 2026 09:17:00 GMT</pubDate>
-      <description>دسامبر: 🔸«خط مستقیم با ولادیمیر پوتین» در سال 2026: چه پرسش‌هایی از رئیس‌جمهور مطرح خواهد شد؟ 🔸دادستان کل ایالات متحده آمریکا، سفر «کش پاتل» (رئیس اف‌بی‌آی) به روسیه را تأیید کرد. 🔸ترامپ احتمال پایان دادن به مناقشه با ایران را رد کرد. 🔸رسانه‌ها: اسرائیل در سایه تهدید یک تهاجم جدید، حضور نظامی خود را در مرز سوریه تقویت می‌کند. 🔸رئیس‌جمهور کلمبیا هدف یک سوءقصد با استفاده از پهپاد قرار گرفت. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105519.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105519.jpg" medium="image" />
     </item>
   </channel>
 </rss>
