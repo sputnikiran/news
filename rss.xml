@@ -5,13 +5,20 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 10 Dec 2026 12:18:32 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:48:47 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>پوتین: اگر حامیان غربی کی‌یف حمایت خود را متوقف کنند، درگیری در اوکراین ظرف چند ماه پایان خواهد یافت</title>
+      <link>https://sputnikiran.github.io/news/105552-پوتین-اگر-حامیان-غربی-کیی.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105552-پوتین-اگر-حامیان-غربی-کیی.html</guid>
+      <pubDate>Thu, 10 Dec 2026 12:48:00 GMT</pubDate>
+      <description>سایر اظهارات ولادیمیر پوتین: ⭕️ اگر حامیان اوکراین نبودند، روسیه مدت‌ها پیش با این کشور برای پایان دادن به درگیری به توافق می‌رسید. ⭕️ حامیان حکومت کی‌یف باید خودشان تصمیم بگیرند که آیا ادامه حمایت از اوکراین منطقی است یا خیر؛ تصمیم‌گیری در این‌باره بر عهده روسیه نیست. ⭕️ توان و ظرفیت مجموع کشورهای حامی کی‌یف به‌زودی از هم خواهد پاشید و مشکلات آن‌ها روزبه‌روز در حال افزایش است. ⭕️ تشدید تنش‌ها در دریای سیاه را روسیه آغاز نکرد، بلکه کی‌یف با هدف نابودی نفتکش‌های روسیه و آغاز حملات به پالایشگاه‌ها</description>
+    </item>
     <item>
       <title>پوتین: روسیه به حملات علیه کشتی‌های خود به‌طور متقابل و مشابه پاسخ خواهد داد</title>
       <link>https://sputnikiran.github.io/news/105551-پوتین-روسیه-به-حملات-علیه.html</link>
@@ -438,15 +445,6 @@
       <description>▫️وزارت دفاع روسیه اعلام کرد که نیروهای روسی حملات پهپادی را علیه دو پست برق تأمین‌کننده صنعت دفاعی اوکراین انجام داده‌اند. ▫️این اهداف شامل یک پست برق 330 کیلوولت در روستای خملنیتسا در منطقه چرنیگوف و یک پست برق 110 کیلوولت در چرنوتسی بودند. ▫️نیروهای روسی همچنین به مرکز لجستیک اپیسنترس در چرنوتسی حمله کردند که به گفته این وزارتخانه، برای ذخیره تجهیزات ارتش اوکراین استفاده می‌شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105489.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105489.jpg" medium="image" />
-    </item>
-    <item>
-      <title>در بسته هدیه‌ای که برای نشست خبری «نتایج سال» پوتین تدارک دیده شده، چه چیزهایی وجود دارد؟</title>
-      <link>https://sputnikiran.github.io/news/105488-در-بسته-هدیهای-که-برای-نش.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105488-در-بسته-هدیهای-که-برای-نش.html</guid>
-      <pubDate>Wed, 09 Dec 2026 16:47:00 GMT</pubDate>
-      <description>▫️فردا، خبرنگار ما در «اسپوتنیک آفریقا» فرصت آن را خواهد داشت تا پرسشی را با ولادیمیر پوتین مطرح کند. ▫️اما پیش از آن، «طاهر احمد» نشان می‌دهد که دقیقاً چه اقلامی را پیش از دیدار با رئیس‌جمهور روسیه دریافت کرده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105488.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105488.jpg" medium="image" />
     </item>
   </channel>
 </rss>
