@@ -5,13 +5,20 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:18:25 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:48:57 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>رسانه‌ها: واشنگتن در سال</title>
+      <link>https://sputnikiran.github.io/news/105509-رسانهها-واشنگتن-در-سال.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105509-رسانهها-واشنگتن-در-سال.html</guid>
+      <pubDate>Thu, 10 Dec 2026 06:48:00 GMT</pubDate>
+      <description>یک رهگیر فضایی را برای سامانه دفاع موشکی «گنبد طلایی» در مدار آزمایش کند این خبر را تروی ماینک، وزیر نیروی هوایی ایالات متحده آمریکا، اعلام کرد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+    </item>
     <item>
       <title>رئیس‌جمهور کلمبیا هدف سوءقصد با پهپاد قرار گرفت</title>
       <link>https://sputnikiran.github.io/news/105507-رئیسجمهور-کلمبیا-هدف-سوءق.html</link>
@@ -450,15 +457,6 @@
       <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105454.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105454.jpg" medium="image" />
-    </item>
-    <item>
-      <title>یک &amp;quot;توافق بزرگ&amp;quot;: افشای طرح‌های اتحادیه اروپا و بریتانیا در خصوص کریمه</title>
-      <link>https://sputnikiran.github.io/news/105453-یک-quot-توافق-بزرگ-quot-ا.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105453-یک-quot-توافق-بزرگ-quot-ا.html</guid>
-      <pubDate>Wed, 09 Dec 2026 06:48:00 GMT</pubDate>
-      <description>▫️پاتریک هنینگسن، تحلیلگر ژئوپلیتیک آمریکایی، در یک برنامه ای در یوتیوب اظهار داشت که بسیاری در اتحادیه اروپا و بریتانیا گرفتار توهمی عمیق هستند و واقعاً باور دارند که اوکراین قادر است کریمه را پس بگیرد. وی اظهار کرد که «سوءبرداشت‌های جدی در محافل سیاسی غرب ریشه دوانده است، به‌ویژه در اروپا و بریتانیا» ▫️ هنینگسن خاطرنشان کرد: برای نمونه، وضعیت پیرامون اوکراین را در نظر بگیرید: بسیاری بر این باورند که اوکراینی‌ها به نحوی موفق خواهند شد کریمه را پس بگیرند؛ یعنی این موضوع بخشی از یک توافق بزرگ خوا</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105453.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105453.jpg" medium="image" />
     </item>
   </channel>
 </rss>
