@@ -5,13 +5,20 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 10 Dec 2026 13:49:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:18:52 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>برتری قدرت هسته‌ای روسیه در برابر تهدیدات ناتو/ بازدارندگی راهبردی یا تغییر موازنه تهدید؟</title>
+      <link>https://sputnikiran.github.io/news/105560-برتری-قدرت-هستهای-روسیه-د.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105560-برتری-قدرت-هستهای-روسیه-د.html</guid>
+      <pubDate>Thu, 10 Dec 2026 14:18:00 GMT</pubDate>
+      <description>🔸️️️️️️امروز ولادیمیر پوتین در جریان برنامه سالانه پرسش‌وپاسخ و گفت‌وگوی تلویزیونی با مردم و رسانه‌ها در مسکو علاوه بر مسائل داخلی و مناقشه اوکراین، به بررسی جایگاه روسیه در معادلات امنیتی اروپا و تقابل با غرب پرداخت. 🔸️️️️️️ از مباحث قابل توجه در این اظهارات این بود که وی در شرایطی بر برتری زرادخانه هسته‌ای روسیه و پیشرفته بودن سامانه‌های راهبردی این کشور تأکید کرد که بحث افزایش توان دفاعی اروپا، تقویت بازدارندگی هسته‌ای ناتو و گسترش ظرفیت‌های موشکی غرب بار دیگر به یکی از محورهای اصلی مناقشه </description>
+    </item>
     <item>
       <title>پوتین: همبستگی و اتحاد، سرچشمه قدرت ما و تضمین‌کننده آینده کشورمان است</title>
       <link>https://sputnikiran.github.io/news/105558-پوتین-همبستگی-و-اتحاد،-سر.html</link>
@@ -436,15 +443,6 @@
       <description>▫️«علی ودایع» کارشناس روابط بین الملل در گفت و گو با شیوا آبشناس خبرنگار اسپوتنیک در تهران، به مناسبت روز جهانی مبارزه با نسل کشی، در خصوص نسل کشی خاموش به واسطه تحریم ها گفت: مساله بنیادین اینجاست که رسما شاهد نقض حقوق بشردوستانه هستیم. در اسناد بنیادین حقوق بشر، از جمله ماده 12 میثاق بین‌المللی حقوق اقتصادی، اجتماعی و فرهنگی حق برخورداری از بالاترین استاندارد قابل حصول سلامت جسمی و روانی به رسمیت شناخته شده است. ▫️وی همچنین افزود: در سازوکارهای شورای حقوق بشر سازمان ملل و گزارش‌های گزارشگر ویژ</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105495.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105495.jpg" medium="image" />
-    </item>
-    <item>
-      <title>رویدادهای خبری مهم جهان تا شامگاه</title>
-      <link>https://sputnikiran.github.io/news/105494-رویدادهای-خبری-مهم-جهان-ت.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105494-رویدادهای-خبری-مهم-جهان-ت.html</guid>
-      <pubDate>Wed, 09 Dec 2026 19:17:00 GMT</pubDate>
-      <description>دسامبر ▫️زاخارووا اظهار داشت که کشورهای اروپایی به طرز خطرناکی در آستانه درگیری مستقیم با روسیه قرار دارند. ▫️پوتین با والری گراسیموف، رئیس ستاد کل نیروهای مسلح روسیه، دیدار کرد. ▫️پسکوف اظهار داشت که انتظار نمی‌رود ویتکوف و کوشنر در روزهای آینده از روسیه بازدید کنند. ▫️سخنگوی سپاه اعلام كرد تردد شناورهای مرتبط با آمریکا در تنگه هرمز به صفر رسید. ▫️مسکو به ژاپن در مورد برنامه‌های استقرار موشک در هوکایدو اعتراض کرد. ▫️گزارش وزارت امور خارجه روسیه: از امسال، تقریباً 80 روس در زندان‌های ایالات متحد</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105494.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105494.jpg" medium="image" />
     </item>
   </channel>
 </rss>
