@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:49:18 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:20:15 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>اعتراض دانشجویان بلغارستانی به قطع سیستم گرمایشی و آب گرم</title>
+      <link>https://sputnikiran.github.io/news/105578-اعتراض-دانشجویان-بلغارستا.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105578-اعتراض-دانشجویان-بلغارستا.html</guid>
+      <pubDate>Thu, 10 Dec 2026 20:18:00 GMT</pubDate>
+      <description>▫️دانشجویان در مقابل ساختمان شهرداری صوفیه گرد هم آمدند و خواستار وصل شدن دوباره سیستم گرمایش شدند؛ آنان خاطرنشان کردند که «در حال حاضر نیمی از شهر صوفیه فاقد سیستم گرمایشی یا آب گرم است.» ▫️یکی از دانشجویان گفت: «برای ما قابل درک نیست که چرا در بلغارستان، کشوری که عضو اتحادیه اروپا است، به خوبی از این مسائل آگاهی دارد و شاهد روی کار آمدن دولت‌ها، معاونان شهردار و شهرداران بسیاری از احزاب سیاسی گوناگون بوده است، این مشکل بنیادین همچنان حل‌نشده باقی مانده است. درخواست من از [شهردار، واسیلی ترزیف]</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105578.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105578.jpg" medium="image" />
+    </item>
     <item>
       <title>کارشناس: روسیه در برابر تغییر موازنه امنیتی اروپا، ابزارهای بازدارندگی خود را توسعه می‌دهد</title>
       <link>https://sputnikiran.github.io/news/105577-کارشناس-روسیه-در-برابر-تغ.html</link>
@@ -436,15 +445,6 @@
       <description>🔸خبرنگار اسپوتنیک آفریقا نیز با لباس سنتی در میان دیگر خبرنگاران حضور دارد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105515.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105515.jpg" medium="image" />
-    </item>
-    <item>
-      <title>اعتراضات برای هفتمین شب متوالی در چندین منطقه لبنان ادامه یافت</title>
-      <link>https://sputnikiran.github.io/news/105514-اعتراضات-برای-هفتمین-شب-م.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105514-اعتراضات-برای-هفتمین-شب-م.html</guid>
-      <pubDate>Thu, 10 Dec 2026 08:47:00 GMT</pubDate>
-      <description>▫️در بحبوحه آرامش نسبی نسبت به روزهای گذشته، معترضان با استفاده از لاستیک‌های آتش‌زنه چندین جاده را مسدود کردند. هیچ گزارشی از درگیری با ارتش یا نیروهای امنیتی لبنان منتشر نشده است. ▫️اعتراضات…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105514.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105514.jpg" medium="image" />
     </item>
   </channel>
 </rss>
