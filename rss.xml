@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 10 Dec 2026 20:20:15 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:48:40 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>دولت گادی آیزنکوت رأی اعتماد کنست را به دست آورد و به دوران حکمرانی نتانیاهو پایان داد</title>
+      <link>https://sputnikiran.github.io/news/105579-دولت-گادی-آیزنکوت-رأی-اعت.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105579-دولت-گادی-آیزنکوت-رأی-اعت.html</guid>
+      <pubDate>Thu, 10 Dec 2026 20:47:00 GMT</pubDate>
+      <description>▫️ دولت به رهبری گادی آیزنکوت موفق به کسب اکثریت آرا در کنست شد؛ بدین ترتیب که 58 عضو به آن رأی موافق، 50 عضو رأی مخالف و 12 عضو نیز رأی ممتنع دادند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105579.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105579.jpg" medium="image" />
+    </item>
     <item>
       <title>اعتراض دانشجویان بلغارستانی به قطع سیستم گرمایشی و آب گرم</title>
       <link>https://sputnikiran.github.io/news/105578-اعتراض-دانشجویان-بلغارستا.html</link>
@@ -436,15 +445,6 @@
       <description>دسامبر: 🔸«خط مستقیم با ولادیمیر پوتین» در سال 2026: چه پرسش‌هایی از رئیس‌جمهور مطرح خواهد شد؟ 🔸دادستان کل ایالات متحده آمریکا، سفر «کش پاتل» (رئیس اف‌بی‌آی) به روسیه را تأیید کرد. 🔸ترامپ احتمال پایان دادن به مناقشه با ایران را رد کرد. 🔸رسانه‌ها: اسرائیل در سایه تهدید یک تهاجم جدید، حضور نظامی خود را در مرز سوریه تقویت می‌کند. 🔸رئیس‌جمهور کلمبیا هدف یک سوءقصد با استفاده از پهپاد قرار گرفت. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105519.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105519.jpg" medium="image" />
-    </item>
-    <item>
-      <title>خبرنگاران پیش از نشست خبری سالانه رئیس جمهور پوتین، سالن را پر کرده‌اند</title>
-      <link>https://sputnikiran.github.io/news/105515-خبرنگاران-پیش-از-نشست-خبر.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105515-خبرنگاران-پیش-از-نشست-خبر.html</guid>
-      <pubDate>Thu, 10 Dec 2026 08:47:00 GMT</pubDate>
-      <description>🔸خبرنگار اسپوتنیک آفریقا نیز با لباس سنتی در میان دیگر خبرنگاران حضور دارد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105515.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105515.jpg" medium="image" />
     </item>
   </channel>
 </rss>
