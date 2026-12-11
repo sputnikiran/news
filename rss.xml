@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 11 Dec 2026 18:18:38 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:48:46 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>رویدادی تماشایی: مسابقات منحصربه‌فرد شتردوانی در دبی برگزار می‌شود</title>
+      <link>https://sputnikiran.github.io/news/105625-رویدادی-تماشایی-مسابقات-م.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105625-رویدادی-تماشایی-مسابقات-م.html</guid>
+      <pubDate>Fri, 11 Dec 2026 18:47:00 GMT</pubDate>
+      <description>▫️به‌جای چابک‌سواران انسانی، بر پشت شترها ربات‌هایی قرار دارد که از راه دور کنترل می‌شوند. این ربات‌ها به سیستم‌های ارتباط بی‌سیم دوطرفه و همچنین سازوکارهای ویژه‌ای مجهز هستند که حیوانات را به دویدن با سرعت بیشتر ترغیب می‌کنند. مربیان نیز هم‌زمان با حرکت در کنار مسیر مسابقه با استفاده از خودروهای شاسی‌بلندِ مخصوص تجهیزشده، بر روند مسابقه نظارت می‌کنند. ▫️در امارات متحده عربی، شترهای مسابقه‌ای دارایی‌هایی فوق‌العاده ارزشمند محسوب می‌شوند؛ به‌طوری که بهترین آن‌ها می‌توانند بیش از یک میلیون دلار ار</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105625.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105625.jpg" medium="image" />
+    </item>
     <item>
       <title>آتش‌سوزی بازار تاریخی ارومیه مهار شد</title>
       <link>https://sputnikiran.github.io/news/105624-آتشسوزی-بازار-تاریخی-اروم.html</link>
@@ -446,15 +455,6 @@
       <description>▫️آتش‌نشانان در منطقه «لیبرتس» تصمیم گرفتند حال‌وهوای جشن و شادی را به میان مردم بیاورند. آن‌ها یک خودروی آتش‌نشانی را تزیین کردند و راهی سطح شهر شدند. ▫️البته انجام این کار نیازمند مجوز ویژه از پلیس راهنمایی و رانندگی است؛ چرا که نمی‌توان بدون داشتن مجوز، با چنین وضعیتی در شهر تردد کرد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105572.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105572.jpg" medium="image" />
-    </item>
-    <item>
-      <title>شکار سومین زیرسطحی آمریکایی به دست نیروی دریایی سپاه؛ دومین «ریموس</title>
-      <link>https://sputnikiran.github.io/news/105571-شکار-سومین-زیرسطحی-آمریکا.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105571-شکار-سومین-زیرسطحی-آمریکا.html</guid>
-      <pubDate>Thu, 10 Dec 2026 17:47:00 GMT</pubDate>
-      <description>» نیز به غنیمت گرفته شد ❗️روابط عمومی نیروی دریایی سپاه: سومین فروند از شناورهای زیرسطحی بدون سرنشین ارتش آمریکا، طی عملیاتی موفق به دست رزمندگان نیروی دریایی سپاه شکار شد. ▫️در این عملیات، افسران جوان و نخبه نیروی دریایی سپاه موفق شدند دومین زیرسطحی پیشرفته از نوع «ریموس 600» را به غنیمت بگیرند. ▫️شکاری ارزشمند که دستاوردهای آن تنها به تصاحب این شناور محدود نمانده و با دستیابی به شمار قابل‌توجهی از «تجهیزات آکوستیکی مرتبط با ناوبری، موقعیت‌یابی و ارتباطات زیرآبی» این زیرسطحی‌ها نیز همراه بوده ا</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105571.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105571.jpg" medium="image" />
     </item>
   </channel>
 </rss>
