@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 11 Dec 2026 14:49:30 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:18:36 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>نیروی فضایی روسیه از پرتاب موفق موشک‌بر «آنگارا-</title>
+      <link>https://sputnikiran.github.io/news/105612-نیروی-فضایی-روسیه-از-پرتا.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105612-نیروی-فضایی-روسیه-از-پرتا.html</guid>
+      <pubDate>Fri, 11 Dec 2026 15:17:00 GMT</pubDate>
+      <description>» خبر داد ▫️وزارت دفاع روسیه اعلام کرد که نیروهای فضایی این کشور یک موشک‌بر از نوع «آنگارا-1.2» را با موفقیت از پایگاه فضایی «پلستسک» پرتاب کرده‌اند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105612.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105612.jpg" medium="image" />
+    </item>
     <item>
       <title>کوشنر: توانمندی های نیروهای مسلح اوکراین را با اتحادیه اروپا بررسی کردیم</title>
       <link>https://sputnikiran.github.io/news/105611-کوشنر-توانمندی-های-نیروها.html</link>
@@ -446,15 +455,6 @@
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105560-برتری-قدرت-هستهای-روسیه-د.html</guid>
       <pubDate>Thu, 10 Dec 2026 14:18:00 GMT</pubDate>
       <description>🔸️️️️️️امروز ولادیمیر پوتین در جریان برنامه سالانه پرسش‌وپاسخ و گفت‌وگوی تلویزیونی با مردم و رسانه‌ها در مسکو علاوه بر مسائل داخلی و مناقشه اوکراین، به بررسی جایگاه روسیه در معادلات امنیتی اروپا و تقابل با غرب پرداخت. 🔸️️️️️️ از مباحث قابل توجه در این اظهارات این بود که وی در شرایطی بر برتری زرادخانه هسته‌ای روسیه و پیشرفته بودن سامانه‌های راهبردی این کشور تأکید کرد که بحث افزایش توان دفاعی اروپا، تقویت بازدارندگی هسته‌ای ناتو و گسترش ظرفیت‌های موشکی غرب بار دیگر به یکی از محورهای اصلی مناقشه </description>
-    </item>
-    <item>
-      <title>پوتین: همبستگی و اتحاد، سرچشمه قدرت ما و تضمین‌کننده آینده کشورمان است</title>
-      <link>https://sputnikiran.github.io/news/105558-پوتین-همبستگی-و-اتحاد،-سر.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105558-پوتین-همبستگی-و-اتحاد،-سر.html</guid>
-      <pubDate>Thu, 10 Dec 2026 13:48:00 GMT</pubDate>
-      <description>⭕️ولادیمیر پوتین گفت: همیشه چنین بوده، اکنون نیز چنین است و در آینده هم چنین خواهد بود. این، اساس پیروزی‌های ماست.» ⭕️پوتین این سخنان را با اشاره به سرود ملی روسیه بیان کرد. ⭕️به این ترتیب، نشست خبری سالانه رئیس‌جمهور روسیه پس از حدود بیش از چهار ساعت به پایان رسید. 🛰Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105558.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105558.jpg" medium="image" />
     </item>
   </channel>
 </rss>
