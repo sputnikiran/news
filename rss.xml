@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 11 Dec 2026 18:48:46 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 19:18:41 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>رویدادهای مهم جهان تا شامگاه</title>
+      <link>https://sputnikiran.github.io/news/105627-رویدادهای-مهم-جهان-تا-شام.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105627-رویدادهای-مهم-جهان-تا-شام.html</guid>
+      <pubDate>Fri, 11 Dec 2026 19:18:00 GMT</pubDate>
+      <description>دسامبر ▫️ولادیمیر پوتین پیشنهاد برقراری آتش‌بس کریسمس علاوه بر آتش‌بس سال نو را مطرح کرد ▫️پسکوف: ایالات متحده در حال حاضر به طور فعال تلاش می‌کند اروپا را در مذاکرات مربوط به اوکراین درگیر کند ▫️به‌روزرسانی گزارش وزارت دفاع روسیه: تدارکات نظامی اوکراین زیر ضربات بی‌وقفه به‌شدت آسیب می‌بیند ▫️نیروی فضایی روسیه از پرتاب موفق موشک‌بر «آنگارا-1.2» خبر داد ▫️فلوریان فیلیپوت، سیاستمدار فرانسوی: اتحادیه اروپا با حمایت از کی‌یف، فساد در اوکراین و اروپا را تأمین مالی می‌کند ▫️دو نفتکش متخلف در شرق تنگه </description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105627.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105627.jpg" medium="image" />
+    </item>
     <item>
       <title>رویدادی تماشایی: مسابقات منحصربه‌فرد شتردوانی در دبی برگزار می‌شود</title>
       <link>https://sputnikiran.github.io/news/105625-رویدادی-تماشایی-مسابقات-م.html</link>
@@ -446,15 +455,6 @@
       <description>▫️به گزارش رسانه های ژاپنی، سامانه‌های «پرتابه گلایدکننده با سرعت بسیار بالا» (موسوم به نوع 25) در پایگاه نظامی «کامی‌فورانو» در هوکایدو مستقر شده‌اند. ▫️ساکنان کامی‌فورانو، روستایی که این پایگاه در آن واقع شده است، در تاریخ 5 دسامبر نسبت به این استقرار اعتراض کردند؛ چرا که معتقدند این اقدام در صورت بروز شرایط اضطراری، روستا را در معرض خطر قرار می‌دهد. ▫️توکیو همچنین قصد دارد تا پایان سال مالی جاری، این نوع سامانه‌های تسلیحاتی را در یک پایگاه هوایی در استان میازاکی نیز مستقر کند. روسیه پیشاپیش ب</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105573.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105573.jpg" medium="image" />
-    </item>
-    <item>
-      <title>رژه کریسمسی خودروی آتش نشانی در جمهوری چک</title>
-      <link>https://sputnikiran.github.io/news/105572-رژه-کریسمسی-خودروی-آتش-نش.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105572-رژه-کریسمسی-خودروی-آتش-نش.html</guid>
-      <pubDate>Thu, 10 Dec 2026 18:17:00 GMT</pubDate>
-      <description>▫️آتش‌نشانان در منطقه «لیبرتس» تصمیم گرفتند حال‌وهوای جشن و شادی را به میان مردم بیاورند. آن‌ها یک خودروی آتش‌نشانی را تزیین کردند و راهی سطح شهر شدند. ▫️البته انجام این کار نیازمند مجوز ویژه از پلیس راهنمایی و رانندگی است؛ چرا که نمی‌توان بدون داشتن مجوز، با چنین وضعیتی در شهر تردد کرد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105572.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105572.jpg" medium="image" />
     </item>
   </channel>
 </rss>
