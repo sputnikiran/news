@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 11 Dec 2026 13:18:33 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:48:52 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>گادی آیزنکوت، نخست‌وزیر جدید اسرائیل کیست؟</title>
+      <link>https://sputnikiran.github.io/news/105607-گادی-آیزنکوت،-نخستوزیر-جد.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105607-گادی-آیزنکوت،-نخستوزیر-جد.html</guid>
+      <pubDate>Fri, 11 Dec 2026 13:48:00 GMT</pubDate>
+      <description>🟠در 10دسامبر، کنست دولت جدیدی را به رهبری گادی آیزنکوت، رئیس پیشین ستاد کل ارتش اسرائیل و بنیان‌گذار و رهبر حزب میانه‌-راست «یاشار»، تأیید کرد. ❗️در اینجا آنچه باید درباره او بدانید آمده است: 🔸 آیزنکوت 66 ساله، از عرصه نظامی وارد سیاست شد. او از سال 2015 تا 2019 ریاست ستاد کل ارتش اسرائیل را بر عهده داشت. 🔸 پس از حمله حماس در 7 اکتبر 2023، او به کابینه جنگی بنیامین نتانیاهو پیوست؛ اما در ژوئن 2024 از آن کناره‌گیری کرد و نخست‌وزیر را متهم نمود که برای حفظ قدرت خود، به طولانی کردن درگیری‌ها ادا</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105607.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105607.jpg" medium="image" />
+    </item>
     <item>
       <title>کارشناس: روسیه پیروزی در اوکراین را اجتناب‌ناپذیر می‌داند و همچنان برای گفتگو با اروپا و ایالات متحده آمادگی دارد</title>
       <link>https://sputnikiran.github.io/news/105606-کارشناس-روسیه-پیروزی-در-ا.html</link>
@@ -448,13 +457,6 @@
       <description>🔸پوتین اظهار داشت که «اعلامیه شنژن» نشان می‌دهد روسیه، چین و ایالات متحده آمریکا قادر به دستیابی به توافق هستند. 🔸پوتین احتمال برگزاری دیداری دیگر میان رهبران روسیه، چین و ایالات متحده آمریکا را رد نکرد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105553.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105553.jpg" medium="image" />
-    </item>
-    <item>
-      <title>پوتین: اگر حامیان غربی کی‌یف حمایت خود را متوقف کنند، درگیری در اوکراین ظرف چند ماه پایان خواهد یافت</title>
-      <link>https://sputnikiran.github.io/news/105552-پوتین-اگر-حامیان-غربی-کیی.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105552-پوتین-اگر-حامیان-غربی-کیی.html</guid>
-      <pubDate>Thu, 10 Dec 2026 12:48:00 GMT</pubDate>
-      <description>سایر اظهارات ولادیمیر پوتین: ⭕️ اگر حامیان اوکراین نبودند، روسیه مدت‌ها پیش با این کشور برای پایان دادن به درگیری به توافق می‌رسید. ⭕️ حامیان حکومت کی‌یف باید خودشان تصمیم بگیرند که آیا ادامه حمایت از اوکراین منطقی است یا خیر؛ تصمیم‌گیری در این‌باره بر عهده روسیه نیست. ⭕️ توان و ظرفیت مجموع کشورهای حامی کی‌یف به‌زودی از هم خواهد پاشید و مشکلات آن‌ها روزبه‌روز در حال افزایش است. ⭕️ تشدید تنش‌ها در دریای سیاه را روسیه آغاز نکرد، بلکه کی‌یف با هدف نابودی نفتکش‌های روسیه و آغاز حملات به پالایشگاه‌ها</description>
     </item>
   </channel>
 </rss>
