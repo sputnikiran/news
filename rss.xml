@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 12 Dec 2026 10:18:41 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:48:29 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>مقام صرب: انفجارها در کارخانه نظامی در نزدیکی بلگراد تقریباً</title>
+      <link>https://sputnikiran.github.io/news/105654-مقام-صرب-انفجارها-در-کارخ.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105654-مقام-صرب-انفجارها-در-کارخ.html</guid>
+      <pubDate>Sat, 12 Dec 2026 10:47:00 GMT</pubDate>
+      <description>نفر را زخمی کرد ▫️لوکا چاوشیچ، رئیس اداره واکنش اضطراری وزارت کشور صربستان این مطلب را اعلام کرد ▫️ویدئو: پیامدهای انفجار در شهر باریچ 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105654.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105654.jpg" medium="image" />
+    </item>
     <item>
       <title>سامانه‌های پدافند هوایی روسیه در</title>
       <link>https://sputnikiran.github.io/news/105653-سامانههای-پدافند-هوایی-رو.html</link>
@@ -448,15 +457,6 @@
       <description>🔸روابط عمومی نیروی دریایی سپاه پاسداران انقلاب اسلامی ایران: طی ساعات گذشته، دو فروند نفتکش متخلف در آب‌های تنگه هرمز بر اثر برخورد با مین‌های دریایی دچار انفجار و آتش‌سوزی شدید شدند. 🔸یکی از این نفتکش‌ها در آب‌های شمال جزیره غنم و دیگری در محدوده شرقی تنگه هرمز، پس از اصابت به مین دریایی، گرفتار انفجار و شعله‌های گسترده آتش شدند. 🔸نیروی دریایی سپاه با هشداری جدی اعلام می‌کند: نفتکش‌هایی که با خاموش‌کردن سامانه‌های موقعیت‌یاب خود، مسیرهای جعلی و غیرمجاز تنگه هرمز را برای عبور انتخاب می‌کنند، </description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105599.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105599.jpg" medium="image" />
-    </item>
-    <item>
-      <title>پسکوف: ایالات متحده در حال حاضر به طور فعال تلاش می‌کند اروپا را در مذاکرات مربوط به اوکراین درگیر کند</title>
-      <link>https://sputnikiran.github.io/news/105598-پسکوف-ایالات-متحده-در-حال.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105598-پسکوف-ایالات-متحده-در-حال.html</guid>
-      <pubDate>Fri, 11 Dec 2026 10:18:00 GMT</pubDate>
-      <description>🛰دمیتری پسکوف، سخنگوی کرملین در ادامه گفت که روسیه مذاکرات سه جانبه در مورد اوکراین را ضروری و ارزشمند می‌داند و امیدوار است که این مذاکرات ادامه یابد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105598.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105598.jpg" medium="image" />
     </item>
   </channel>
 </rss>
