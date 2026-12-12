@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 12 Dec 2026 16:19:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 16:48:26 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>نماینده اسلواکی در پارلمان اروپا: لفاظی‌های ضد روسی رهبران غربی را نژادپرستانه و یادآور دوران هیتلر است</title>
+      <link>https://sputnikiran.github.io/news/105676-نماینده-اسلواکی-در-پارلما.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105676-نماینده-اسلواکی-در-پارلما.html</guid>
+      <pubDate>Sat, 12 Dec 2026 16:47:00 GMT</pubDate>
+      <description>🔸لوبوس بلاها، در سومین سمپوزیوم بین‌المللی بریکس-اروپا در مسکو، به اسپوتنیک گفت: «من هرگز از روس‌ها متنفر نخواهم شد. وقتی این حرفها را می‌شنوم که روس‌ها وحشی هستند یا چیزی شبیه به این، یک حرف نژادپرستانه است... این حرفها مرا به یاد دوران هیتلر می‌اندازد. واقعاً آینده‌ای برای اتحادیه اروپا وجود ندارد.» 🔸او از استفاده از روابط اسلواکی با روسیه برای بازسازی ارتباطها حمایت کرد و هشدار داد که نظامی‌سازی اروپا و صرف صدها میلیارد دلار برای اوکراین و مجتمع نظامی-صنعتی، اقتصادهای اروپایی را نابود می‌کن</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105676.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105676.jpg" medium="image" />
+    </item>
     <item>
       <title>وزارت دفاع روسیه: پهپادهای «گران-</title>
       <link>https://sputnikiran.github.io/news/105675-وزارت-دفاع-روسیه-پهپادهای.html</link>
@@ -448,15 +457,6 @@
       <description>▫️وزارت دفاع روسیه اعلام کرد که نیروهای این کشور به یک کارخانه متالورژی در شهر زاپوروژیه حمله کرده‌اند؛ کارخانه‌ای که مواد مورد نیاز صنایع نظامی اوکراین را تولید می‌کند. ▫️این وزارتخانه افزود که نیروهای روسیه همچنین سد «چرکاسی» و پل‌های نیروگاه برق‌آبی «کانفسکایا» در منطقه چرکاسی را که برای لجستیک نظامی مورد استفاده قرار می‌گرفتند، هدف قرار دادند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105618.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105618.jpg" medium="image" />
-    </item>
-    <item>
-      <title>مجروح شدن غیرنظامیان فلسطینی در غزه</title>
-      <link>https://sputnikiran.github.io/news/105617-مجروح-شدن-غیرنظامیان-فلسط.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105617-مجروح-شدن-غیرنظامیان-فلسط.html</guid>
-      <pubDate>Fri, 11 Dec 2026 16:47:00 GMT</pubDate>
-      <description>▫️به گزارش رسانه‌های فلسطینی، در پی هدف قرار گرفتن گروهی از غیرنظامیان توسط نیروهای اسرائیلی در خیابان «الجلاء» در غرب شهر غزه، تعدادی از افراد مجروح شدند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105617.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105617.jpg" medium="image" />
     </item>
   </channel>
 </rss>
