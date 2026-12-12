@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 12 Dec 2026 14:19:02 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:48:27 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>معجزه‌ای رنگین‌کمانی بر فراز اوستیای شمالی: طبیعت نمایشی تماشایی به راه انداخته است&amp;</title>
+      <link>https://sputnikiran.github.io/news/105671-معجزهای-رنگینکمانی-بر-فرا.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105671-معجزهای-رنگینکمانی-بر-فرا.html</guid>
+      <pubDate>Sat, 12 Dec 2026 14:47:00 GMT</pubDate>
+      <description>; 🔸یک پدیده طبیعی کم‌نظیر، آسمان زمستانیِ بالای روستای «بورون» را رنگ‌آمیزی کرده است. ابرهایی که با تمام رنگ‌های رنگین‌کمان می‌درخشند و در پس‌زمینه‌ای از کوه‌های پوشیده از برف قرار گرفته‌اند، منظره‌ای کاملاً شبیه به قصه‌های پریان پدید آورده‌اند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105671.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105671.jpg" medium="image" />
+    </item>
     <item>
       <title>کارخانه &amp;quot;پروا ایسکرا&amp;quot; در صربستان پس از انفجار عملاً نابود شده است</title>
       <link>https://sputnikiran.github.io/news/105668-کارخانه-quot-پروا-ایسکرا.html</link>
@@ -450,15 +459,6 @@
       <description>▫️جرد کوشنر، مشاور رئیس جمهور آمریکا اظهار داشت که ایالات متحده، اوکراین، اتحادیه اروپا، ناتو و نمایندگانی از پنج کشور اروپایی در بروکسل در مورد اندازه، ساختار و توانمندی‌های آینده نیروهای مسلح اوکراین گفتگو کردند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105611.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105611.jpg" medium="image" />
-    </item>
-    <item>
-      <title>کارشناس نظامی روس توضیح می‌دهد که چگونه می‌توان توان نظامی کالینینگراد را تقویت کرد</title>
-      <link>https://sputnikiran.github.io/news/105610-کارشناس-نظامی-روس-توضیح-م.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105610-کارشناس-نظامی-روس-توضیح-م.html</guid>
-      <pubDate>Fri, 11 Dec 2026 14:48:00 GMT</pubDate>
-      <description>▫️ایگور کوروتچنکو، تحلیلگر نظامی روس و سردبیر نشریه «دفاع ملی» در گفتگو با خبرگزاری اسپوتنیک اظهار داشت که توان نظامی منطقه کالینینگراد را می‌توان از طریق استقرار سامانه‌های موشکی «اورشنیک» و «اسکندر-ام» افزودن سامانه‌های پدافند هوایی بیشتر و تقویت ناوگان بالتیک، ارتقا داد. کوروتچنکو گفت: «در میان اقداماتی که برای تقویت توان نظامی منطقه کالینینگراد لازم است، می‌توان به گسترش آرایش نیروها و تجهیزات نیروهای مسلح روسیه در این منطقه و مجهز کردن آن‌ها به جدیدترین انواع تسلیحات اشاره کرد.» ▫️او در میا</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105610.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105610.jpg" medium="image" />
     </item>
   </channel>
 </rss>
