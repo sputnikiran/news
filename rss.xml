@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 12 Dec 2026 18:19:01 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 18:49:20 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>تحولات مهم جهان در شامگاه</title>
+      <link>https://sputnikiran.github.io/news/105683-تحولات-مهم-جهان-در-شامگاه.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105683-تحولات-مهم-جهان-در-شامگاه.html</guid>
+      <pubDate>Sat, 12 Dec 2026 18:48:00 GMT</pubDate>
+      <description>دسامبر: 🔸وقوع انفجارهایی مهیب در یک کارخانه دفاعی در صربستان، منجر به مجروح شدن بیش از 1300 نفر شد. 🔸نیروهای مسلح روسیه به پست برق «کی‌یف» که پشتیبان فعالیت‌های مجتمع نظامی-صنعتی اوکراین بود، حمله کردند. 🔸نیروی دریایی سپاه از انفجار و آتش‌سوزی یک ابرنفتکش ديگر در تنگه هرمز خبر داد 🔸برنهام اظهار داشت که برای مقابله با احتمال یک «حمله ترکیبی»، در حال ذخیره‌سازی آب و غذای سگ است. 🔸 در ایالات متحده آمریکا، با به پرواز درآوردن خانه‌ای که توسط صدها بادکنک هلیومی بالا رفته بود، صحنه‌ای از انیمیشن </description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105683.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105683.jpg" medium="image" />
+    </item>
     <item>
       <title>راهپیمایی صد هزار نفری در رم در برابر سیاست باز مسلح سازی و اقتصاد جنگی</title>
       <link>https://sputnikiran.github.io/news/105682-راهپیمایی-صد-هزار-نفری-در.html</link>
@@ -450,15 +459,6 @@
       <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105623.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105623.jpg" medium="image" />
-    </item>
-    <item>
-      <title>تصاویری از تکمیل حلقه محاصره یگان‌های نیروهای مسلح اوکراین در نزدیکی «کیروُوو»</title>
-      <link>https://sputnikiran.github.io/news/105622-تصاویری-از-تکمیل-حلقه-محا.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105622-تصاویری-از-تکمیل-حلقه-محا.html</guid>
-      <pubDate>Fri, 11 Dec 2026 17:48:00 GMT</pubDate>
-      <description>🟠 چتربازان نیروهای روسیه به انهدام آن دسته از واحدهای نیروهای مسلح اوکراین که از تسلیم شدن خودداری کرده‌اند، ادامه می‌دهند. خدمه‌های پهپادهای FPV و مهمات پرسه&amp;lrm;‌زن «لانست» به‌صورت شبانه‌روزی مشغول عملیات هستند؛ هم‌زمان، یگان‌های توپخانه و نیروی هوایی نیز مواضع مستحکم و پناهگاه‌های دشمن را هدف قرار می‌دهند. ❗️اهداف زیر مورد اصابت قرار گرفتند: 🔸 نیروهای پیاده در مواضع مستحکم و توپ‌های استتارشده؛ 🔸 مراکز کنترل پهپادها و آنتن‌های مخابراتی؛ 🔸 سامانه‌های رباتیک زمینی، وانت‌ها و خودروهای آفرود ک</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105622.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105622.jpg" medium="image" />
     </item>
   </channel>
 </rss>

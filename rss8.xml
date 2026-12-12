@@ -5,7 +5,7 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 12 Dec 2026 18:19:01 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 18:49:20 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss8.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
@@ -13,10 +13,19 @@
       <link>https://sputnikiran.github.io/news/</link>
     </image>
     <item>
+      <title>تحولات مهم جهان در شامگاه</title>
+      <link>https://sputnikiran.github.io/news/105683-تحولات-مهم-جهان-در-شامگاه.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105683-تحولات-مهم-جهان-در-شامگاه.html</guid>
+      <pubDate>Sat, 12 Dec 2026 18:49:20 GMT</pubDate>
+      <description>دسامبر: 🔸وقوع انفجارهایی مهیب در یک کارخانه دفاعی در صربستان، منجر به مجروح شدن بیش از 1300 نفر شد. 🔸نیروهای مسلح روسیه به پست برق «کی‌یف» که پشتیبان فعالیت‌های مجتمع نظامی-صنعتی اوکراین بود، حمله کردند. 🔸نیروی دریایی سپاه از انفجار و آتش‌سوزی یک ابرنفتکش ديگر در تنگه هرمز خبر داد 🔸برنهام اظهار داشت که برای مقابله با احتمال یک «حمله ترکیبی»، در حال ذخیره‌سازی آب و غذای سگ است. 🔸 در ایالات متحده آمریکا، با به پرواز درآوردن خانه‌ای که توسط صدها بادکنک هلیومی بالا رفته بود، صحنه‌ای از انیمیشن </description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105683.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105683.jpg" medium="image" />
+    </item>
+    <item>
       <title>راهپیمایی صد هزار نفری در رم در برابر سیاست باز مسلح سازی و اقتصاد جنگی</title>
       <link>https://sputnikiran.github.io/news/105682-راهپیمایی-صد-هزار-نفری-در.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105682-راهپیمایی-صد-هزار-نفری-در.html</guid>
-      <pubDate>Sat, 12 Dec 2026 18:19:01 GMT</pubDate>
+      <pubDate>Sat, 12 Dec 2026 15:49:20 GMT</pubDate>
       <description>🔸 نزدیک به 100,000 نفر در راهپیمایی‌ در برابر سیاست بازمسلح سازی و اقتصاد جنگی در رم شرکت کردند. 🔸 راهپیمایان در برابر افزایش هزینه زندگی، افزایش هزینه‌های جنگ‌افزاری و بازافزارسازی/مسلح…</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105682.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105682.jpg" medium="image" />
@@ -25,7 +34,7 @@
       <title>راهپیمایی صد هزار نفری در رم در برابر سیاست باز مسلح سازی و اقتصاد جنگی</title>
       <link>https://sputnikiran.github.io/news/105679-راهپیمایی-صد-هزار-نفری-در.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105679-راهپیمایی-صد-هزار-نفری-در.html</guid>
-      <pubDate>Sat, 12 Dec 2026 15:19:01 GMT</pubDate>
+      <pubDate>Sat, 12 Dec 2026 12:49:20 GMT</pubDate>
       <description>🔸 نزدیک به 100,000 نفر در راهپیمایی‌ در برابر سیاست بازمسلح سازی و اقتصاد جنگی در رم شرکت کردند. 🔸 راهپیمایان در برابر افزایش هزینه زندگی، افزایش هزینه‌های جنگ‌افزاری و بازافزارسازی/مسلح سازی کشور معترضند و خواستار افزایش دستمزدها و مستمری‌ها، پاسداری از توان خرید مردم و افزایش بودجه‌ای درمان و آموزش هستند. 🔸 این راهپیمایی با شعارهای «دولت ملونی برکنار شود» و «ایتالیا از ناتو بیرون شود، ناتو از ایتالیا بیرون برود» برگزار شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105679.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105679.jpg" medium="image" />
@@ -34,7 +43,7 @@
       <title>سیگنال سخت کرملین از فضا تا عمق اقیانوس‌ها</title>
       <link>https://sputnikiran.github.io/news/105678-سیگنال-سخت-کرملین-از-فضا.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105678-سیگنال-سخت-کرملین-از-فضا.html</guid>
-      <pubDate>Sat, 12 Dec 2026 12:19:01 GMT</pubDate>
+      <pubDate>Sat, 12 Dec 2026 09:49:20 GMT</pubDate>
       <description>🔸علی ودایع، کارشناس مسائل بین الملل، در خصوص راهبرد نظامی تازه ی روسیه به خبرنگار اسپوتنیک در تهران گفت:تقویم نظامی و راهبردی مسکو در هفته‌های اخیر تصویری کم‌سابقه از نمایش «قدرت سخت» در لایه‌های مختلف جغرافیایی و فناورانه ارائه می کند. از اعماق اقیانوس‌ها با رونمایی از زیردریایی هسته‌ای «پرم» مجهز به موشک‌های فراصوت و به آب انداختن یخ‌شکن هسته‌ای «لنینگراد» گرفته تا رقابت و نگرانی‌های امنیتی پیرامون فضا و نمایش سامانه موشکی «اورشنیک» نشان دهنده یک وضعیت ویژه در سیاست خارجی روسیه است. &amp;nbsp; 🔸</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105678.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105678.jpg" medium="image" />
@@ -43,7 +52,7 @@
       <title>کارشناس سیاسی از تقویت دفاع کالینینگراد با موشک‌های اورشنیک دفاع می کند</title>
       <link>https://sputnikiran.github.io/news/105677-کارشناس-سیاسی-از-تقویت-دف.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105677-کارشناس-سیاسی-از-تقویت-دف.html</guid>
-      <pubDate>Sat, 12 Dec 2026 09:19:01 GMT</pubDate>
+      <pubDate>Sat, 12 Dec 2026 06:49:20 GMT</pubDate>
       <description>🔸ایگور کوروتچنکو، تحلیلگر نظامی، به اسپوتنیک گفت: تهدید ناتو علیه کالینینگرادِ برون‌مرزی روسیه، موجب تقویت نیروهای نظامی روسیه مستقر در آنجا و تجهیز آن به سلاح‌های پیشرفته را ضروری می‌کند. 🔸سیستم‌های تسلیحاتی که می‌توانند در کالینینگراد مستقر شوند عبارتند از: 🔸 سامانه‌های موشکی میان‌برد مافوق صوت متحرک اورشنیک 🔸 سامانه‌های موشکی شبه‌بالستیک اسکندر-ام 🔸 سامانه‌های دفاع هوایی اس-400، بوک-ام 3، تور-ام2 و پانتسیر-اس۱ 🔸 نسخه زمینی سامانه‌های موشکی مافوق صوت زیرکون 🔸ناوگان بالتیک روسیه نیز می‌ت</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105677.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105677.jpg" medium="image" />
@@ -52,7 +61,7 @@
       <title>نماینده اسلواکی در پارلمان اروپا: لفاظی‌های ضد روسی رهبران غربی را نژادپرستانه و یادآور دوران هیتلر است</title>
       <link>https://sputnikiran.github.io/news/105676-نماینده-اسلواکی-در-پارلما.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105676-نماینده-اسلواکی-در-پارلما.html</guid>
-      <pubDate>Sat, 12 Dec 2026 06:19:01 GMT</pubDate>
+      <pubDate>Sat, 12 Dec 2026 03:49:20 GMT</pubDate>
       <description>🔸لوبوس بلاها، در سومین سمپوزیوم بین‌المللی بریکس-اروپا در مسکو، به اسپوتنیک گفت: «من هرگز از روس‌ها متنفر نخواهم شد. وقتی این حرفها را می‌شنوم که روس‌ها وحشی هستند یا چیزی شبیه به این، یک حرف نژادپرستانه است... این حرفها مرا به یاد دوران هیتلر می‌اندازد. واقعاً آینده‌ای برای اتحادیه اروپا وجود ندارد.» 🔸او از استفاده از روابط اسلواکی با روسیه برای بازسازی ارتباطها حمایت کرد و هشدار داد که نظامی‌سازی اروپا و صرف صدها میلیارد دلار برای اوکراین و مجتمع نظامی-صنعتی، اقتصادهای اروپایی را نابود می‌کن</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105676.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105676.jpg" medium="image" />
@@ -61,7 +70,7 @@
       <title>وزارت دفاع روسیه: پهپادهای «گران-</title>
       <link>https://sputnikiran.github.io/news/105675-وزارت-دفاع-روسیه-پهپادهای.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105675-وزارت-دفاع-روسیه-پهپادهای.html</guid>
-      <pubDate>Sat, 12 Dec 2026 03:19:01 GMT</pubDate>
+      <pubDate>Sat, 12 Dec 2026 00:49:20 GMT</pubDate>
       <description>سیکر» و «گران-4 سیکر» روسیه، پلی را در نیروگاه برق‌آبی «دنیپرو» در منطقه زاپوریژیا هدف قرار می‌دهند 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105675.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105675.jpg" medium="image" />
@@ -70,17 +79,8 @@
       <title>وزارت دفاع روسیه: نیروهای مسلح به پست برق «کی‌یف» حمله کردند</title>
       <link>https://sputnikiran.github.io/news/105674-وزارت-دفاع-روسیه-نیروهای.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/105674-وزارت-دفاع-روسیه-نیروهای.html</guid>
-      <pubDate>Sat, 12 Dec 2026 00:19:01 GMT</pubDate>
+      <pubDate>Fri, 11 Dec 2026 21:49:20 GMT</pubDate>
       <description>🔸در ادامه این گزارش آمده است که این حملات شاما تأسیساتی که برق مراکز مجتمع نظامی-صنعتی در کی‌یف و منطقه پیرامون آن را تأمین می‌کرد. 🔸این حملات با استفاده از تسلیحات هواییِ بسیار دقیق و پهپادها انجام شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-    </item>
-    <item>
-      <title>نخست‌وزیر بلژیک استعفا داد</title>
-      <link>https://sputnikiran.github.io/news/105673-نخستوزیر-بلژیک-استعفا-داد.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105673-نخستوزیر-بلژیک-استعفا-داد.html</guid>
-      <pubDate>Fri, 11 Dec 2026 21:19:01 GMT</pubDate>
-      <description>🔸کاخ سلطنتی بلژیک اعلام کرد که فیلیپ، پادشاه بلژیک، استعفای بارت دو وِوِر، نخست‌وزیر این کشور را پس از شکست مذاکرات بودجه پذیرفته است و دولت را مأمور اداره امور کشور کرده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105673.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105673.jpg" medium="image" />
     </item>
   </channel>
 </rss>
