@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 12 Dec 2026 16:48:26 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 17:18:16 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>کارشناس سیاسی از تقویت دفاع کالینینگراد با موشک‌های اورشنیک دفاع می کند</title>
+      <link>https://sputnikiran.github.io/news/105677-کارشناس-سیاسی-از-تقویت-دف.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105677-کارشناس-سیاسی-از-تقویت-دف.html</guid>
+      <pubDate>Sat, 12 Dec 2026 17:17:00 GMT</pubDate>
+      <description>🔸ایگور کوروتچنکو، تحلیلگر نظامی، به اسپوتنیک گفت: تهدید ناتو علیه کالینینگرادِ برون‌مرزی روسیه، موجب تقویت نیروهای نظامی روسیه مستقر در آنجا و تجهیز آن به سلاح‌های پیشرفته را ضروری می‌کند. 🔸سیستم‌های تسلیحاتی که می‌توانند در کالینینگراد مستقر شوند عبارتند از: 🔸 سامانه‌های موشکی میان‌برد مافوق صوت متحرک اورشنیک 🔸 سامانه‌های موشکی شبه‌بالستیک اسکندر-ام 🔸 سامانه‌های دفاع هوایی اس-400، بوک-ام 3، تور-ام2 و پانتسیر-اس۱ 🔸 نسخه زمینی سامانه‌های موشکی مافوق صوت زیرکون 🔸ناوگان بالتیک روسیه نیز می‌ت</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105677.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105677.jpg" medium="image" />
+    </item>
     <item>
       <title>نماینده اسلواکی در پارلمان اروپا: لفاظی‌های ضد روسی رهبران غربی را نژادپرستانه و یادآور دوران هیتلر است</title>
       <link>https://sputnikiran.github.io/news/105676-نماینده-اسلواکی-در-پارلما.html</link>
@@ -448,15 +457,6 @@
       <description>▫️ترامپ اظهار داشت که روسیه با برقراری آتش‌بس در تعطیلات سال نو از 31 دسامبر تا 2 ژانویه، و بار دیگر از 6 تا 8 ژانویه موافقت کرده است. ▫️او گفت‌وگوی تلفنی خود با پوتین را سازنده توصیف کرد. ▫️ترامپ اعلام کرد که روسیه و اوکراین به توافقی نهایی برای مبادله 1702 اسیر جنگی از هر یک از طرفین دست یافته‌اند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105619.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105619.jpg" medium="image" />
-    </item>
-    <item>
-      <title>حملات روسیه لجستیک نظامی اوکراین را فلج کرد</title>
-      <link>https://sputnikiran.github.io/news/105618-حملات-روسیه-لجستیک-نظامی.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105618-حملات-روسیه-لجستیک-نظامی.html</guid>
-      <pubDate>Fri, 11 Dec 2026 16:47:00 GMT</pubDate>
-      <description>▫️وزارت دفاع روسیه اعلام کرد که نیروهای این کشور به یک کارخانه متالورژی در شهر زاپوروژیه حمله کرده‌اند؛ کارخانه‌ای که مواد مورد نیاز صنایع نظامی اوکراین را تولید می‌کند. ▫️این وزارتخانه افزود که نیروهای روسیه همچنین سد «چرکاسی» و پل‌های نیروگاه برق‌آبی «کانفسکایا» در منطقه چرکاسی را که برای لجستیک نظامی مورد استفاده قرار می‌گرفتند، هدف قرار دادند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105618.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105618.jpg" medium="image" />
     </item>
   </channel>
 </rss>
