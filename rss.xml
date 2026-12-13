@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 13 Dec 2026 17:18:51 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 17:48:43 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>دانشمندان با استفاده از تنها</title>
+      <link>https://sputnikiran.github.io/news/105732-دانشمندان-با-استفاده-از-ت.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105732-دانشمندان-با-استفاده-از-ت.html</guid>
+      <pubDate>Sun, 13 Dec 2026 17:47:00 GMT</pubDate>
+      <description>اتم، یک درخت کریسمس بسیار کوچک ساختند 🔸 پژوهشگرانی از کشورهای آلمان، سوئیس و پرتغال، یک درخت کریسمس مولکولیِ بسیار ریز را طراحی کرده‌اند که از 39 اتم کربن و 17 اتم هیدروژن تشکیل شده است. به گزارش یک روزنامه بریتانیایی، این ساختار که «صحنه کریسمس» نام‌گذاری شده، تنها 1,3 نانومتر ارتفاع دارد. 🇮🇹 تکمیل این پروژه یک سال به طول انجامید. مولکولِ مذکور از یک ماده اولیه (پیش‌ماده) که در آلمان توسعه یافته بود به دست آمد و در سوئیس، تحت شرایط خلأ فوق‌العاده بالا، بر روی یک سطح فلزی قرار گرفت. 🔸 دانشمن</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105732.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105732.jpg" medium="image" />
+    </item>
     <item>
       <title>مشاهده پدیده ای نادر در کوه «اِتنا» ایتالیا</title>
       <link>https://sputnikiran.github.io/news/105731-مشاهده-پدیده-ای-نادر-در-ک.html</link>
@@ -450,13 +459,6 @@
       <description>سیکر» و «گران-4 سیکر» روسیه، پلی را در نیروگاه برق‌آبی «دنیپرو» در منطقه زاپوریژیا هدف قرار می‌دهند 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105675.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105675.jpg" medium="image" />
-    </item>
-    <item>
-      <title>وزارت دفاع روسیه: نیروهای مسلح به پست برق «کی‌یف» حمله کردند</title>
-      <link>https://sputnikiran.github.io/news/105674-وزارت-دفاع-روسیه-نیروهای.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105674-وزارت-دفاع-روسیه-نیروهای.html</guid>
-      <pubDate>Sat, 12 Dec 2026 15:47:00 GMT</pubDate>
-      <description>🔸در ادامه این گزارش آمده است که این حملات شاما تأسیساتی که برق مراکز مجتمع نظامی-صنعتی در کی‌یف و منطقه پیرامون آن را تأمین می‌کرد. 🔸این حملات با استفاده از تسلیحات هواییِ بسیار دقیق و پهپادها انجام شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
     </item>
   </channel>
 </rss>
