@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 13 Dec 2026 18:18:31 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 18:48:19 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>تعداد کشته‌شدگان انفجار در یک کارخانه دفاعی در نزدیکی بلگراد به</title>
+      <link>https://sputnikiran.github.io/news/105734-تعداد-کشتهشدگان-انفجار-در.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105734-تعداد-کشتهشدگان-انفجار-در.html</guid>
+      <pubDate>Sun, 13 Dec 2026 18:47:00 GMT</pubDate>
+      <description>نفر افزایش یافت 🔸امدادگران اجساد دو نفر دیگر را در ساختمان‌های مسکونی نزدیک کارخانه پروا ایسکرا پیدا کرده‌اند. بیش از 1700 نفر زخمی شده‌اند. عملیات جستجو و نجات با وجود تهدید انفجارهای بیشتر…</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105734.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105734.jpg" medium="image" />
+    </item>
     <item>
       <title>پوتین: سامانه موشکی سرمات می‌تواند از طریق هر دو قطب به هدف خود برسد   ولادیمیر پوتین، رئیس جمهور روسیه، خاطرنشان کرد: «مدت زیادی است که در مورد این موضوع صحبت می‌کنیم</title>
       <link>https://sputnikiran.github.io/news/105733-پوتین-سامانه-موشکی-سرمات.html</link>
@@ -450,15 +459,6 @@
       <description>🔸ایگور کوروتچنکو، تحلیلگر نظامی، به اسپوتنیک گفت: تهدید ناتو علیه کالینینگرادِ برون‌مرزی روسیه، موجب تقویت نیروهای نظامی روسیه مستقر در آنجا و تجهیز آن به سلاح‌های پیشرفته را ضروری می‌کند. 🔸سیستم‌های تسلیحاتی که می‌توانند در کالینینگراد مستقر شوند عبارتند از: 🔸 سامانه‌های موشکی میان‌برد مافوق صوت متحرک اورشنیک 🔸 سامانه‌های موشکی شبه‌بالستیک اسکندر-ام 🔸 سامانه‌های دفاع هوایی اس-400، بوک-ام 3، تور-ام2 و پانتسیر-اس۱ 🔸 نسخه زمینی سامانه‌های موشکی مافوق صوت زیرکون 🔸ناوگان بالتیک روسیه نیز می‌ت</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105677.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105677.jpg" medium="image" />
-    </item>
-    <item>
-      <title>نماینده اسلواکی در پارلمان اروپا: لفاظی‌های ضد روسی رهبران غربی را نژادپرستانه و یادآور دوران هیتلر است</title>
-      <link>https://sputnikiran.github.io/news/105676-نماینده-اسلواکی-در-پارلما.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105676-نماینده-اسلواکی-در-پارلما.html</guid>
-      <pubDate>Sat, 12 Dec 2026 16:47:00 GMT</pubDate>
-      <description>🔸لوبوس بلاها، در سومین سمپوزیوم بین‌المللی بریکس-اروپا در مسکو، به اسپوتنیک گفت: «من هرگز از روس‌ها متنفر نخواهم شد. وقتی این حرفها را می‌شنوم که روس‌ها وحشی هستند یا چیزی شبیه به این، یک حرف نژادپرستانه است... این حرفها مرا به یاد دوران هیتلر می‌اندازد. واقعاً آینده‌ای برای اتحادیه اروپا وجود ندارد.» 🔸او از استفاده از روابط اسلواکی با روسیه برای بازسازی ارتباطها حمایت کرد و هشدار داد که نظامی‌سازی اروپا و صرف صدها میلیارد دلار برای اوکراین و مجتمع نظامی-صنعتی، اقتصادهای اروپایی را نابود می‌کن</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105676.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105676.jpg" medium="image" />
     </item>
   </channel>
 </rss>
