@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 14 Dec 2026 11:48:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:18:55 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>مرادی به اسپوتنیک: ایران منتها سعی خود را برای داشتن ارتباط خوبی با سازمان بهداشت جهانی به انجام رسانده است</title>
+      <link>https://sputnikiran.github.io/news/105772-مرادی-به-اسپوتنیک-ایران-م.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105772-مرادی-به-اسپوتنیک-ایران-م.html</guid>
+      <pubDate>Mon, 14 Dec 2026 12:18:00 GMT</pubDate>
+      <description>🗣دکتر قباد مرادی، رئیس مرکز مدیریت بیماری‌های واگیر وزارت بهداشت، در گفتگوی اختصاصی با اسپوتنیک گفت که بیماری‌های عفونی مرز نمی‌شناسند، بنابراین نیاز به یک سازمانی وجود دارد که بتواند بین کشورهای مختلف هماهنگی ایجاد کند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105772.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105772.jpg" medium="image" />
+    </item>
     <item>
       <title>آخرین قطره‌ها: ذخایر استراتژیک نفت ایالات متحده به پایین‌ترین رکورد خود در سال</title>
       <link>https://sputnikiran.github.io/news/105771-آخرین-قطرهها-ذخایر-استرات.html</link>
@@ -450,15 +459,6 @@
       <description>گروه «مرکز» روسیه در پشت خطوط مقدم منطقه عملیات ویژه نظامی روسیه در اوکراین 🔸آموزش‌های پیشاهنگان گردان 907 شامل موارد زیر است: 🔸 تمرین در یک محیط جنگی واقع‌گرایانه، شامل آتش‌بازی، مواد منفجره شبیه‌سازی شده و پهپادهای آموزشی؛ 🔸 تمرین‌هایی برای اطمینان از سرعت واکنش‌ها به حملات پهپادی؛ 🔸 حرکت مداوم رو به جلو همراه با آتش سرکوبگرانه سنگین. 🔸 این آمادگی دقیق، پیشاهنگان را قادر می‌سازد تا خونسردی خود را حفظ کرده و ماموریت‌های بسیار پیچیده را در بخش دنیپروپتروفسک با موفقیت انجام دهند. 🛰 Sputnik </description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105720.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105720.jpg" medium="image" />
-    </item>
-    <item>
-      <title>آتش‌سوزی گسترده‌ای محوطه یک هتل محبوب در مکزیک را فرا گرفت</title>
-      <link>https://sputnikiran.github.io/news/105717-آتشسوزی-گستردهای-محوطه-یک.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105717-آتشسوزی-گستردهای-محوطه-یک.html</guid>
-      <pubDate>Sun, 13 Dec 2026 13:17:00 GMT</pubDate>
-      <description>🔥این آتش‌سوزی، آلاچیق هتل پروژه پاپایا پلایا، واقع در ساحل تولوم، کینتانا رو، را ویران کرد. 👨‍🚒آتش‌نشانان موفق شدند از سرایت آتش به هتل‌های دیگر جلوگیری کنند. مقامات محلی گزارش دادند که هیچکس آسیبی ندیده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105717.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105717.jpg" medium="image" />
     </item>
   </channel>
 </rss>
