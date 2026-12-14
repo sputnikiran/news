@@ -5,13 +5,40 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:49:11 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:19:21 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>لاوروف به محل برگزاری اجلاس گروه</title>
+      <link>https://sputnikiran.github.io/news/105784-لاوروف-به-محل-برگزاری-اجل.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105784-لاوروف-به-محل-برگزاری-اجل.html</guid>
+      <pubDate>Mon, 14 Dec 2026 16:18:00 GMT</pubDate>
+      <description>در میامی رسید 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105784.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105784.jpg" medium="image" />
+    </item>
+    <item>
+      <title>کارشناس: استقرار هنگ موشکی سارمات پیام روشنی درباره تداوم توان بازدارندگی هسته‌ای روسیه دارد</title>
+      <link>https://sputnikiran.github.io/news/105783-کارشناس-استقرار-هنگ-موشکی.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105783-کارشناس-استقرار-هنگ-موشکی.html</guid>
+      <pubDate>Mon, 14 Dec 2026 16:18:00 GMT</pubDate>
+      <description>🔸هیراد مخیری استاد دانشگاه و کارشناس مسائل اوراسیا در گفت‌وگو با اسپوتنیک اظهار داشت: قرار گرفتن نخستین هنگ موشکی سارمات روسیه در وضعیت آماده‌باش رزمی، نشان می‌دهد مسکو نوسازی مؤلفه زمینی نیروهای هسته‌ای خود را همچنان در اولویت قرار داده است. 🔸مخیری گفت: این سامانه برای جایگزینی موشک‌های سنگین نسل پیشین طراحی شده و قرار است بخشی از ظرفیت پاسخ هسته‌ای روسیه را در دهه‌های آینده حفظ کند و مسئله برای کرملین صرفاً ورود یک موشک جدید به چرخه عملیاتی نمی باشد بلکه روسیه می‌خواهد اطمینان داشته باشد که </description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105783.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105783.jpg" medium="image" />
+    </item>
+    <item>
+      <title>روسیه، به دو کشتی حامل محموله‌های نظامی برای اوکراین در دریای سیاه حمله کرد</title>
+      <link>https://sputnikiran.github.io/news/105782-روسیه،-به-دو-کشتی-حامل-مح.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105782-روسیه،-به-دو-کشتی-حامل-مح.html</guid>
+      <pubDate>Mon, 14 Dec 2026 16:18:00 GMT</pubDate>
+      <description>🔸وزارت دفاع روسیه روز دوشنبه اعلام کرد که نیروهای این کشور در طول روز، حملاتی پهپادی را علیه زیرساخت‌های حمل‌ونقل و انرژی که توسط ارتش اوکراین استفاده می‌شوند، انجام داده‌اند. 🔸وزارت دفاع روسیه از هدف قرار دادن موارد زیر خبر داد: 🔸 دو کشتی باری حامل تجهیزات نظامی در جنوب و جنوب غربی اودسا. 🔸 دو پست برق 150 کیلوولتی در «دنیپروپتروفسک» که برق تأسیسات صنایع دفاعی اوکراین را تأمین می‌کردند. 🔸 دو لوکوموتیو ریلی که در لجستیک نظامی اوکراین در مناطق «سامار»، «دنیپروپتروفسک» و «زاپروژیا» مورد استفاد</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105782.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105782.jpg" medium="image" />
+    </item>
     <item>
       <title>لاوروف برای شرکت در اجلاس گروه</title>
       <link>https://sputnikiran.github.io/news/105781-لاوروف-برای-شرکت-در-اجلاس.html</link>
@@ -432,33 +459,6 @@
       <description>اتم، یک درخت کریسمس بسیار کوچک ساختند 🔸 پژوهشگرانی از کشورهای آلمان، سوئیس و پرتغال، یک درخت کریسمس مولکولیِ بسیار ریز را طراحی کرده‌اند که از 39 اتم کربن و 17 اتم هیدروژن تشکیل شده است. به گزارش یک روزنامه بریتانیایی، این ساختار که «صحنه کریسمس» نام‌گذاری شده، تنها 1,3 نانومتر ارتفاع دارد. 🇮🇹 تکمیل این پروژه یک سال به طول انجامید. مولکولِ مذکور از یک ماده اولیه (پیش‌ماده) که در آلمان توسعه یافته بود به دست آمد و در سوئیس، تحت شرایط خلأ فوق‌العاده بالا، بر روی یک سطح فلزی قرار گرفت. 🔸 دانشمن</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105732.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105732.jpg" medium="image" />
-    </item>
-    <item>
-      <title>مشاهده پدیده ای نادر در کوه «اِتنا» ایتالیا</title>
-      <link>https://sputnikiran.github.io/news/105731-مشاهده-پدیده-ای-نادر-در-ک.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105731-مشاهده-پدیده-ای-نادر-در-ک.html</guid>
-      <pubDate>Sun, 13 Dec 2026 17:17:00 GMT</pubDate>
-      <description>🔸آتشفشان کوت اتنا حلقه‌ای تقریباً بی‌نقص از گاز را به هوا پرتاب کرد که به نظر می‌رسید در آسمان معلق مانده است. 🔸این پدیده نسبتاً نادر، «حلقه گردابی آتشفشانی» نام دارد. این حلقه زمانی شکل می‌گیرد که گازهای آتشفشانی با فشاری ناگهانی از دهانه‌ کوه با شکلی خاص به بیرون رانده شوند. با تماس این گازها با هوای سرد، بخار آب موجود در آن‌ها متراکم شده و باعث می‌شود که این حلقه قابل‌مشاهده گردد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105731.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105731.jpg" medium="image" />
-    </item>
-    <item>
-      <title>سیاستمدار اروپایی: رسانه‌های اتحادیه اروپا برخلاف خواست اروپایی‌ها، فضای ضد روسی را ترویج می‌کنند</title>
-      <link>https://sputnikiran.github.io/news/105730-سیاستمدار-اروپایی-رسانهها.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105730-سیاستمدار-اروپایی-رسانهها.html</guid>
-      <pubDate>Sun, 13 Dec 2026 16:47:00 GMT</pubDate>
-      <description>🛰 فرناند کارت‌هایزر، نماینده پارلمان اروپا از لوکزامبورگ، به خبرگزاری اسپوتنیک گفت: «مشاهده چنین یک‌دستی و همسویی در دیدگاه‌های رسانه‌ها - رسانه‌هایی که اصولاً باید متنوع، مستقل و کثرت‌گرا باشند و طیف وسیعی از نظرات گوناگون را بازتاب دهند - مایه تأسف است. در عوض، می‌بینیم که اکثر رسانه‌ها صرفاً بازتاب‌دهنده این گفتمان ضد روسی هستند.» 🔸او تأکید کرد که عموم مردم اروپا از چنین دیدگاه‌هایی حمایت نمی‌کنند، اما رسانه‌ها که تحت کنترل نخبگان هستند، فارغ از نظر مردم، به ترویج این دیدگاه‌ها می‌پردازند. </description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105730.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105730.jpg" medium="image" />
-    </item>
-    <item>
-      <title>تماشای نمایش‌های هوایی چینی از نگاه خلبانان</title>
-      <link>https://sputnikiran.github.io/news/105729-تماشای-نمایشهای-هوایی-چین.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105729-تماشای-نمایشهای-هوایی-چین.html</guid>
-      <pubDate>Sun, 13 Dec 2026 16:17:00 GMT</pubDate>
-      <description>🔸روز بکشنبه، پروازهای گروهی تیم آکروباتیک هوایی چین موسوم به «بایی» به نمایش درآمد. این تصاویر از داخل کابین جنگنده‌ها و در حین انجام مانورها در «نمایشگاه هوایی چین» که در شهر «ژوهای» برگزار می‌شود، ضبط شده‌اند. 🔸 این تیم که از زمان تأسیسش در سال 1962 تاکنون بیش از 800 نمایش اجرا کرده، با لقب «گارد افتخار آسمان‌های آبی» شناخته می‌شود. 🔸 در شانزدهمین دوره این رویداد، بیش از 170 هواپیما و افزون بر 1100 غرفه‌دار حضور دارند. خلبانانی از روسیه و امارات متحده عربی نیز در این نمایشگاه به اجرای نمایش</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105729.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105729.jpg" medium="image" />
     </item>
   </channel>
 </rss>
