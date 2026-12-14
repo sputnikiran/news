@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 14 Dec 2026 19:48:59 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:19:46 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>سرلشکر رضایی: دستور مقابله با ناوهای آمریکایی در صورت نزدیک‌شدن به کشتی‌های ایران ابلاغ شده است</title>
+      <link>https://sputnikiran.github.io/news/105801-سرلشکر-رضایی-دستور-مقابله.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105801-سرلشکر-رضایی-دستور-مقابله.html</guid>
+      <pubDate>Mon, 14 Dec 2026 20:18:00 GMT</pubDate>
+      <description>دبیر شورای عالی امنیت ملی ایران: ▫️عبور از محاصره دو بخش دارد. بخش نخست، شکستن محاصره و بخش دوم، خنثی‌سازی آن است. ما در هر دو زمینه، نخستین گام‌ها را برداشته‌ایم. ▫️ روند شکست محاصره آغاز شده است. ستاد کل نیروهای مسلح چند روز پیش به نیروهای مسلح ابلاغ کرد که اگر ناوهای آمریکا از فاصله مشخصی نزدیک‌تر شوند، آن‌ها را هدف قرار دهند. اکنون اگر آمریکایی‌ها جرئت دارند برای کنترل کشتی‌های ما، ناوهای خود را از فاصله تعیین‌شده جلوتر بیاورند، بدون شک ناوهایشان را هدف قرار خواهیم داد. ▫️بنابراین، نخستین دس</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105801.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105801.jpg" medium="image" />
+    </item>
     <item>
       <title>تصاویری از انفجار دو نفتکش متخلف در تنگه هرمز</title>
       <link>https://sputnikiran.github.io/news/105800-تصاویری-از-انفجار-دو-نفتک.html</link>
@@ -448,15 +457,6 @@
       <description>▫️به گزارش خبرنگاران رسانه‌های روسی، خبرنگاران خارجی از کودکان نجات‌یافته در بیمارستانی که پس از تخلیه به آنجا منتقل شده بودند، عیادت کردند. ▫️در دسامبر 2025، فرماندهان یگان های نظامی «مرکز و شرق» و همچنین فرماندهان واحدها از آزادسازی شهر دمیتروف در جمهوری خلق دونتسک خبر دادند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105750.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105750.jpg" medium="image" />
-    </item>
-    <item>
-      <title>ارتش ایران:</title>
-      <link>https://sputnikiran.github.io/news/105749-ارتش-ایران.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105749-ارتش-ایران.html</guid>
-      <pubDate>Mon, 14 Dec 2026 06:47:00 GMT</pubDate>
-      <description>نفتکش متخلف در شرق تنگه هرمز دچار آتش‌سوزی شدند 💬روابط عمومی نیروی دریایی ارتش: بامداد امروز ، سه فروند نفتکش متخلف که با خاموش کردن سامانه های راداری، در منطقه ممنوعه در شرق تنگه هرمز در حال تردد بودند، بر اثر برخورد با مین دریایی دچار آتش‌سوزی شده و از حرکت بازماندند. نیروی دریایی ارتش با تأکید بر ضرورت رعایت مقررات و ضوابط تردد دریایی در محدوده تنگه هرمز، به مالکان، شرکت‌های کشتیرانی و متصدیان نفتکش‌ها هشدار داد برای جلوگیری از بروز حوادث و تحمیل خسارات بیشتر، قوانین و مقررات ابلاغ‌شده از سو</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105749.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105749.jpg" medium="image" />
     </item>
   </channel>
 </rss>
