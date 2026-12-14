@@ -5,13 +5,40 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 14 Dec 2026 12:18:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:18:21 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>وزارت دفاع روسیه: بنا بر تصمیم پوتین، در منطقه «عملیات ویژه نظامی روسیه در اوکراین» به مناسبت تعطیلات سال نو و کریسمس، آتش‌بس برقرار می شود</title>
+      <link>https://sputnikiran.github.io/news/105775-وزارت-دفاع-روسیه-بنا-بر-ت.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105775-وزارت-دفاع-روسیه-بنا-بر-ت.html</guid>
+      <pubDate>Mon, 14 Dec 2026 13:17:00 GMT</pubDate>
+      <description>درگیری ها در سراسر خط جبهه، در بازه‌های زمانی زیر متوقف می‌شوند: 🔸برای کریسمس کاتولیک: از ساعت 00:01 روز 24 دسامبر (به وقت محلی) تا ساعت 00:01 روز 26 دسامبر (به وقت محلی). 🔸برای سال نو: از ساعت 00:01 روز 31 دسامبر (به وقت محلی) تا ساعت 00:01 روز 2 ژانویه (به وقت محلی). 🔸برای کریسمس ارتدوکس: از ساعت 00:01 روز 6 ژانویه (به وقت محلی) تا ساعت 00:01 روز 8 ژانویه (به وقت محلی). 🔸در این بازه‌های زمانی، تمامی آتش توپخانه، حملات موشکی، حملات هوایی، استفاده از تسلیحات دوربرد با دقت بالا (از هر نوع سکو</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105775.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105775.jpg" medium="image" />
+    </item>
+    <item>
+      <title>آتش‌سوزی در کلیسای «سنت جایلز» واقع در روستای «نوک» در آکسفوردشایر انگلستان‌</title>
+      <link>https://sputnikiran.github.io/news/105774-آتشسوزی-در-کلیسای-سنت-جای.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105774-آتشسوزی-در-کلیسای-سنت-جای.html</guid>
+      <pubDate>Mon, 14 Dec 2026 12:47:00 GMT</pubDate>
+      <description>🔸قدمت این بنا به حدود سال 1270 میلادی بازمی‌گردد. 🔸آتش، سقف، یک ارگ تاریخی، نیمکت‌ها و منبر کلیسا را از بین برد. علت وقوع این آتش‌سوزی در دست بررسی است و ساکنان محلی نیز جمع‌آوری کمک‌های مالی برای بازسازی کلیسا را آغاز کرده‌اند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105774.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105774.jpg" medium="image" />
+    </item>
+    <item>
+      <title>ضربات توپخانه خودکششی غول‌آسای روسی «Giasint-K» به استحکامات نظامی اوکراین</title>
+      <link>https://sputnikiran.github.io/news/105773-ضربات-توپخانه-خودکششی-غول.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105773-ضربات-توپخانه-خودکششی-غول.html</guid>
+      <pubDate>Mon, 14 Dec 2026 12:47:00 GMT</pubDate>
+      <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105773.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105773.jpg" medium="image" />
+    </item>
     <item>
       <title>مرادی به اسپوتنیک: ایران منتها سعی خود را برای داشتن ارتباط خوبی با سازمان بهداشت جهانی به انجام رسانده است</title>
       <link>https://sputnikiran.github.io/news/105772-مرادی-به-اسپوتنیک-ایران-م.html</link>
@@ -432,33 +459,6 @@
       <description>متری روسیه در ارتفاع بیش از 2500 متری 🔸در پیست اسکی کوهستانی روسیه، فصل جدید آغاز شد. این یک رکورد محسوب می‌شود: بزرگ‌ترین پرچم روسیه که تاکنون در کوهستان برافراشته شده است. 🇷🇺 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105723.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105723.jpg" medium="image" />
-    </item>
-    <item>
-      <title>کارشناس: فشار ناتو بر تنگه بسفر، تهدیدی برای موجودیت ترکیه است</title>
-      <link>https://sputnikiran.github.io/news/105722-کارشناس-فشار-ناتو-بر-تنگه.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105722-کارشناس-فشار-ناتو-بر-تنگه.html</guid>
-      <pubDate>Sun, 13 Dec 2026 14:17:00 GMT</pubDate>
-      <description>🔸احسان صفا، سرهنگ بازنشسته و وابسته نظامی پیشین ترکیه، به خبرگزاری اسپوتنیک گفت که هرگونه عدول از «کنوانسیون مونترو» در خصوص صدور مجوز عبور برای کشتی‌های جنگی از طریق تنگه‌های بسفر و داردانل، برای ترکیه غیرقابل‌قبول است. 🔸او تأکید کرد: «ترکیه نمی‌تواند در این مسئله امتیازی بدهد. اگر چنین کند، در واقع تهدیدی علیه موجودیت خود ایجاد کرده است.» 🔸این اظهارات در پی انتشار گزارش‌هایی در ماه اکتبر در رسانه‌های ترکیه مطرح می‌شود که حاکی از فشار برخی کشورهای عضو ناتو بر ترکیه برای تسهیل عبور کشتی‌های ج</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105722.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105722.jpg" medium="image" />
-    </item>
-    <item>
-      <title>فوران دود از آتشفشان «پوپوکاتپتل» در مکزیک</title>
-      <link>https://sputnikiran.github.io/news/105721-فوران-دود-از-آتشفشان-پوپو.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105721-فوران-دود-از-آتشفشان-پوپو.html</guid>
-      <pubDate>Sun, 13 Dec 2026 13:48:00 GMT</pubDate>
-      <description>🔸این آتشفشان ستون عظیمی از خاکستر را به هوا فرستاد که ارتفاع آن به حدود 6400 بالاتر از سطح دریا رسید. 🔸 فعالیت این آتشفشان در تمام طول روز ادامه داشت. طی یک دوره 24 ساعته، 47 مورد فوران ثبت شد که در مجموع شامل 122 دقیقه خروج مداوم مواد بود. 🔸مقامات پیش‌بینی می‌کنند که انفجارهای خفیف و انتشار متناوب خاکستر همچنان ادامه یابد. این احتمال وجود دارد که دهانه آتشفشان، قطعاتی از سنگ‌های گداخته (داغ و درخشان) را به بیرون پرتاب کند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105721.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105721.jpg" medium="image" />
-    </item>
-    <item>
-      <title>عملیات پیشاهنگان گردان</title>
-      <link>https://sputnikiran.github.io/news/105720-عملیات-پیشاهنگان-گردان.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105720-عملیات-پیشاهنگان-گردان.html</guid>
-      <pubDate>Sun, 13 Dec 2026 13:17:00 GMT</pubDate>
-      <description>گروه «مرکز» روسیه در پشت خطوط مقدم منطقه عملیات ویژه نظامی روسیه در اوکراین 🔸آموزش‌های پیشاهنگان گردان 907 شامل موارد زیر است: 🔸 تمرین در یک محیط جنگی واقع‌گرایانه، شامل آتش‌بازی، مواد منفجره شبیه‌سازی شده و پهپادهای آموزشی؛ 🔸 تمرین‌هایی برای اطمینان از سرعت واکنش‌ها به حملات پهپادی؛ 🔸 حرکت مداوم رو به جلو همراه با آتش سرکوبگرانه سنگین. 🔸 این آمادگی دقیق، پیشاهنگان را قادر می‌سازد تا خونسردی خود را حفظ کرده و ماموریت‌های بسیار پیچیده را در بخش دنیپروپتروفسک با موفقیت انجام دهند. 🛰 Sputnik </description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105720.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105720.jpg" medium="image" />
     </item>
   </channel>
 </rss>
