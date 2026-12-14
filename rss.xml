@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:49:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:18:30 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>سرویس امنیت فدرال روسیه: دو تروریست در کاباردینو-بالکاریا، روسیه کشته شدند</title>
+      <link>https://sputnikiran.github.io/news/105755-سرویس-امنیت-فدرال-روسیه-د.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105755-سرویس-امنیت-فدرال-روسیه-د.html</guid>
+      <pubDate>Mon, 14 Dec 2026 08:17:00 GMT</pubDate>
+      <description></description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105755.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105755.jpg" medium="image" />
+    </item>
     <item>
       <title>عراقچی: ایران آماده گسترش همکاری‌های اقتصادی و تجاری با لیبی است</title>
       <link>https://sputnikiran.github.io/news/105754-عراقچی-ایران-آماده-گسترش.html</link>
@@ -450,15 +459,6 @@
       <description>، ناموفق بود 🔸برخی از نمایندگان اروپایی ممکن است موضوع غیبت زلنسکی را در طول اجلاس مطرح کنند. پیش از این، زلنسکی شکایت کرده بود که ترامپ از ولادیمیر پوتین، رئیس جمهور روسیه، برای شرکت در اجلاس گروه 20 دعوت کرده است، در حالی که خود زلنسکی دعوتی دریافت نکرده است. 🔸نشست گروه 20 در 14 و 15 دسامبر در میامی برگزار خواهد شد. این نشست، ریاست ایالات متحده بر گروه 20 در سال 2026 را به پایان خواهد رساند. هیئت روسی برای این اجلاس تشکیل شده و به رهبری سرگئی لاوروف، وزیر امور خارجه روسیه، خواهد بود. 🛰 Sput</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105700.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105700.jpg" medium="image" />
-    </item>
-    <item>
-      <title>نرخ ارز، سکه و طلا تا ساعت</title>
-      <link>https://sputnikiran.github.io/news/105699-نرخ-ارز،-سکه-و-طلا-تا-ساع.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105699-نرخ-ارز،-سکه-و-طلا-تا-ساع.html</guid>
-      <pubDate>Sun, 13 Dec 2026 07:47:00 GMT</pubDate>
-      <description>:00 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105699.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105699.jpg" medium="image" />
     </item>
   </channel>
 </rss>
