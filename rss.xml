@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 14 Dec 2026 14:18:46 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:49:05 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>اپراتورهای پهپادهای «گران» روسیه از تیپ «واریاگ»، با موفقیت اهداف بزرگی را در عمق خاک اوکراین هدف قرار دادند</title>
+      <link>https://sputnikiran.github.io/news/105778-اپراتورهای-پهپادهای-گران.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105778-اپراتورهای-پهپادهای-گران.html</guid>
+      <pubDate>Mon, 14 Dec 2026 14:48:00 GMT</pubDate>
+      <description>🔸 در این حملات یک ساختمان تولیدی در مجتمع متالورژی «زاپوریژستال»، 🔸 سه پست توزیع برق 110 کیلوولتی، 🔸 یک لوکوموتیو ریلی که برای جابه‌جایی محموله‌های نظامی استفاده می‌شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105778.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105778.jpg" medium="image" />
+    </item>
     <item>
       <title>وزارت خارجه روسیه، رئیس نمایندگی اتحادیه اروپا در روسیه را احضار نمود</title>
       <link>https://sputnikiran.github.io/news/105777-وزارت-خارجه-روسیه،-رئیس-ن.html</link>
@@ -450,15 +459,6 @@
       <description>🔸برخی شهروندان در ژاپن نسبت به تصمیم پارلمان مبنی بر حفظ نظامی که در آن عنوان امپراتوری تنها از طریق وراثت نسبی مردان منتقل می‌شود، ابراز نارضایتی کرده‌اند. 🔸در نتیجه، شاهدخت آیکو — تنها دختر امپراتور کنونی، ناروهیتو، که در میان مردم ژاپن نیز چهره‌ای محبوب است — واجد شرایط تکیه زدن بر تخت امپراتوری نخواهد بود. 🔸بیش از 120 هزار نفر با امضای طوماری، حمایت خود را از این شاهدخت اعلام کرده‌اند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105726.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105726.jpg" medium="image" />
-    </item>
-    <item>
-      <title>حملات نیروهای روسی به زیرساخت‌های لجستیکی و دفاعی نظامی اوکراین</title>
-      <link>https://sputnikiran.github.io/news/105725-حملات-نیروهای-روسی-به-زیر.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105725-حملات-نیروهای-روسی-به-زیر.html</guid>
-      <pubDate>Sun, 13 Dec 2026 15:18:00 GMT</pubDate>
-      <description>وزارت دفاع روسیه در گزارشی حملات امروز را شامل: 🔸 یک لوکوموتیو که محموله‌های نظامی را در منطقه دنپروپتروسک حمل می‌کرد 🔸 پست‌های برق که تأسیسات صنایع دفاعی را در وینیتسا و مناطق ترنوپول و دنپروپتروسک تغذیه می‌کردند 🔸 یک مرکز ذخیره‌سازی و لجستیکی تجهیزات نظامی در منطقه اودسا، معرفی کرد. ￼ Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105725.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105725.jpg" medium="image" />
     </item>
   </channel>
 </rss>
