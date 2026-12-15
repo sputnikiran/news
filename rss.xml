@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:20:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:48:58 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>تشدید تنش در لبنان: پهپادها شب گذشته بر فراز دره بقاع مشاهده شدند</title>
+      <link>https://sputnikiran.github.io/news/105849-تشدید-تنش-در-لبنان-پهپاده.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105849-تشدید-تنش-در-لبنان-پهپاده.html</guid>
+      <pubDate>Tue, 15 Dec 2026 16:48:00 GMT</pubDate>
+      <description>▫️در پی حملات هوایی که شب گذشته انجام شد، پهپادهای اسرائیلی همچنان در ارتفاع پایین بر فراز روستاهای واقع در رشته‌کوه شرقی به پرواز خود ادامه می‌دهند و به سمت منطقه «شعت» در دره بقاع در حرکت هستند. ▫️در جنوب کشور، گلوله‌باران اسرائیل ادامه دارد: انفجارها و آتش توپخانه گزارش شده است، و همچنین پهپادهایی که مواد منفجره را در مناطق وادی زیبقین و علی الطاهر رها می‌کنند. ▫️در همین حال، اعتراضاتی در حمایت از حزب‌الله در چندین منطقه لبنان در حال برگزاری است. در بیروت، معترضان جاده‌های منتهی به بانک مرکزی</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105849.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105849.jpg" medium="image" />
+    </item>
     <item>
       <title>ذخایر استراتژیک مشترک بریکس، گامی از همکاری سیاسی به سوی نهادسازی چندقطبی</title>
       <link>https://sputnikiran.github.io/news/105848-ذخایر-استراتژیک-مشترک-بری.html</link>
@@ -450,15 +459,6 @@
       <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105791.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105791.jpg" medium="image" />
-    </item>
-    <item>
-      <title>پوتین: سیاست و اقتصاد جهانی امروز با یک انتخاب روبرو است: یا افزایش هرج و مرج یا همکاری</title>
-      <link>https://sputnikiran.github.io/news/105790-پوتین-سیاست-و-اقتصاد-جهان.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105790-پوتین-سیاست-و-اقتصاد-جهان.html</guid>
-      <pubDate>Mon, 14 Dec 2026 17:18:00 GMT</pubDate>
-      <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105790.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105790.jpg" medium="image" />
     </item>
   </channel>
 </rss>
