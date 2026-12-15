@@ -5,13 +5,40 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 15 Dec 2026 17:19:09 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:48:41 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>لاوروف: خطوط لوله باید به طور قابل اعتمادی در برابر تحریم‌ها محافظت شوند</title>
+      <link>https://sputnikiran.github.io/news/105856-لاوروف-خطوط-لوله-باید-به.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105856-لاوروف-خطوط-لوله-باید-به.html</guid>
+      <pubDate>Tue, 15 Dec 2026 17:47:00 GMT</pubDate>
+      <description>▫️سرگئی لاوروف، وزیر امور خارجه روسیه، نیز در سخنرانی خود در نشست رهبران گروه 20 در میامی اظهار داشت که هدف گروه 20 تقسیم منابع انرژی به خوب و بد نیست، بلکه تلاش برای فراوانی انرژی است. 📍سایر اظهارات وزیر امور خارجه روسیه: ▫️روسیه هرگز هیچ توافقی در مورد تأمین انرژی را نقض نکرده است. ▫️اقتصاد جهانی در حال ورود به دورانی از مصرف عظیم انرژی است که در آن رویکردهای متعارف دیگر قابل اجرا نیستند. ▫️نشست گروه 20 در 14 و 15 دسامبر در میامی برگزار می‌شود. هیئت روسیه به ریاست وزیر امور خارجه در آن شرکت د</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105856.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105856.jpg" medium="image" />
+    </item>
+    <item>
+      <title>پوتین برای اولین بار تعریف کرد که شخصاً یکی از سطرهای سرود روسیه را نوشته است</title>
+      <link>https://sputnikiran.github.io/news/105855-پوتین-برای-اولین-بار-تعری.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105855-پوتین-برای-اولین-بار-تعری.html</guid>
+      <pubDate>Tue, 15 Dec 2026 17:47:00 GMT</pubDate>
+      <description>▫️ولادیمیر پوتین، رئیس جمهور روسیه، توضیح داد که چگونه در خلق سرود ملی مشارکت داشته و سطرهای «چنین بود، چنین است و همیشه چنین خواهد بود» را در آن نوشته است. ▫️رهبر روسیه روز سه‌شنبه در مراسم اهدای جوایز دولتی به شناگران روسیه، تاریخچه خلق این سرود را بازگو کرد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105855.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105855.jpg" medium="image" />
+    </item>
+    <item>
+      <title>شفیعیان به اسپوتنیک:از تجربیات کشور‌های دیگر هم به راحتی میشه استفاده و هم خوبی‌‌ هم بدی‌های آن را بررسی کرد</title>
+      <link>https://sputnikiran.github.io/news/105854-شفیعیان-به-اسپوتنیک-از-تج.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105854-شفیعیان-به-اسپوتنیک-از-تج.html</guid>
+      <pubDate>Tue, 15 Dec 2026 17:47:00 GMT</pubDate>
+      <description>▫️علی اصغر شفیعیان، مشاور رسانه ایی دفتر رئیس جمهور و مدیر مسئول انصاف نیوز، در گفتگوی اختصاصی با اسپوتنیک اظهار نظر در مورد مقاله سرگئی شویگو با عنوان «ذخایر استراتژیک و امنیت ملی» گفت که اتحادیه اروپا بعد از ده‌ها سال هنوز با مشکلات هماهنگ کردن حکمرانی‌های ملی با حکمرانی جمعی مواجه است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105854.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105854.jpg" medium="image" />
+    </item>
     <item>
       <title>سپاه از شکار سومین شمپاد آمریکایی در تنگه هرمز خبر داد</title>
       <link>https://sputnikiran.github.io/news/105853-سپاه-از-شکار-سومین-شمپاد.html</link>
@@ -432,33 +459,6 @@
       <description>▫️سرتیپ یحیی سریع، سخنگوی نظامی این گروه، در بیانیه‌ای گفت: «نیروهای مسلح این گروه از همه کارگران، کارمندان و کشتی‌ها می‌خواهند که فوراً بندر جده را ترک کنند.» ▫️ سریع همچنین از «شرکت‌های کشتیرانی دریایی» خواست که از این بندر دوری کنند و خاطرنشان کرد که «این درخواست به دلیل نگرانی از امنیت کارگران و خدمه کشتی‌ها است.» ▫️ این اقدام در پاسخ به آنچه «هدف قرار دادن بندر راس عیسی توسط عربستان در یمن» توصیف شده، صورت گرفته است. ▫️ وی افزود که طبق این بیانیه، بندر جده به عنوان بخشی از پاسخ به هدف قرار </description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105796.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105796.jpg" medium="image" />
-    </item>
-    <item>
-      <title>مسکو: آماده تصویب تضمین های امنیتی برای روسیه، اروپا و اوکراین هستیم</title>
-      <link>https://sputnikiran.github.io/news/105795-مسکو-آماده-تصویب-تضمین-ها.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105795-مسکو-آماده-تصویب-تضمین-ها.html</guid>
-      <pubDate>Mon, 14 Dec 2026 18:47:00 GMT</pubDate>
-      <description>▫️واسیلی نبنزیا نماینده روسیه در سازمان ملل در پاسخ به گمانه‌زنی‌های غرب در مورد الحاق احتمالی کالینینگراد، به شورای امنیت سازمان ملل توصیه کرد که بهتر است اراده روسیه را آزمایش نکند. ▫️وی همچنین افزود که هرگونه تلاش برای تجاوز به خاک روسیه با واکنش‌های شدیدی روبرو خواهد شد. ▫️وی در شورای امنیت سازمان ملل متحد اظهار داشت که مسکو آماده است تا رسماً ضمانت‌های امنیتی را برای همه - روسیه، اوکراین و اروپا - تضمین کند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105795.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105795.jpg" medium="image" />
-    </item>
-    <item>
-      <title>پوتین: روسیه آماده همکاری با اوکراین، ایالات متحده و اروپا برای دستیابی به یک توافق است  دیگر اظهارات مهم ولادیمیر پوتین در‌اجلاس گروه بیست:</title>
-      <link>https://sputnikiran.github.io/news/105794-پوتین-روسیه-آماده-همکاری.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105794-پوتین-روسیه-آماده-همکاری.html</guid>
-      <pubDate>Mon, 14 Dec 2026 18:17:00 GMT</pubDate>
-      <description>▫️روسیه از اظهارات مربوط به آمادگی اوکراین برای صلح استقبال می‌کند، اما رهبری کیف باید مشروعیت آن را تأیید کند. ▫️…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105794.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105794.jpg" medium="image" />
-    </item>
-    <item>
-      <title>سر تا پا گوش؛</title>
-      <link>https://sputnikiran.github.io/news/105793-سر-تا-پا-گوش؛.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105793-سر-تا-پا-گوش؛.html</guid>
-      <pubDate>Mon, 14 Dec 2026 18:17:00 GMT</pubDate>
-      <description>«اورسولا فون درلاین»‌ حین سخنرانی ولادیمیر پوتین در اجلاس گروه ۲۰ 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105793.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105793.jpg" medium="image" />
     </item>
   </channel>
 </rss>
