@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 15 Dec 2026 19:48:52 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 20:18:31 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>نیروهای هوافضای روسیه مواضع نیروهای مسلح اوکراین را در منطقه زاپاروژیه بمباران کردند</title>
+      <link>https://sputnikiran.github.io/news/105865-نیروهای-هوافضای-روسیه-موا.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105865-نیروهای-هوافضای-روسیه-موا.html</guid>
+      <pubDate>Tue, 15 Dec 2026 20:17:00 GMT</pubDate>
+      <description>▫️خدمه این هواپیماها با استفاده از بمب‌های هوایی FAB-500، نقاط استقرار موقت واحدهای تیپ 65 مکانیزه جداگانه نیروهای مسلح اوکراین را در نزدیکی روستای تاوریسکویه هدف قرار دادند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105865.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105865.jpg" medium="image" />
+    </item>
     <item>
       <title>لاوروف: در مجلس پذیرایی گروه</title>
       <link>https://sputnikiran.github.io/news/105864-لاوروف-در-مجلس-پذیرایی-گر.html</link>
@@ -452,15 +461,6 @@
       <description>نفر رسید ▫️زلزله‌ای به بزرگی 5.8 ریشتر اوایل روز دوشنبه استان گانسو در نزدیکی مرز نینگشیا را لرزاند و بیش از 6300 خانه را ویران یا تخریب کرد. ▫️به گزارش شینهوا، حداقل 142 نفر تنها در گانسو زخمی شدند. ▫️بیش از 1000 پرسنل اورژانس بسیج شدند زیرا بارش برف و سرمای شدید مانع از عملیات نجات شد. ▫️شی جین پینگ، رئیس جمهور چین، دستور عملیات نجات همه جانبه را صادر کرد، در حالی که مقامات سطح واکنش اضطراری ملی به زلزله را به سطح 2 افزایش دادند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105803.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105803.jpg" medium="image" />
-    </item>
-    <item>
-      <title>تاکسی‌های پرنده در حال گذراندن پروازهای آزمایشی در دبی هستند</title>
-      <link>https://sputnikiran.github.io/news/105802-تاکسیهای-پرنده-در-حال-گذر.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105802-تاکسیهای-پرنده-در-حال-گذر.html</guid>
-      <pubDate>Mon, 14 Dec 2026 20:48:00 GMT</pubDate>
-      <description>🔶این شیوه جدید حمل و نقل قرار است در سال 2027 راه‌اندازی شود. انتظار می‌رود تاکسی پرنده به روشی جدید برای گشت و گذار در شهر تبدیل شود. این وسیله به مسافران کمک می‌کند تا سریع‌تر به مقصد خود برسند…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105802.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105802.jpg" medium="image" />
     </item>
   </channel>
 </rss>
