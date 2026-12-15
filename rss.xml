@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 15 Dec 2026 17:48:41 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:18:56 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>شفیعیان به اسپوتنیک: در ایران و روسیه ایده افزایش ارتباطات با کشورهای دوست و همسایه برای افکار عمومی اصلا نیازی به توضیحی ندارد</title>
+      <link>https://sputnikiran.github.io/news/105857-شفیعیان-به-اسپوتنیک-در-ای.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105857-شفیعیان-به-اسپوتنیک-در-ای.html</guid>
+      <pubDate>Tue, 15 Dec 2026 18:18:00 GMT</pubDate>
+      <description>▫️علی اصغر شفیعیان، مشاور رسانه ایی دفتر رئیس جمهور و مدیر مسئول انصاف نیوز، در گفتگوی اختصاصی با اسپوتنیک اظهار نظر در مورد مقاله سرگئی شویگو با عنوان «ذخایر استراتژیک و امنیت ملی» گفت که هم ایران، هم روسیه در یک مواقعی بخاطر متصل نبودن به کشورهای دیگری متضرر شدند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105857.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105857.jpg" medium="image" />
+    </item>
     <item>
       <title>لاوروف: خطوط لوله باید به طور قابل اعتمادی در برابر تحریم‌ها محافظت شوند</title>
       <link>https://sputnikiran.github.io/news/105856-لاوروف-خطوط-لوله-باید-به.html</link>
@@ -450,15 +459,6 @@
       <description>خواستار حاکمیت اقتصادی و تاب‌آوری قوی‌تر زنجیره تأمین شد ▫️شی جین‌پینگ، رئیس‌جمهور چین، در مورد خطرات مالی و اختلال در شبکه‌های صنعتی و لجستیکی جهانی هشدار داد و از اقتصادهای بزرگ خواست تا هماهنگی را تقویت کنند. ▫️او همچنین از اعضا خواست تا برای حفاظت از زنجیره‌های تأمین صنعتی و لجستیکی جهانی با یکدیگر همکاری کنند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105797.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105797.jpg" medium="image" />
-    </item>
-    <item>
-      <title>انصارالله خواستار تخلیه فوری بندر جده شد</title>
-      <link>https://sputnikiran.github.io/news/105796-انصارالله-خواستار-تخلیه-ف.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105796-انصارالله-خواستار-تخلیه-ف.html</guid>
-      <pubDate>Mon, 14 Dec 2026 18:47:00 GMT</pubDate>
-      <description>▫️سرتیپ یحیی سریع، سخنگوی نظامی این گروه، در بیانیه‌ای گفت: «نیروهای مسلح این گروه از همه کارگران، کارمندان و کشتی‌ها می‌خواهند که فوراً بندر جده را ترک کنند.» ▫️ سریع همچنین از «شرکت‌های کشتیرانی دریایی» خواست که از این بندر دوری کنند و خاطرنشان کرد که «این درخواست به دلیل نگرانی از امنیت کارگران و خدمه کشتی‌ها است.» ▫️ این اقدام در پاسخ به آنچه «هدف قرار دادن بندر راس عیسی توسط عربستان در یمن» توصیف شده، صورت گرفته است. ▫️ وی افزود که طبق این بیانیه، بندر جده به عنوان بخشی از پاسخ به هدف قرار </description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105796.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105796.jpg" medium="image" />
     </item>
   </channel>
 </rss>
