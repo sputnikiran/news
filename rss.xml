@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 15 Dec 2026 10:48:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:19:13 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>کارشناس: نهادهایی باید شکل بگیرند که تابع نظام ارزش‌گذاری و سیاست‌های تحمیلی قدرت‌های بزرگ نباشند</title>
+      <link>https://sputnikiran.github.io/news/105829-کارشناس-نهادهایی-باید-شکل.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105829-کارشناس-نهادهایی-باید-شکل.html</guid>
+      <pubDate>Tue, 15 Dec 2026 11:18:00 GMT</pubDate>
+      <description>🛰حمید حکیم کارشناس ارشد مسائل روسیه، در تحلیل اظهارات سرگئی شویگو، دبیر شورای امنیت روسیه، به ضرورت استقلال نهادهای بین‌المللی از قدرت‌های غربی اشاره کرد و به…</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105829.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105829.jpg" medium="image" />
+    </item>
     <item>
       <title>کارشناس: تعداد زیادی از سازمان‌ها و نهادهای فعال در عرصه جهانی، در واقع ابزاری برای تأمین منافع قدرت‌های بزرگ هستند</title>
       <link>https://sputnikiran.github.io/news/105827-کارشناس-تعداد-زیادی-از-سا.html</link>
@@ -448,15 +457,6 @@
       <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105773.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105773.jpg" medium="image" />
-    </item>
-    <item>
-      <title>مرادی به اسپوتنیک: ایران منتها سعی خود را برای داشتن ارتباط خوبی با سازمان بهداشت جهانی به انجام رسانده است</title>
-      <link>https://sputnikiran.github.io/news/105772-مرادی-به-اسپوتنیک-ایران-م.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105772-مرادی-به-اسپوتنیک-ایران-م.html</guid>
-      <pubDate>Mon, 14 Dec 2026 12:18:00 GMT</pubDate>
-      <description>🗣دکتر قباد مرادی، رئیس مرکز مدیریت بیماری‌های واگیر وزارت بهداشت، در گفتگوی اختصاصی با اسپوتنیک گفت که بیماری‌های عفونی مرز نمی‌شناسند، بنابراین نیاز به یک سازمانی وجود دارد که بتواند بین کشورهای مختلف هماهنگی ایجاد کند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105772.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105772.jpg" medium="image" />
     </item>
   </channel>
 </rss>
