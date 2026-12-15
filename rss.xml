@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:18:28 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:49:50 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>نرخ ارز، سکه و طلا تا ساعت</title>
+      <link>https://sputnikiran.github.io/news/105820-نرخ-ارز،-سکه-و-طلا-تا-ساع.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105820-نرخ-ارز،-سکه-و-طلا-تا-ساع.html</guid>
+      <pubDate>Tue, 15 Dec 2026 07:48:00 GMT</pubDate>
+      <description>:00 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105820.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105820.jpg" medium="image" />
+    </item>
     <item>
       <title>کارشناس: زنجیره‌های عرضه توسط غرب کنترل می‌شوند و نمی‌توانند با چالش‌های مدرن مقابله کنند</title>
       <link>https://sputnikiran.github.io/news/105819-کارشناس-زنجیرههای-عرضه-تو.html</link>
@@ -448,15 +457,6 @@
       <description>💬سخنگوی وزارت امور خارجه ایران: ایران همیشه به روابط دوستانه و پیوندهای مودت با آفریقا افتخار کرده است. 💬بعد از دیدار بسیار مفید از لیبی، کشوری که با آن دارای پیوندهای عمیق دوستی هستیم، اکنون به نیجر سرزمین مردمانی شریف آمده‌ایم. 💬وزیر امورخارجه جمهوری اسلامی ایران در اینجا علاوه بر دیدارهای رسمی با مقام‌های ارشد نیجر در اولین نشست مشترک با وزرای امور خارجه اتحادیه کشورهای کنفدراسیون ساحل (AES) شرکت خواهد کرد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105765.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105765.jpg" medium="image" />
-    </item>
-    <item>
-      <title>در شهر ترابزون ترکیه، ناگهان یک دیوار حائل به ارتفاع</title>
-      <link>https://sputnikiran.github.io/news/105764-در-شهر-ترابزون-ترکیه،-ناگ.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105764-در-شهر-ترابزون-ترکیه،-ناگ.html</guid>
-      <pubDate>Mon, 14 Dec 2026 10:17:00 GMT</pubDate>
-      <description>متر فرو ریخت 🔸در پی این حادثه، مقامات تصمیم گرفتند ساکنان یک ساختمان مسکونی 10 طبقه را تخلیه کنند که در نزدیکی محل ریزش قرار داشت. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105764.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105764.jpg" medium="image" />
     </item>
   </channel>
 </rss>
