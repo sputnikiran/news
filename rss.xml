@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:19:45 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:48:39 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>فرستادگان ویژه ترامپ، کوشنر و ویتکاف، به بلاروس می‌آیند؛ مراحل جدید تبادل اسرا در آنجا برگزار خواهد شد</title>
+      <link>https://sputnikiran.github.io/news/105877-فرستادگان-ویژه-ترامپ،-کوش.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105877-فرستادگان-ویژه-ترامپ،-کوش.html</guid>
+      <pubDate>Wed, 16 Dec 2026 07:47:00 GMT</pubDate>
+      <description>🗣کوشنر گفت: «فکر می‌کنم این اتفاق می‌افتد چون ما مثل سیاستمداران رفتار نمی‌کنیم و نمی‌کوشیم از منافع هیچ‌یک از طرف‌ها دفاع کنیم. ما با هر دو طرف گفت‌وگو…</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105877.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105877.jpg" medium="image" />
+    </item>
     <item>
       <title>فرستادگان ویژه ترامپ، کوشنر و ویتکاف، به بلاروس می‌آیند؛ مراحل جدید تبادل اسرا در آنجا برگزار خواهد شد</title>
       <link>https://sputnikiran.github.io/news/105876-فرستادگان-ویژه-ترامپ،-کوش.html</link>
@@ -452,15 +461,6 @@
       <description>🛰پروفسور عظمی حسن، تحلیلگر ژئواستراتژیک و عضو ارشد آکادمی تحقیقات استراتژیک نوسانتارا (مالزی)، نظر خود در مورد مقاله شویگو با عنوان «ذخایر استراتژیک و امنیت ملی» را با اسپوتنیک درمیان گذاشت. 💬به گفته وی، زنجیره‌های تأمین فعلی قادر به مقابله با چالش‌ها نیستند زیرا محصولات و منابع طبیعی فقط توسط کشورهای منفرد، در این مورد، کشورهای غربی، یا توسط سازمان‌هایی که تحت کنترل این کشورها هستند، کنترل می‌شوند. این کارشناس خاطرنشان کرد که این ساختارها منحصراً بر فرآیندهای اقتصادی و زنجیره تأمین بدون وقفه </description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105819.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105819.jpg" medium="image" />
-    </item>
-    <item>
-      <title>بلاروس از «بزرگترین تبادل اسیران» بین روسیه و اوکراین خبر داد</title>
-      <link>https://sputnikiran.github.io/news/105818-بلاروس-از-بزرگترین-تبادل.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105818-بلاروس-از-بزرگترین-تبادل.html</guid>
-      <pubDate>Tue, 15 Dec 2026 06:47:00 GMT</pubDate>
-      <description>▫️این تبادل در تاریخ 15 و 16 دسامبر در منطقه گومل تحت نظارت لوکاشنکو انجام خواهد شد. ▫️در این بیانیه آمده است: «کل زنجیره لجستیک، از فرود هواپیما در فرودگاه گومل تا مسیر کاروان اتوبوس به ایست بازرسی نوایا گوتا، جایی که مراحل تبادل در حال انجام است، ایجاد شده است.» ▫️لازم به ذکر است که هیئت روسی به سرپرستی یانا لانتراتووا، پیش از این به فرودگاه گومل رسیده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105818.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105818.jpg" medium="image" />
     </item>
   </channel>
 </rss>
