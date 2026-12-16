@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:48:31 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:18:57 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>برنهام با اشاره به عدم شفافیت و وضوح سیاسی در اروپا، بازگشت بریتانیا به اتحادیه اروپا را زیر سوال می‌برد</title>
+      <link>https://sputnikiran.github.io/news/105925-برنهام-با-اشاره-به-عدم-شف.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105925-برنهام-با-اشاره-به-عدم-شف.html</guid>
+      <pubDate>Wed, 16 Dec 2026 20:17:00 GMT</pubDate>
+      <description>▫️اندی برنهام، نخست وزیر بریتانیا، گفت که دیگر نمی‌تواند &amp;quot;با قطعیت&amp;quot; بگوید که می‌خواهد در طول عمرش شاهد بازگشت بریتانیا به اتحادیه اروپا باشد. او انتخابات پیش رو و تغییر اوضاع سیاسی در این قاره را از دلایل این امر ذکر کرد. او خاطرنشان کرد: &amp;quot;نمی‌دانم سال 2027 برای اروپا چه چیزهایی را در بر دارد. انتخابات مهمی در پیش است، به ویژه در فرانسه. اتحادیه اروپا در حال تغییر است.&amp;quot; ▫️برنهام با وجود تردیدهایش، تأکید کرد که منافع بلندمدت بریتانیا در روابط نزدیک‌تر با کشورهای اروپایی نهفته </description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105925.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105925.jpg" medium="image" />
+    </item>
     <item>
       <title>وقوع انفجار و آتش سوزی  در یک کارخانه شیمیایی در تگزاس</title>
       <link>https://sputnikiran.github.io/news/105924-وقوع-انفجار-و-آتش-سوزی-در.html</link>
@@ -446,15 +455,6 @@
       <description>سایر اظهارات رئیس‌جمهور آمریکا درباره اوکراین: 🔶 به کی‌یف یادآوری کرد که در ایالات متحده، انتخابات حتی در دوران درگیری‌های نظامی نیز برگزار شده است. 🔶پوتین بیش از زلنسکی به دستیابی به یک توافق (حل‌وفصل مناقشه) تمایل دارد. 🔶 زلنسکی به دلیل پول‌هایی که از اروپا می‌رسد، خواهان توافق نیست. 🔶 زلنسکی خواسته‌های غیرقابل‌اجرایی درباره «بازپس‌گیری» کریمه و عضویت اوکراین در ناتو مطرح کرده است. 🔶 همه در ناتو می‌دانستند که اوکراین عضو این ائتلاف نخواهد شد؛ این مسئله مدت‌ها پیش حل شده بود. 🔶 در دوران ز</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105871.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105871.jpg" medium="image" />
-    </item>
-    <item>
-      <title>استقرار</title>
-      <link>https://sputnikiran.github.io/news/105868-استقرار.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105868-استقرار.html</guid>
-      <pubDate>Tue, 15 Dec 2026 21:17:00 GMT</pubDate>
-      <description>مأمور پلیس و خودروهای زرهی در برلین: آغاز عملیات تخلیه یکی از پایگاه‌های «چپ افراطی» ▫️پلیس با استفاده از خودروهای زرهی، درِ ورودی را درهم‌شکست و موانع ایجادشده را از میان برداشت. ▫️در همین حال، از پشت‌بام این ساختمان به سمت مأموران پلیس ترقه و مواد آتش‌زا پرتاب شد؛ این در حالی بود که صدها تن از حامیان فعالان چپ‌گرا در نزدیکی محل تجمع کرده بودند. ▫️این عملیات در پی یک مناقشه حقوقیِ چندین‌ساله با مالک ملک صورت می‌گیرد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105868.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105868.jpg" medium="image" />
     </item>
   </channel>
 </rss>
