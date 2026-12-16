@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:48:42 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:19:19 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>راه ادویه، احیای مسیر لندن تا بمبئی</title>
+      <link>https://sputnikiran.github.io/news/105914-راه-ادویه،-احیای-مسیر-لند.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105914-راه-ادویه،-احیای-مسیر-لند.html</guid>
+      <pubDate>Wed, 16 Dec 2026 17:18:00 GMT</pubDate>
+      <description>▫️محمد جهانشاهی، ایده پرداز مسیر ادویه و از مدیران وزارت میراث فرهنگی، گردشگری و صنایع دستی، به مزیت‌های فرهنگی، زبانی و تاریخی قابل توجه میان ایران و هند اشاره کرد و به شیوا آبشناس، خبرنگار اسپوتنیک در تهران گفت: زبان فارسی نزدیک به 800 سال در هند، زبان دیوانی و رسمی بوده است. روابط فرهنگی و حتی مذهبی دو کشور نیز بسیار عمیق و قدرتمند بوده است. هنوز هم بخشی از جامعه هند فارسی‌زبان هستند و در این کشور زندگی می‌کنند. این جامعه از گروه‌های تأثیرگذار در حوزه‌های مختلف توسعه در هند به شمار می‌رود. ▫️</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105914.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105914.jpg" medium="image" />
+    </item>
     <item>
       <title>رسانه: دو صلح‌بان سازمان ملل در اثر اصابت تصادفی گلوله توپ ارتش اسرائیل در جنوب سوریه کشته شدند</title>
       <link>https://sputnikiran.github.io/news/105913-رسانه-دو-صلحبان-سازمان-مل.html</link>
@@ -446,15 +455,6 @@
       <description>▫️سرگئی لاوروف، وزیر امور خارجه روسیه، نیز در سخنرانی خود در نشست رهبران گروه 20 در میامی اظهار داشت که هدف گروه 20 تقسیم منابع انرژی به خوب و بد نیست، بلکه تلاش برای فراوانی انرژی…</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105861.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105861.jpg" medium="image" />
-    </item>
-    <item>
-      <title>در انفجاری که در جریان یک کنسرت در کلمبیا رخ داد، حداقل</title>
-      <link>https://sputnikiran.github.io/news/105859-در-انفجاری-که-در-جریان-یک.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105859-در-انفجاری-که-در-جریان-یک.html</guid>
-      <pubDate>Tue, 15 Dec 2026 18:48:00 GMT</pubDate>
-      <description>نفر زخمی شدند ▫️این حادثه در جریان شصت و دومین نمایشگاه کشاورزی و ورزشی در &amp;quot;اینزا&amp;quot;، یکی از جشنواره‌های اصلی محلی در بخش شرقی کائوکا، رخ داد. ▫️به گزارش مجله &amp;quot;سمانا&amp;quot;، حال 10 نفر وخیم است که هشت نفر از آنها به بیمارستان‌های شهرهای دیگر منتقل شده‌اند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105859.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105859.jpg" medium="image" />
     </item>
   </channel>
 </rss>
