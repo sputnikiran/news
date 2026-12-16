@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:18:52 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:48:31 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>وقوع انفجار و آتش سوزی  در یک کارخانه شیمیایی در تگزاس</title>
+      <link>https://sputnikiran.github.io/news/105924-وقوع-انفجار-و-آتش-سوزی-در.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105924-وقوع-انفجار-و-آتش-سوزی-در.html</guid>
+      <pubDate>Wed, 16 Dec 2026 19:47:00 GMT</pubDate>
+      <description>▫️به گزارش رسانه‌های محلی، این تأسیسات که در «چنل‌ویو» (Channelview) واقع در ایالت تگزاس (در جنوب آمریکا) قرار دارد، پس از وقوع انفجاری در داخل آن، دچار آتش‌سوزی شد. ▫️در پی این حادثه، مدارس، ادارات و منازل مسکونی در نزدیکی این منطقه تخلیه شدند. ▫️ویدیو: شبکه‌های اجتماعی. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105924.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105924.jpg" medium="image" />
+    </item>
     <item>
       <title>اخبار مهم جهان تا شبانگاه</title>
       <link>https://sputnikiran.github.io/news/105923-اخبار-مهم-جهان-تا-شبانگاه.html</link>
@@ -446,15 +455,6 @@
       <description>مأمور پلیس و خودروهای زرهی در برلین: آغاز عملیات تخلیه یکی از پایگاه‌های «چپ افراطی» ▫️پلیس با استفاده از خودروهای زرهی، درِ ورودی را درهم‌شکست و موانع ایجادشده را از میان برداشت. ▫️در همین حال، از پشت‌بام این ساختمان به سمت مأموران پلیس ترقه و مواد آتش‌زا پرتاب شد؛ این در حالی بود که صدها تن از حامیان فعالان چپ‌گرا در نزدیکی محل تجمع کرده بودند. ▫️این عملیات در پی یک مناقشه حقوقیِ چندین‌ساله با مالک ملک صورت می‌گیرد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105868.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105868.jpg" medium="image" />
-    </item>
-    <item>
-      <title>سرلشکر رضایی: اقدامات شکستن محاصره آغاز شده است</title>
-      <link>https://sputnikiran.github.io/news/105867-سرلشکر-رضایی-اقدامات-شکست.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105867-سرلشکر-رضایی-اقدامات-شکست.html</guid>
-      <pubDate>Tue, 15 Dec 2026 20:48:00 GMT</pubDate>
-      <description>دبیر شورای عالی امنیت ملی ایران: علاوه بر ابتکاراتی برای خنثی‌سازی محاصره، اقدامات برای شکستن محاصره نیز آغاز شده و در این رابطه، دستورات لازم به نیروهای مسلح ابلاغ شده است. شروع شکستن محاصره و گام های آن، یکی پس از دیگری در زمان های تعیین شده اجرایی خواهد شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105867.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105867.jpg" medium="image" />
     </item>
   </channel>
 </rss>
