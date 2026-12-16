@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 16 Dec 2026 05:49:13 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:18:55 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>حمله گسترده موشکی و پهپادی روسیه به صنایع نظامی و انرژی اوکراین</title>
+      <link>https://sputnikiran.github.io/news/105874-حمله-گسترده-موشکی-و-پهپاد.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105874-حمله-گسترده-موشکی-و-پهپاد.html</guid>
+      <pubDate>Wed, 16 Dec 2026 06:17:00 GMT</pubDate>
+      <description>🔶وزارت دفاع روسیه اعلام کرد که نیروهای روسیه یک حمله گسترده موشکی و پهپادی به تأسیسات صنایع نظامی و انرژی که برای پشتیبانی از نیروهای اوکراینی استفاده می‌شوند، در کی‌یف، خارکوف، دنیپروپتروفسک و مناطق سومی و دنیپروپتروفسک انجام دادند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105874.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105874.jpg" medium="image" />
+    </item>
     <item>
       <title>وزارت دفاع روسیه: سامانه‌های پرتاب «یارس» به مسیرهای گشت‌زنی رزمی در سیبری (روسیه) اعزام شدند</title>
       <link>https://sputnikiran.github.io/news/105873-وزارت-دفاع-روسیه-سامانهها.html</link>
@@ -452,15 +461,6 @@
       <description>▫️سرگئی شایگو، دبیر شورای امنیت فدراسیون روسیه در مقاله اى براى اسپوتنيك با عنوان “ذخایر راهبردی منابع و امنیت ملی” نوشت: در مصر و چین باستان، یونان و روم انبارهای…</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105816.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105816.jpg" medium="image" />
-    </item>
-    <item>
-      <title>کیم جونگ اون از آمادگی رزمی نیروهای هسته‌ای کره شمالی مطلع شد</title>
-      <link>https://sputnikiran.github.io/news/105814-کیم-جونگ-اون-از-آمادگی-رز.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105814-کیم-جونگ-اون-از-آمادگی-رز.html</guid>
-      <pubDate>Tue, 15 Dec 2026 05:48:00 GMT</pubDate>
-      <description>🔸ایالات متحده و کره جنوبی پیش از این بیانیه‌ای مبنی بر ایجاد یک گروه برنامه‌ریزی هسته‌ای صادر کرده بودند. به گزارش خبرگزاری مرکزی کره شمالی، این بیانیه به «فعالیت‌های هسته‌ای شتاب‌یافته» پیونگ یانگ انگیزه داد و «ضرورت و فوریت آنها را برجسته کرد». 🔸وزارت امور خارجه کره شمالی، به عنوان یادآوری، ایالات متحده و کره جنوبی را اهداف دائمی نیروهای هسته‌ای خود خواند. کره شمالی همچنین تهدید کرد که پایگاه‌های موشک‌های دوربرد ژاپن در هوکایدو را با سلاح‌های استراتژیک هدف قرار خواهد داد. 🛰 Sputnik Iran | R</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105814.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105814.jpg" medium="image" />
     </item>
   </channel>
 </rss>
