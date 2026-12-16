@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:18:35 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:20:07 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>رسانه: یک فلسطینی در نتیجه حمله هوایی اسرائیل به اردوگاه پناهندگان «نصیرات» در مرکز نوار غزه کشته شد</title>
+      <link>https://sputnikiran.github.io/news/105893-رسانه-یک-فلسطینی-در-نتیجه.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105893-رسانه-یک-فلسطینی-در-نتیجه.html</guid>
+      <pubDate>Wed, 16 Dec 2026 12:18:00 GMT</pubDate>
+      <description>🔶پیش‌تر وزارت بهداشت نوار غزه اعلام کرده بود که شمار کل کشته‌شدگان از آغاز جنگ به 74,906 نفر رسیده و 176,616 نفر دیگر نیز زخمی شده‌اند. ویدیو – شبکه‌های اجتماعی. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105893.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105893.jpg" medium="image" />
+    </item>
     <item>
       <title>کوشنر و ویتکاف وارد گومل شدند، جایی که قرار است امروز تبادل اسرای جنگی روس و اوکراینی انجام شود</title>
       <link>https://sputnikiran.github.io/news/105892-کوشنر-و-ویتکاف-وارد-گومل.html</link>
@@ -450,15 +459,6 @@
       <description>▫️علی اصغر شفیعیان، مشاور رسانه ایی دفتر رئیس جمهور و مدیر مسئول انصاف نیوز ، در گفتگوی اختصاصی با اسپوتنیک گفت: به‌هرحال دشمنی که به ایران حمله کرد، انتظار داشت خیلی به سرعت ایران با مشکل منابع مواجه شود... فکر می‌کنم در این زمینه تجربه ایران خیلی می‌تواند مفید باشد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105836.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105836.jpg" medium="image" />
-    </item>
-    <item>
-      <title>کاظمی به اسپوتنیک: «پیگیر هستیم که در مورد جنایت اتفاق افتاده علیه ایران عدالت‌خواهی را انجام دهیم»</title>
-      <link>https://sputnikiran.github.io/news/105835-کاظمی-به-اسپوتنیک-پیگیر-ه.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105835-کاظمی-به-اسپوتنیک-پیگیر-ه.html</guid>
-      <pubDate>Tue, 15 Dec 2026 12:47:00 GMT</pubDate>
-      <description>سید علی کاظمی، سخنگوی قوه قضائیه، در گفتگوی اختصاصی با اسپوتنیک گفت که در نتیجه تلاش‌های قوه قضائیه مراجع بین‌المللی که در مرحله اول وقوع جنایت در میناب را رد می‌کردند، مجبور به تثبیت این حقایق شدند 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105835.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105835.jpg" medium="image" />
     </item>
   </channel>
 </rss>
