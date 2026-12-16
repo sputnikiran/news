@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:18:31 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:19:12 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>ترامپ: زلنسکی باید انتخابات برگزار کند و از قدرت کناره‌گیری کند</title>
+      <link>https://sputnikiran.github.io/news/105871-ترامپ-زلنسکی-باید-انتخابا.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105871-ترامپ-زلنسکی-باید-انتخابا.html</guid>
+      <pubDate>Wed, 16 Dec 2026 05:18:00 GMT</pubDate>
+      <description>سایر اظهارات رئیس‌جمهور آمریکا درباره اوکراین: 🔶 به کی‌یف یادآوری کرد که در ایالات متحده، انتخابات حتی در دوران درگیری‌های نظامی نیز برگزار شده است. 🔶پوتین بیش از زلنسکی به دستیابی به یک توافق (حل‌وفصل مناقشه) تمایل دارد. 🔶 زلنسکی به دلیل پول‌هایی که از اروپا می‌رسد، خواهان توافق نیست. 🔶 زلنسکی خواسته‌های غیرقابل‌اجرایی درباره «بازپس‌گیری» کریمه و عضویت اوکراین در ناتو مطرح کرده است. 🔶 همه در ناتو می‌دانستند که اوکراین عضو این ائتلاف نخواهد شد؛ این مسئله مدت‌ها پیش حل شده بود. 🔶 در دوران ز</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105871.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105871.jpg" medium="image" />
+    </item>
     <item>
       <title>استقرار</title>
       <link>https://sputnikiran.github.io/news/105868-استقرار.html</link>
@@ -452,15 +461,6 @@
       <description>به اروپایی‌ها گفت که زلنسکی مانع توافق بر سر اوکراین می‌شود 🔸به گفته یک منبع دیپلماتیک ناشناس، ترامپ در جریان یک ناهار خصوصی پس از جلسه عمومی در این نشست، تمایل آشکار خود را برای یافتن راهی برای صلح پایدار در اوکراین نشان داد. او زلنسکی را به عنوان مانع اصلی برای رسیدن به توافق به تصویر کشید. 🔸این دیپلمات خاطرنشان کرد: «رئیس جمهور آمریکا اظهار داشت که زلنسکی خواسته‌های بیش از حد رادیکالی مطرح می‌کند.» 🔸روز دوشنبه، پوتین از طریق ارتباط ویدیویی در نشست گروه 20 شرکت کرد که در 14 و 15 دسامبر در م</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105812.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105812.jpg" medium="image" />
-    </item>
-    <item>
-      <title>شویگو: روسیه ذخایر استراتژیک بریکس و سازمان همکاری شانگهای را برای محافظت از جنوب جهان در برابر بحران‌ها پیشنهاد می‌دهد</title>
-      <link>https://sputnikiran.github.io/news/105811-شویگو-روسیه-ذخایر-استراتژ.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105811-شویگو-روسیه-ذخایر-استراتژ.html</guid>
-      <pubDate>Tue, 15 Dec 2026 05:18:00 GMT</pubDate>
-      <description>🛰سرگئی شویگو، دبیر شورای امنیت روسیه، در مقاله خود برای اسپوتنیک با عنوان «ذخایر منابع و امنیت ملی» فاش کرد که این پیشنهاد، ذخایر مشترک مواد غذایی، منابع انرژی، مواد حیاتی، داروها و کالاهای اساسی را در نظر می‌گیرد. 🛰این مکانیسم، لایه‌ای اضافی از حفاظت جمعی را در زمانی که بحرانی از توانایی‌های یک کشور فراتر می‌رود، فراهم می‌کند. «مهم است اطمینان حاصل شود که ذخایر بین‌المللی نه به عنوان ابزاری برای نفوذ ژئوپلیتیکی، بلکه به عنوان یک مکانیسم بیمه بی‌طرف برای بحران‌های حاد جهانی، فجایع آب و هوایی و</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105811.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105811.jpg" medium="image" />
     </item>
   </channel>
 </rss>
