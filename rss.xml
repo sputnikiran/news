@@ -5,13 +5,20 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:18:41 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:48:27 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>سپاه: انفجار چهارمین نفتکش متخلف در تنگه هرمز؛ هشدار جدی به شناورهای متخلف</title>
+      <link>https://sputnikiran.github.io/news/105987-سپاه-انفجار-چهارمین-نفتکش.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105987-سپاه-انفجار-چهارمین-نفتکش.html</guid>
+      <pubDate>Thu, 17 Dec 2026 20:47:00 GMT</pubDate>
+      <description>روابط عمومی نیروی دریایی سپاه پاسداران انقلاب اسلامی: 🔶 طی ساعات گذشته، دو فروند نفتکش متخلف در محدوده شرق تنگه هرمز و شمال بندر خصب، بر اثر برخورد با مین‌های دریایی دچار انفجار شدید و آتش‌سوزی شدند. بدین‌ترتیب، از ابتدای امروز تاکنون، شمار نفتکش‌هایی که هنگام تلاش برای عبور از مسیرهای جعلی و غیرمجاز تنگه هرمز گرفتار انفجار شده‌اند، به چهار فروند رسید. این دو نفتکش نیز با اعتماد به وعده‌های فرماندهان آمریکایی و تحت پوشش جنگنده‌های ارتش این کشور، درصدد عبور پنهانی از تنگه هرمز بودند؛ اما اسکورت </description>
+    </item>
     <item>
       <title>وزیر دفاع روسیه: ناتو برای وارد کردن شکست راهبردی به روسیه آماده جنگ می‌شود؛ سخن از بازه زمانی در دهه</title>
       <link>https://sputnikiran.github.io/news/105986-وزیر-دفاع-روسیه-ناتو-برای.html</link>
@@ -446,15 +453,6 @@
       <description>👊 🪖اپراتورهای پهپاد تهاجمی از گروه &amp;quot;شمال&amp;quot; ارتش روسیه مراکز کنترل پهپاد دشمن، آنتن‌های ارتباطی و پست‌های فرماندهی را در منطقه سومی نابود کردند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105927.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105927.jpg" medium="image" />
-    </item>
-    <item>
-      <title>کار نیکوی ماهیگیران عمانی برای نجات لاک پشت های گرفتار</title>
-      <link>https://sputnikiran.github.io/news/105926-کار-نیکوی-ماهیگیران-عمانی.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105926-کار-نیکوی-ماهیگیران-عمانی.html</guid>
-      <pubDate>Wed, 16 Dec 2026 20:47:00 GMT</pubDate>
-      <description>▫️یک ویدئوی غیرمعمولی از عمان... گروهی از ماهیگیران عمانی، هنگام ماهیگیری سنتی در ساحل با استفاده از تورهای بزرگ، تعداد زیادی لاک‌پشت دریایی کوچک را که به همراه ماهی‌ها در تورها گرفتار شده بودند، کشف کردند. ▫️ماهیگیران آنها را به صورت دستی از تورها جدا و جمع‌آوری کردند، سپس با دقت آنها را دوباره به دریا رها کردند تا حیات وحش دریایی حفظ شود. ▫️ویدئو: شبکه ‌های اجتماعی 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105926.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105926.jpg" medium="image" />
     </item>
   </channel>
 </rss>
