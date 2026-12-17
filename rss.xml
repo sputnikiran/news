@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:18:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:48:49 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>ولادیمیر پوتین از تشکیلات غربی خواست که «آرام بگیرند و دست از تحریک روسیه بردارند</title>
+      <link>https://sputnikiran.github.io/news/105973-ولادیمیر-پوتین-از-تشکیلات.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105973-ولادیمیر-پوتین-از-تشکیلات.html</guid>
+      <pubDate>Thu, 17 Dec 2026 15:47:00 GMT</pubDate>
+      <description>» 🔶ولادیمیر پوتین خاطرنشان کرد که فدراسیون روسیه قصد حمله به هیچ‌کس را ندارد، اما برای دفع هرگونه تجاوز علیه خود آمادگی دارد. 🔶رئیس‌جمهور روسیه اظهار داشت که این کشور برای گفتگو با غرب آمادگی دارد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105973.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105973.jpg" medium="image" />
+    </item>
     <item>
       <title>وزیر دفاع روسیه: تحویل موشک‌های هایپرسونیک در</title>
       <link>https://sputnikiran.github.io/news/105972-وزیر-دفاع-روسیه-تحویل-موش.html</link>
@@ -446,15 +455,6 @@
       <description>مسعود پزشکیان رئیس جمهور ایران افزود: هم رهبر شهید و هم رهبر فعلی، بر پایان وضعیت نه جنگ نه صلح تأکید دارند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105911.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105911.jpg" medium="image" />
-    </item>
-    <item>
-      <title>عراق درخواست واشنگتن برای بستن تقریباً تمام گذرگاه‌های مرزی خود با ایران را علناً رد کرد</title>
-      <link>https://sputnikiran.github.io/news/105910-عراق-درخواست-واشنگتن-برای.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105910-عراق-درخواست-واشنگتن-برای.html</guid>
-      <pubDate>Wed, 16 Dec 2026 16:17:00 GMT</pubDate>
-      <description>▫️بغداد اعلام کرد که این سیاست آمریکاست، نه عراق، و بغداد «ابزار هیچ کشوری نیست». ▫️فواد حسین، وزیر امور خارجه عراق ، خسارات این کشور از جنگ را 60 میلیارد دلار تخمین زد و روشن کرد که بغداد قصد ندارد از اقتصاد عراق برای پرداخت هزینه فشار بر تهران استفاده کند. ▫️کمیک هوش مصنوعی اسپوتنیک 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105910.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105910.jpg" medium="image" />
     </item>
   </channel>
 </rss>
