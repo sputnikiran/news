@@ -5,13 +5,40 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:49:37 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:49:21 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>اخبار مهم جهان در روز پنجشنبه،</title>
+      <link>https://sputnikiran.github.io/news/105948-اخبار-مهم-جهان-در-روز-پنج.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105948-اخبار-مهم-جهان-در-روز-پنج.html</guid>
+      <pubDate>Thu, 17 Dec 2026 09:48:00 GMT</pubDate>
+      <description>دسامبر 🔸ترامپ از پوتین بابت بزرگترین تبادل اسرای روسیه و اوکراین تشکر کرد 🔸اتحادیه اروپا تصمیم گیری در مورد بودجه بیشتر برای اوکراین را به تعویق انداخت 🔸مجمع عمومی سازمان ملل قطعنامه مبارزه با ستایش نازیسم را دوباره تصویب کرد 🔸رسانه ها: بریتانیا عملیاتی را با هدف بی ثبات کردن روسیه در داخل این کشور انجام می دهد 🔸هشدار ارتش ایران: بدون مجوز ایران از تنگهٔ هرمز عبور کنید 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105948.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105948.jpg" medium="image" />
+    </item>
+    <item>
+      <title>چگونه ارتش توپخانه روسیه مواضع اوکراین را منهدم می کند؟</title>
+      <link>https://sputnikiran.github.io/news/105947-چگونه-ارتش-توپخانه-روسیه.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105947-چگونه-ارتش-توپخانه-روسیه.html</guid>
+      <pubDate>Thu, 17 Dec 2026 09:48:00 GMT</pubDate>
+      <description>سامانه‌های موشکی پرتاب چندگانه «گراد» روسیه با موفقیت دو موضع مستحکم نیروهای اوکراینی را در منطقه شهری اسلاویانسک-کراماتورسک هدف قرار دادند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105947.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105947.jpg" medium="image" />
+    </item>
+    <item>
+      <title>شمار جان‌باختگان انفجار در یک معدن زغال‌سنگ در هند به</title>
+      <link>https://sputnikiran.github.io/news/105946-شمار-جانباختگان-انفجار-در.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105946-شمار-جانباختگان-انفجار-در.html</guid>
+      <pubDate>Thu, 17 Dec 2026 09:48:00 GMT</pubDate>
+      <description>نفر افزایش یافت 🔸به گزارش «نیو ایندین اکسپرس» و به نقل از مقامات دولتی، ممکن است همچنان تا 29 نفر دیگر زیر آوار گرفتار باشند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105946.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105946.jpg" medium="image" />
+    </item>
     <item>
       <title>هشدار سخنگوی ارتش ایران: بدون مجوز ایران از تنگهٔ هرمز عبور نکنید</title>
       <link>https://sputnikiran.github.io/news/105945-هشدار-سخنگوی-ارتش-ایران-ب.html</link>
@@ -430,33 +457,6 @@
       <description>مهم‌ترین موارد نشست خبری جدید وزارت دفاع روسیه: 🔶 سامانه‌های پدافند هوایی روسیه در طول شبانه‌روز گذشته 3 موشک کروز «فلامینگو» و 418 پهپاد نیروهای مسلح اوکراین را سرنگون کردند؛ 🔶 نیروهای مسلح اوکراین در نتیجه اقدامات گروه‌های نیروهای روسیه در طول یک شبانه‌روز حدود 990 نظامی را از دست دادند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105890.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105890.jpg" medium="image" />
-    </item>
-    <item>
-      <title>ربات‌های انسان‌نمای نظامی هند؛ گامی در جهت به‌کارگیری هوش مصنوعی در نیروهای مسلح</title>
-      <link>https://sputnikiran.github.io/news/105889-رباتهای-انساننمای-نظامی-ه.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105889-رباتهای-انساننمای-نظامی-ه.html</guid>
-      <pubDate>Wed, 16 Dec 2026 10:48:00 GMT</pubDate>
-      <description>🔶هند ربات‌های انسان‌نمای مسلح را برای اهداف نظامی معرفی کرد. این دستاورد جدید پیشرفت فناوری‌های هندی در حوزه رباتیک نظامی و هوش مصنوعی را نشان می‌دهد. 🔶به گزارش رسانه‌ها، هند توجه فزاینده‌ای به به‌کارگیری سامانه‌های خودمختار و هوش مصنوعی در نیروهای مسلح دارد و آن‌ها را عنصری مهم در نبردهای آینده می‌داند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105889.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105889.jpg" medium="image" />
-    </item>
-    <item>
-      <title>معاون نخست‌وزیر فدراسیون روسیه: ما همکاری با قرقیزستان را در حوزه انرژی ادامه می‌دهیم</title>
-      <link>https://sputnikiran.github.io/news/105887-معاون-نخستوزیر-فدراسیون-ر.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105887-معاون-نخستوزیر-فدراسیون-ر.html</guid>
-      <pubDate>Wed, 16 Dec 2026 10:18:00 GMT</pubDate>
-      <description>🔶در ماه فوریه، سرگئی تسیویلف، وزیر انرژی روسیه، اظهار داشت که شرکت‌های روسی در حال ارزیابی چشم‌انداز ساخت نیروگاه‌های خورشیدی و بادی در ایران به صورت کامل با ظرفیت کلی حداقل…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105887.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105887.jpg" medium="image" />
-    </item>
-    <item>
-      <title>مدینسکی: امروز، در چارچوب بزرگترین تبادل میان روسیه و اوکراین، بیش از</title>
-      <link>https://sputnikiran.github.io/news/105886-مدینسکی-امروز،-در-چارچوب.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105886-مدینسکی-امروز،-در-چارچوب.html</guid>
-      <pubDate>Wed, 16 Dec 2026 10:17:00 GMT</pubDate>
-      <description>نظامی روس به کشور بازمی‌گردند 🔶ولادیمیر مدینسکی، دستیار رئیس جمهور روسیه، خاطرنشان کرد که روسیه همواره برای تک‌تک سربازان خود مبارزه می‌کند. «می‌خواهم تأکید کنم که ما تمام اسرای خود…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105886.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105886.jpg" medium="image" />
     </item>
   </channel>
 </rss>
