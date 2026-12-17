@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:19:33 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:49:02 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>نخست‌وزیر اسلواکی: در اتحادیه اروپا سیاستمداران زیادی خواهان صلح نیستند</title>
+      <link>https://sputnikiran.github.io/news/105982-نخستوزیر-اسلواکی-در-اتحاد.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105982-نخستوزیر-اسلواکی-در-اتحاد.html</guid>
+      <pubDate>Thu, 17 Dec 2026 18:48:00 GMT</pubDate>
+      <description>🔶رابرت فیتسو، نخست‌وزیر اسلواکی، اعلام کرد که نشست سران اتحادیه اروپا در روز چهارشنبه در سایه اظهارات دونالد ترامپ، رئیس‌جمهور آمریکا، برگزار شد که گفت اوکراین خواهان صلح نیست. 🔶به گفته فیتسو، در خود اتحادیه اروپا نیز سیاستمداران زیادی وجود دارند که خواهان صلح نیستند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105982.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105982.jpg" medium="image" />
+    </item>
     <item>
       <title>کارشناس: روسیه با توانمندی‌های نظامی رو به رشد وارد سال</title>
       <link>https://sputnikiran.github.io/news/105981-کارشناس-روسیه-با-توانمندی.html</link>
@@ -446,15 +455,6 @@
       <description>ای&amp;quot; (Su-57E) روسیه ▫️به گفته سرگئی چمزوف، مدیرعامل شرکت &amp;quot;روستخ&amp;quot;، روسیه در حال گسترش تولید و ارتقاء Su-57E است و همزمان با شروع قراردادهای صادراتی با مشتریان خارجی جدید، این جنگنده را ارتقا می‌دهد. ▫️این جنگنده که برای نبردهای هوایی، زمینی و دریایی طراحی شده است، فناوری رادارگریزی، سرعت 2 ماخ (دو برابر سرعت صوت)، اویونیک پیشرفته و سیستم‌های هوشمند برای کمک به خلبان را با هم ترکیب می‌کند. #داده_نمایی 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105922.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105922.jpg" medium="image" />
-    </item>
-    <item>
-      <title>نیروهای مسلح اوکراین به مرکز آموزشی نیروگاه هسته‌ای زاپاروژیه حمله کردند</title>
-      <link>https://sputnikiran.github.io/news/105921-نیروهای-مسلح-اوکراین-به-م.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105921-نیروهای-مسلح-اوکراین-به-م.html</guid>
-      <pubDate>Wed, 16 Dec 2026 18:18:00 GMT</pubDate>
-      <description>▫️در این نیروگاه گزارش دادند که این مرکز دارای یک شبیه‌ساز منحصر به فرد تجهیزات رآکتور است که در نوع خود در جهان بی‌نظیر است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105921.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105921.jpg" medium="image" />
     </item>
   </channel>
 </rss>
