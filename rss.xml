@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 17 Dec 2026 06:18:36 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:48:19 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>مجمع عمومی سازمان ملل قطعنامه دیگری را در خصوص مقابله با تجلیل از نازیسم تصویب کرد</title>
+      <link>https://sputnikiran.github.io/news/105937-مجمع-عمومی-سازمان-ملل-قطع.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105937-مجمع-عمومی-سازمان-ملل-قطع.html</guid>
+      <pubDate>Thu, 17 Dec 2026 06:47:00 GMT</pubDate>
+      <description>🔸در تاریخ 16 دسامبر، طی نشست عمومی هشتاد و یکمین اجلاس مجمع عمومی سازمان ملل متحد، قطعنامه‌ای با عنوان «مقابله با تجلیل از نازیسم، نئونازیسم و سایر اقداماتی که به دامن زدن به اشکال امروزی نژادپرستی، تبعیض نژادی، بیگانه‌هراسی و عدم تحملِ مرتبط با آن‌ها کمک می‌کنند» به ابتکار روسیه به تصویب رسید. این قطعنامه با حمایت مشترک 45 کشور از تمامی مناطق جهان ارائه شد. نتایج رأی‌گیری: ☑️ موافق — 123 ❌ مخالف — 53 🟡 ممتنع — 8 مفاد کلیدی: 🔸محکومیت تجلیل از نازیسم، از جمله گرامیداشت اعضای «اس‌اس» (SS) و «وا</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105937.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105937.jpg" medium="image" />
+    </item>
     <item>
       <title>چگونه فک ریش‌دار چگونه روی خشکی حرکت می‌کند؟</title>
       <link>https://sputnikiran.github.io/news/105936-چگونه-فک-ریشدار-چگونه-روی.html</link>
@@ -446,15 +455,6 @@
       <description>🔶اسرا به گذرگاه مرزی «نووایا گوتا» منتقل خواهند شد تا فرآیند تبادل در آنجا انجام شود. ▫️فرستادگان ویژه رئیس‌جمهور آمریکا، استیو ویتکاف و جارد کوشنر، بر این روند نظارت…</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105881.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105881.jpg" medium="image" />
-    </item>
-    <item>
-      <title>زاخارووا: دولت ترامپ به اوکراینی‌سازی دستور کار گروه</title>
-      <link>https://sputnikiran.github.io/news/105880-زاخارووا-دولت-ترامپ-به-او.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105880-زاخارووا-دولت-ترامپ-به-او.html</guid>
-      <pubDate>Wed, 16 Dec 2026 08:47:00 GMT</pubDate>
-      <description>پایان داد 🔶به گفته ماریا زاخارووا، سخنگوی رسمی وزارت امور خارجه روسیه، در سال‌های اخیر تقریباً هر بحثی در این مجمع به «حرف U» خلاصه می‌شد. پشت سیاسی‌کردن این مجمع، دولت پیشین آمریکا قرار داشت: «بسیاری تصور می‌کردند که دولت فعلی نیز همان مسیر را در پیش خواهد گرفت، همان راه هموار را، اما او راه خودش را رفت. و باید حق را ادا کرد و باید این را پذیرفت. 🔶 سخنگوی رسمی وزارت امور خارجه روسیه خاطرنشان کردکه بازگشت گروه 20 به دستور کار اقتصادی، خشم شدید نخبگان اولترالیبرال غربی را برانگیخت، نخبگانی که ن</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105880.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105880.jpg" medium="image" />
     </item>
   </channel>
 </rss>
