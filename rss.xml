@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:48:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:19:25 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>دختری</title>
+      <link>https://sputnikiran.github.io/news/105974-دختری.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105974-دختری.html</guid>
+      <pubDate>Thu, 17 Dec 2026 16:18:00 GMT</pubDate>
+      <description>ساله از ون مدرسه به جاده پرت شد و به‌طور معجزه‌آسایی نجات یافت 🚘در ون مدرسه‌ای که دانش‌آموزان را پس از پایان درس به خانه‌هایشان می‌رساند، بیش از 15 دانش‌آموز حضور داشتند. در یک لحظه، درِ خودرو باز شد و دختر به سطح جاده افتاد. 🛺در تصاویری که این حادثه ترسناک را ثبت کرده، دیده می‌شود که کودک دقیقاً جلوی اتوبوسی که از کنارش می‌گذشت افتاد — تا برخورد فقط چند سانتی‌متر فاصله بود. ویدیو: شبکه‌های اجتماعی. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105974.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105974.jpg" medium="image" />
+    </item>
     <item>
       <title>ولادیمیر پوتین از تشکیلات غربی خواست که «آرام بگیرند و دست از تحریک روسیه بردارند</title>
       <link>https://sputnikiran.github.io/news/105973-ولادیمیر-پوتین-از-تشکیلات.html</link>
@@ -446,15 +455,6 @@
       <description>▫️به گزارش کانال 12 تلویزیون اسرائیل، گلوله اسرائیل به طور غیرعمدی به یک موضع سازمان ملل در جنوب سوریه که توسط یک گردان از صلح‌بانان نپالی اشغال شده بود، اصابت…</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105913.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105913.jpg" medium="image" />
-    </item>
-    <item>
-      <title>پزشکیان: بعد از اینکه دشمنان از شکست ما ناامید شوند، از موضع برابر با آنها مذاکره می‌کنیم</title>
-      <link>https://sputnikiran.github.io/news/105911-پزشکیان-بعد-از-اینکه-دشمن.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105911-پزشکیان-بعد-از-اینکه-دشمن.html</guid>
-      <pubDate>Wed, 16 Dec 2026 16:47:00 GMT</pubDate>
-      <description>مسعود پزشکیان رئیس جمهور ایران افزود: هم رهبر شهید و هم رهبر فعلی، بر پایان وضعیت نه جنگ نه صلح تأکید دارند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105911.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105911.jpg" medium="image" />
     </item>
   </channel>
 </rss>
