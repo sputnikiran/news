@@ -5,13 +5,36 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:49:33 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:18:34 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>وزیر دفاع روسیه: تحویل موشک‌های هایپرسونیک در</title>
+      <link>https://sputnikiran.github.io/news/105972-وزیر-دفاع-روسیه-تحویل-موش.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105972-وزیر-دفاع-روسیه-تحویل-موش.html</guid>
+      <pubDate>Thu, 17 Dec 2026 15:17:00 GMT</pubDate>
+      <description>به میزان 2.5 برابر افزایش می‌یابد 🔶به گفته آندری بلوسوف، وزیر دفاع روسیه، تولید انبوه سامانه مجهز به موشک هایپرسونیک «کامرتون» آغاز می‌شود. 🔶از سال 2029، موشک‌های هایپرسونیک جدید با پایگاه هوایی وارد خدمت خواهند شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+    </item>
+    <item>
+      <title>وزیر دفاع روسیه: ناتو برای وارد کردن شکست راهبردی به روسیه آماده جنگ می‌شود؛ سخن از بازه زمانی در دهه</title>
+      <link>https://sputnikiran.github.io/news/105971-وزیر-دفاع-روسیه-ناتو-برای.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105971-وزیر-دفاع-روسیه-ناتو-برای.html</guid>
+      <pubDate>Thu, 17 Dec 2026 15:17:00 GMT</pubDate>
+      <description>است 🔶آندری بلوسوف، وزیر دفاع روسیه، تأکید کرد که تهدید این ائتلاف، افزایش متناسب توان رزمی ارتش روسیه در برخی محورها را ضروری می‌کند. 🔶وی افزود که باید از محاصره استان کالینینگراد جلوگیری شود و نقشه‌های ناتو برای تجاوز مسلحانه خنثی گردد. 🔶آندری بلوسوف، وزیر دفاع روسیه، در نشست گسترده هیئت‌رئیسه وزارت دفاع روسیه گفت: «تحلیل وضعیت نظامی-سیاسی نشان می‌دهد که کشورهای ناتو به‌طور فشرده برای جنگ تمام‌عیار با فدراسیون روسیه آماده می‌شوند.» 🔶در این نشست ولادیمیر پوتین، رئیس‌جمهور روسیه، نیز شرکت داش</description>
+    </item>
+    <item>
+      <title>گزارش وزیر دفاع روسیه از وضعیت جبهه؛ آزادسازی بیش از</title>
+      <link>https://sputnikiran.github.io/news/105970-گزارش-وزیر-دفاع-روسیه-از.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105970-گزارش-وزیر-دفاع-روسیه-از.html</guid>
+      <pubDate>Thu, 17 Dec 2026 15:17:00 GMT</pubDate>
+      <description>شهرک آندری بلوسوف، وزیر دفاع روسیه، درباره وضعیت در منطقه عملیات نظامی ویژه گزارش داد: 🔶 طول نوار امنیتی در شمال‌شرق اوکراین 600 کیلومتر و عمق آن در برخی بخش‌ها تا 36 کیلومتر است. 🔶 نیروهای روسیه تنها در 10 کیلومتری سومی و 18 کیلومتری خارکوف قرار دارند. 🔶 گروه نیروهای «غرب» آزادسازی کامل جمهوری خلق لوگانسک را به پایان رسانده و تجمع اسلاویانسک-کراماتورسک را از شمال مسدود کرده است. 🔶 یگان‌های پیشروی گروه جنوبی کمتر از یک کیلومتر با کراماتورسک فاصله دارند. 🔶 آزادسازی نیکولایفکا – عنصر کلیدی دف</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105970.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105970.jpg" medium="image" />
+    </item>
     <item>
       <title>پوتین: استقرار «سارمات» قدرت نیروهای هسته‌ای روسیه را به‌طور چشمگیری افزایش می‌دهد  ولادیمیر پوتین، رئیس جمهور روسیه:</title>
       <link>https://sputnikiran.github.io/news/105969-پوتین-استقرار-سارمات-قدرت.html</link>
@@ -432,31 +455,6 @@
       <description>▫️بغداد اعلام کرد که این سیاست آمریکاست، نه عراق، و بغداد «ابزار هیچ کشوری نیست». ▫️فواد حسین، وزیر امور خارجه عراق ، خسارات این کشور از جنگ را 60 میلیارد دلار تخمین زد و روشن کرد که بغداد قصد ندارد از اقتصاد عراق برای پرداخت هزینه فشار بر تهران استفاده کند. ▫️کمیک هوش مصنوعی اسپوتنیک 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105910.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105910.jpg" medium="image" />
-    </item>
-    <item>
-      <title>تحلیلگران: روسیه احتمالاً حملات خود به کارخانه موشک سازی &amp;quot;یوژماش&amp;quot; اوکراین را برای جلوگیری از بازسازی آن ادامه خواهد داد</title>
-      <link>https://sputnikiran.github.io/news/105909-تحلیلگران-روسیه-احتمالاً.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105909-تحلیلگران-روسیه-احتمالاً.html</guid>
-      <pubDate>Wed, 16 Dec 2026 15:48:00 GMT</pubDate>
-      <description>▫️الکساندر سینیوگین، کارشناس نظامی، در مصاحبه با اسپوتنیک در مورد بیانیه 16 دسامبر وزارت دفاع روسیه مبنی بر حمله نیروهای روسیه به کارخانه یوژماش که موتورهای موشک سوخت جامد برای سیستم‌های موشکی &amp;quot;ساپسان&amp;quot; و &amp;quot;گروم&amp;quot; اوکراین تولید می‌کند، اظهار داشت: حملات به یک مجتمع صنعتی در مقیاس یوژماش، ضربه قابل توجهی به پایگاه صنعتی و قابلیت‌های تولیدی اوکراین وارد می‌کند. ▫️حدود 70 شرکت اوکراینی در تولید موشک بالستیک &amp;quot;ساپسان&amp;quot; مشارکت دارند، در حالی که یوژماش به عنوان یک سایت مونتاژ </description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105909.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105909.jpg" medium="image" />
-    </item>
-    <item>
-      <title>روسیه کشتی حامل محموله نظامی اوکراین را در دریای سیاه هدف قرار داد</title>
-      <link>https://sputnikiran.github.io/news/105908-روسیه-کشتی-حامل-محموله-نظ.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105908-روسیه-کشتی-حامل-محموله-نظ.html</guid>
-      <pubDate>Wed, 16 Dec 2026 15:48:00 GMT</pubDate>
-      <description>▫️وزارت دفاع روسیه اعلام کرد که یک کشتی باری حامل محموله‌های نظامی برای اوکراین در دریای سیاه هدف قرار گرفت. ▫️این وزارتخانه افزود، پل&amp;quot;وانتووی&amp;quot; مورد استفاده برای انتقال سلاح و تجهیزات نظامی نیروهای مسلح اوکراین در منطقه زاپاروژیه نیز هدف قرار گرفت. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105908.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105908.jpg" medium="image" />
-    </item>
-    <item>
-      <title>رسانه: دو صلح‌بان سازمان ملل در اثر اصابت تصادفی گلوله توپ ارتش اسرائیل در جنوب سوریه کشته شدند</title>
-      <link>https://sputnikiran.github.io/news/105907-رسانه-دو-صلحبان-سازمان-مل.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105907-رسانه-دو-صلحبان-سازمان-مل.html</guid>
-      <pubDate>Wed, 16 Dec 2026 15:18:00 GMT</pubDate>
-      <description>▫️به گزارش کانال 12 تلویزیون اسرائیل، گلوله اسرائیل به طور غیرعمدی به یک موضع سازمان ملل در جنوب سوریه که توسط یک گردان از صلح‌بانان نپالی اشغال شده بود، اصابت کرد. ▫️ارتش اسرائیل با ابراز تاسف از حمله به تأسیسات سازمان ملل در منطقه کوه هرمون سوریه، اعلام کرد که به سازمان ملل پیشنهاد کمک پزشکی و تخلیه ساکنان را در صورت لزوم داده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
     </item>
   </channel>
 </rss>
