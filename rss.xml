@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 17 Dec 2026 19:49:54 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:18:41 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>وزیر دفاع روسیه: ناتو برای وارد کردن شکست راهبردی به روسیه آماده جنگ می‌شود؛ سخن از بازه زمانی در دهه</title>
+      <link>https://sputnikiran.github.io/news/105986-وزیر-دفاع-روسیه-ناتو-برای.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105986-وزیر-دفاع-روسیه-ناتو-برای.html</guid>
+      <pubDate>Thu, 17 Dec 2026 20:17:00 GMT</pubDate>
+      <description>است 🔶آندری بلوسوف، وزیر دفاع روسیه، تأکید کرد که تهدید این ائتلاف، افزایش متناسب توان رزمی ارتش روسیه در برخی محورها را ضروری می‌کند. 🔶وی افزود که باید…</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105986.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105986.jpg" medium="image" />
+    </item>
     <item>
       <title>عراقچی: ما کشورهای همسایه را زیر نظر داریم تا با فشار اقتصادی مقابله کنیم</title>
       <link>https://sputnikiran.github.io/news/105985-عراقچی-ما-کشورهای-همسایه.html</link>
@@ -446,15 +455,6 @@
       <description>▫️یک ویدئوی غیرمعمولی از عمان... گروهی از ماهیگیران عمانی، هنگام ماهیگیری سنتی در ساحل با استفاده از تورهای بزرگ، تعداد زیادی لاک‌پشت دریایی کوچک را که به همراه ماهی‌ها در تورها گرفتار شده بودند، کشف کردند. ▫️ماهیگیران آنها را به صورت دستی از تورها جدا و جمع‌آوری کردند، سپس با دقت آنها را دوباره به دریا رها کردند تا حیات وحش دریایی حفظ شود. ▫️ویدئو: شبکه ‌های اجتماعی 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105926.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105926.jpg" medium="image" />
-    </item>
-    <item>
-      <title>برنهام با اشاره به عدم شفافیت و وضوح سیاسی در اروپا، بازگشت بریتانیا به اتحادیه اروپا را زیر سوال می‌برد</title>
-      <link>https://sputnikiran.github.io/news/105925-برنهام-با-اشاره-به-عدم-شف.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105925-برنهام-با-اشاره-به-عدم-شف.html</guid>
-      <pubDate>Wed, 16 Dec 2026 20:17:00 GMT</pubDate>
-      <description>▫️اندی برنهام، نخست وزیر بریتانیا، گفت که دیگر نمی‌تواند &amp;quot;با قطعیت&amp;quot; بگوید که می‌خواهد در طول عمرش شاهد بازگشت بریتانیا به اتحادیه اروپا باشد. او انتخابات پیش رو و تغییر اوضاع سیاسی در این قاره را از دلایل این امر ذکر کرد. او خاطرنشان کرد: &amp;quot;نمی‌دانم سال 2027 برای اروپا چه چیزهایی را در بر دارد. انتخابات مهمی در پیش است، به ویژه در فرانسه. اتحادیه اروپا در حال تغییر است.&amp;quot; ▫️برنهام با وجود تردیدهایش، تأکید کرد که منافع بلندمدت بریتانیا در روابط نزدیک‌تر با کشورهای اروپایی نهفته </description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105925.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105925.jpg" medium="image" />
     </item>
   </channel>
 </rss>
