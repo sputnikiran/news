@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:48:35 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:18:47 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>یک بالن هوایی در غرب جاکارتا آتش گرفت و سقوط کرد</title>
+      <link>https://sputnikiran.github.io/news/105994-یک-بالن-هوایی-در-غرب-جاکا.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/105994-یک-بالن-هوایی-در-غرب-جاکا.html</guid>
+      <pubDate>Fri, 18 Dec 2026 06:18:00 GMT</pubDate>
+      <description>🔥یک بالن هوایی که به یک طناب متصل بود، صبح روز جمعه، 18 دسامبر 2026، در مجتمع بین‌المللی سیپوترا، واقع در منطقه چنگکارنگ، غرب جاکارتا، آتش گرفت و به سمت پایین سقوط کرد. این حادثه منجر به سوختگی یکی از اعضای خدمه شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105994.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105994.jpg" medium="image" />
+    </item>
     <item>
       <title>آنا پائولینا لونا، عضو جمهوری‌خواه کنگره آمریکا، قصد دارد قطعنامه‌ای را برای پایان دادن به کمک‌های نظامی به اوکراین به جریان بیندازد</title>
       <link>https://sputnikiran.github.io/news/105993-آنا-پائولینا-لونا،-عضو-جم.html</link>
@@ -444,15 +453,6 @@
       <description>🔸این تصاویر وضعیت شهر «تاوپلیتس» را نشان می‌دهد که تنها در عرض 24 ساعت، زیر 1,5 متر برف مدفون شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105935.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105935.jpg" medium="image" />
-    </item>
-    <item>
-      <title>رسانه‌: بریتانیا در حال انجام عملیاتی با هدف بی‌ثبات کردن روسیه از درون است</title>
-      <link>https://sputnikiran.github.io/news/105934-رسانه-بریتانیا-در-حال-انج.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105934-رسانه-بریتانیا-در-حال-انج.html</guid>
-      <pubDate>Thu, 17 Dec 2026 05:48:00 GMT</pubDate>
-      <description>🔸یک روزنامه بریتانیایی به نقل از یک منبع گزارش داد: «هدف از این طرح، ایجاد بیشترین میزان بی‌ثباتی ممکن در داخل روسیه است.» 🔸در عین حال، مقامات بریتانیایی تلاش کرده‌اند از انتشار جزئیات مربوط به جدی‌ترین اقدامات تحریک‌آمیز خودداری کنند. 🔸روز سه‌شنبه، یک روزنامه هلندی بر اساس تحقیقات خود گزارش داد که سرویس‌های اطلاعاتی چندین کشور اروپای شمالی — از جمله هلند — به درخواست کی‌یف در عملیات‌های مخفیانه مشارکت دارند. 🔸طبق این گزارش، این کشورها در قالب یک شبکه سری با نام رمز «لگولند» همکاری می‌کنند ک</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105934.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105934.jpg" medium="image" />
     </item>
   </channel>
 </rss>
