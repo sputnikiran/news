@@ -16,6 +16,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://sputnikiran.github.io/news/106026-گراسیموف-نیروهای-مسلح-روس.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://sputnikiran.github.io/news/106025-گراسیموف-نیروهای-مسلح-روس.html</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -3006,12 +3012,6 @@
   <url>
     <loc>https://sputnikiran.github.io/news/105448-پسکوف-بیش-از-هزار-روزنامه.html</loc>
     <lastmod>2026-12-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sputnikiran.github.io/news/105447-هزاران-پهپاد-با-نمایشی-مس.html</loc>
-    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
