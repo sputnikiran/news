@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 18 Dec 2026 08:18:48 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:48:57 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>پزشکیان: امکان تولید</title>
+      <link>https://sputnikiran.github.io/news/106006-پزشکیان-امکان-تولید.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106006-پزشکیان-امکان-تولید.html</guid>
+      <pubDate>Fri, 18 Dec 2026 08:48:00 GMT</pubDate>
+      <description>هزار مگاوات برق بادی با همکاری افغانستان وجود دارد 🔸مسعود پزشکیان، رئیس‌جمهور ایران، از امکان تولید 2 هزار مگاوات برق بادی با استفاده از ظرفیت‌های انرژی بادی در منطقه خراسان جنوبی و با همکاری افغانستان خبر داد. 🔸پزشکیان روز 17 دسامبر با تأکید بر توسعه انرژی‌های تجدیدپذیر اعلام کرد که ایران می‌تواند با هماهنگی دولت افغانستان و بهره‌گیری از ظرفیت‌های بادی این منطقه، برق تولید کند و گاز طبیعی خود را به فروش برساند. 🔸پیش از این نیز وزارت نیرو ایران طرح انتقال برق تولیدی نیروگاه‌های بادی جنوب خراس</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106006.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106006.jpg" medium="image" />
+    </item>
     <item>
       <title>وزارت دفاع روسیه: روسیه شبانه به ایستگاه‌های برق، نیروگاه حرارتی و راه‌آهن اوکراین حمله کرد</title>
       <link>https://sputnikiran.github.io/news/106005-وزارت-دفاع-روسیه-روسیه-شب.html</link>
@@ -444,15 +453,6 @@
       <description>دسامبر 🔸ترامپ از پوتین بابت بزرگترین تبادل اسرای روسیه و اوکراین تشکر کرد 🔸اتحادیه اروپا تصمیم گیری در مورد بودجه بیشتر برای اوکراین را به تعویق انداخت 🔸مجمع عمومی سازمان ملل قطعنامه مبارزه با ستایش نازیسم را دوباره تصویب کرد 🔸رسانه ها: بریتانیا عملیاتی را با هدف بی ثبات کردن روسیه در داخل این کشور انجام می دهد 🔸هشدار ارتش ایران: بدون مجوز ایران از تنگهٔ هرمز عبور کنید 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105948.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105948.jpg" medium="image" />
-    </item>
-    <item>
-      <title>چگونه ارتش توپخانه روسیه مواضع اوکراین را منهدم می کند؟</title>
-      <link>https://sputnikiran.github.io/news/105947-چگونه-ارتش-توپخانه-روسیه.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105947-چگونه-ارتش-توپخانه-روسیه.html</guid>
-      <pubDate>Thu, 17 Dec 2026 09:48:00 GMT</pubDate>
-      <description>سامانه‌های موشکی پرتاب چندگانه «گراد» روسیه با موفقیت دو موضع مستحکم نیروهای اوکراینی را در منطقه شهری اسلاویانسک-کراماتورسک هدف قرار دادند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105947.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105947.jpg" medium="image" />
     </item>
   </channel>
 </rss>
