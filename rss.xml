@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:48:29 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:18:55 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>سخنگوی وزارت کشور ایران: محاصره دریایی آمریکا نتوانسته است بر تجارت کالاهای اساسی در ایران تاثیر بگذارد</title>
+      <link>https://sputnikiran.github.io/news/106063-سخنگوی-وزارت-کشور-ایران-م.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106063-سخنگوی-وزارت-کشور-ایران-م.html</guid>
+      <pubDate>Sat, 19 Dec 2026 11:17:00 GMT</pubDate>
+      <description>🔸خبرنگار اسپوتنیک در تهران پرسشی را از «علی زینی وند، سخنگوی وزارت کشور» مطرح نمود، اینکه در خصوص محاصره دریای و ترانزیت، شما پیشتر اعلام کرده بودید که…</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106063.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106063.jpg" medium="image" />
+    </item>
     <item>
       <title>سخنگوی وزارت کشور ایران: محاصره دریایی آمریکا نتوانسته است بر تجارت کالاهای اساسی در ایران تاثیر بگذارد</title>
       <link>https://sputnikiran.github.io/news/106062-سخنگوی-وزارت-کشور-ایران-م.html</link>
@@ -450,15 +459,6 @@
       <description>🔸رهبر سابق حزب ممنوعه «پلاتفرم اپوزیسیون - برای زندگی» کی‌یف،همچنین خاطرنشان کرد که برای صدراعظم آلمان، احیای نظامی‌گری و نازیسم در این کشور تنها راه حفظ قدرت است. برای دستیابی به این هدف، سیاستمداران در سراسر اروپا در حال دامن زدن به «هیستری ضد روسی» هستند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106008.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106008.jpg" medium="image" />
-    </item>
-    <item>
-      <title>رویدادهای مهم جهان تا ظهر</title>
-      <link>https://sputnikiran.github.io/news/106007-رویدادهای-مهم-جهان-تا-ظهر.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106007-رویدادهای-مهم-جهان-تا-ظهر.html</guid>
-      <pubDate>Fri, 18 Dec 2026 09:17:00 GMT</pubDate>
-      <description>دسامبر 🛰زاخارووا: تحریم‌های ضد روسی مبتنی بر رویکرد نازی‌ها هستند. 🛰هواداران نتانیاهو موج جدیدی از اعتراضات را علیه دولت اسرائیل به راه انداختند. 🛰لونا، نماینده کنگره آمریکا، قصد دارد خواستار صدور قطعنامه‌ای برای پایان دادن به کمک‌های نظامی به اوکراین شود. 🛰ریاست جمهوری لوهانسک: در حمله نیروهای مسلح اوکراین به یک مینی‌بوس در مرکز لوهانسک، سه نفر کشته و هشت نفر زخمی شدند. 🛰رسانه‌ها: روبیو به دلیل حملات لفظی زلنسکی به ترامپ، دیگر به تماس‌های او پاسخ نمی دهد. 🛰پزشکیان: امکان تولید 2 هزار مگاو</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106007.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106007.jpg" medium="image" />
     </item>
   </channel>
 </rss>
