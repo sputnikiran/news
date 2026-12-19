@@ -5,13 +5,31 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 19 Dec 2026 05:48:35 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:19:53 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>رسانه: ایالات متحده آمریکا برای اعمال فشار بر کوبا، تفنگداران دریایی خود را به پایگاه گوانتانامو اعزام می‌کند</title>
+      <link>https://sputnikiran.github.io/news/106051-رسانه-ایالات-متحده-آمریکا.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106051-رسانه-ایالات-متحده-آمریکا.html</guid>
+      <pubDate>Sat, 19 Dec 2026 06:18:00 GMT</pubDate>
+      <description>🔸به گزارش روزنامه آمریکایی، واشنگتن در هفته‌های آینده یگان‌هایی از تفنگداران دریایی را برای برگزاری رزمایش‌های نظامی به پایگاه گوانتانامو در کوبا اعزام خواهد کرد؛ این اقدام بخشی از تلاش‌های بیش‌تر با هدف در بی‌خبری نگه داشتن رهبران کوبا و استفاده از چشم‌انداز مداخله مسلحانه به عنوان اهرم فشار در مذاکرات با دولت هاوانا است.» 🔸 دولت آمریکا چندین ماه است که سناریوهای نظامی در قبال کوبا را بررسی می‌کنند، اما این طرح‌ها تاکنون به مرحله اجرا نرسیده است. 🔸پیش‌تر،وزیر امور خارجه آمریکا، به وزیر امور </description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106051.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106051.jpg" medium="image" />
+    </item>
+    <item>
+      <title>رسانه: تحویل جنگنده‌های اف-</title>
+      <link>https://sputnikiran.github.io/news/106050-رسانه-تحویل-جنگندههای-اف.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106050-رسانه-تحویل-جنگندههای-اف.html</guid>
+      <pubDate>Sat, 19 Dec 2026 06:18:00 GMT</pubDate>
+      <description>به ترکیه نیازمند طی مراحل طولانی تأیید در ایالات متحده آمریکا قرار دارد 🔸به گزارش «سی‌ان‌ان ترک»، دستیابی ترکیه به جنگنده‌های اف-35 آمریکایی مستلزم گذر از چندین مرحله تأیید قانونی است و در حال حاضر جدول زمانی مشخصی برای تحویل این هواپیماها وجود ندارد. 🔸وزارت دفاع ترکیه پیش‌تر اعلام کرده بود که پس از انتقال سامانه‌های پدافند هوایی روسی «اس-400» به کشوری دیگر، امکان لغو تحریم‌های «کاتسا» و تحویل جنگنده‌های اف-35 به صورت همزمان فراهم خواهد شد. 🔸پس از صدور تأییدیه کتبی مشترک از سوی وزرای دفاع و ا</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106050.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106050.jpg" medium="image" />
+    </item>
     <item>
       <title>شورای امنیت سازمان ملل روز دوشنبه به دنبال اجماع بر سر انتخاب دبیرکل موقت است</title>
       <link>https://sputnikiran.github.io/news/106049-شورای-امنیت-سازمان-ملل-رو.html</link>
@@ -441,24 +459,6 @@
       <description>پهپاد اوکراینی بر فراز خاک روسیه ▫️وزارت دفاع روسیه اعلام کرد که سامانه های پدافند هوایی این کشور طی شب گذشته 341 پهپاد اوکراینی را بر فراز مناطق مختلف روسیه سرنگون کرده اند. ▫️اسپوتنیک تاریخچهٔ درگیری اوکراین را در اینجا برای شما گردآوری کرده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105998.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105998.jpg" medium="image" />
-    </item>
-    <item>
-      <title>لئونید پاسِچنیک، رئیس جمهوری خلق لوهانسک: در حمله نیروهای مسلح اوکراین به یک مینی‌بوس در مرکز لوهانسک، سه نفر کشته و هشت نفر زخمی شدند</title>
-      <link>https://sputnikiran.github.io/news/105997-لئونید-پاسِچنیک،-رئیس-جمه.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105997-لئونید-پاسِچنیک،-رئیس-جمه.html</guid>
-      <pubDate>Fri, 18 Dec 2026 06:47:00 GMT</pubDate>
-      <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105997.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105997.jpg" medium="image" />
-    </item>
-    <item>
-      <title>لئونید پاسِچنیک، رئیس جمهوری خلق لوهانسک: در حمله نیروهای مسلح اوکراین به یک مینی‌بوس در مرکز لوهانسک، سه نفر کشته و هشت نفر زخمی شدند</title>
-      <link>https://sputnikiran.github.io/news/105996-لئونید-پاسِچنیک،-رئیس-جمه.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/105996-لئونید-پاسِچنیک،-رئیس-جمه.html</guid>
-      <pubDate>Fri, 18 Dec 2026 06:47:00 GMT</pubDate>
-      <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105996.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/105996.jpg" medium="image" />
     </item>
   </channel>
 </rss>
