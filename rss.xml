@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 19 Dec 2026 19:48:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:18:19 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>تظاهرات ضد آیزنکوت در تل‌آویو</title>
+      <link>https://sputnikiran.github.io/news/106086-تظاهرات-ضد-آیزنکوت-در-تلآ.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106086-تظاهرات-ضد-آیزنکوت-در-تلآ.html</guid>
+      <pubDate>Sat, 19 Dec 2026 20:17:00 GMT</pubDate>
+      <description>🔶بر اساس گزارش رسانه‌های اسرائیلی، هزاران معترض برای دومین شب پیاپی علیه غادی آیزنکوت، نخست‌وزیر اسرائیل، تجمع کردند، در حالی که تهدیدهایی درباره تجدید خشونت وجود دارد. 🔶 پلیس خیابان سریع‌الحرکت آیالون را بست و رسانه‌های اسرائیلی گزارش دادند که انتظار می‌رود بنیامین نتانیاهو، نخست‌وزیر پیشین، به منطقه‌ای نزدیک محل تظاهرات برسد. 🔶 در 10 دسامبر جاری، دولت آیزنکوت از کنست رأی اعتماد گرفت، در حالی که نتانیاهو و حامیانش به دلیل اتحادهای سیاسی دولت جدید با احزاب عربی، اعتراضات ضد دولتی را رهبری می‌</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106086.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106086.jpg" medium="image" />
+    </item>
     <item>
       <title>غواصی با لباس بابانوئل در چارچوب برنامه کریسمس در آکواریوم ریودوژانیرو به میان کوسه‌ها و سفره‌ماهی‌ها شیرجه زد</title>
       <link>https://sputnikiran.github.io/news/106085-غواصی-با-لباس-بابانوئل-در.html</link>
@@ -450,15 +459,6 @@
       <description>🔶وزارت دفاع روسیه اعلام کرد نیروهای روسیه در طول یک شبانه‌روز حملات پهپادی به تأسیسات زیرساخت انرژی و شناورهای دریایی مورد استفاده نیروهای نظامی اوکراین انجام دادند. اهداف منهدم‌شده: ⚔️ پست برق 10 کیلوولت در شهرک شپتیتسکی در استان لویو که نیروگاه‌های نظامی اوکراین را تغذیه می‌کرد. ⚔️ دو کشتی فله‌بر در دریای سیاه در جنوب‌غرب اودسا و در بندر چرنومورسک که محموله‌های نظامی حمل می‌کردند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106030.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106030.jpg" medium="image" />
-    </item>
-    <item>
-      <title>چین فناوری فرود عمودی را برای موشک «فایربِرد-</title>
-      <link>https://sputnikiran.github.io/news/106029-چین-فناوری-فرود-عمودی-را.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106029-چین-فناوری-فرود-عمودی-را.html</guid>
-      <pubDate>Fri, 18 Dec 2026 15:48:00 GMT</pubDate>
-      <description>» با موفقیت آزمایش کرد 🚀این موشک تا ارتفاع 5 کیلومتری بالا رفت، موتور خود را خاموش کرد، سپس با 80 درصد توان پیشران دوباره موتور را روشن کرد و فرودی نرم انجام داد. 🚀این موشک 46 تنی تنها 1.72 متر با نقطه فرود هدف‌گذاری‌شده فاصله داشت. 🤩این فناوری امکان استفاده مجدد از مرحله اول موشک را فراهم کرده و هزینه‌های پرتاب‌های فضایی را کاهش می‌دهد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106029.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106029.jpg" medium="image" />
     </item>
   </channel>
 </rss>
