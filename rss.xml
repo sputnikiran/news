@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 19 Dec 2026 14:48:36 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:18:27 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>تجمع بزرگ ضد دولتی در ژاپن برگزار شد</title>
+      <link>https://sputnikiran.github.io/news/106072-تجمع-بزرگ-ضد-دولتی-در-ژاپ.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106072-تجمع-بزرگ-ضد-دولتی-در-ژاپ.html</guid>
+      <pubDate>Sat, 19 Dec 2026 15:17:00 GMT</pubDate>
+      <description>🔹سازمان‌دهندگان این تجمع به خبرنگار خبرگزاری اسپوتنیک گفتند حدود 50 هزار ژاپنی در اعتراض به سیاست‌های دولت تاکای‌ایچی برای نظامی‌سازی مجدد کشور در یک تجمع اعتراضی شرکت کردند. شعار معترضان این بود: «ما شرمنده‌ایم که تو نخست‌وزیر ما هستی&amp;#33;» 🔹معترضان در برابر پارلمان گرد آمدند و خواستار استعفای هیئت وزیران و پایان یافتن مسابقه تسلیحاتی شدند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106072.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106072.jpg" medium="image" />
+    </item>
     <item>
       <title>با افزایش کوه بدهی‌ها، انضباط مالی آلمان رنگ می‌بازد</title>
       <link>https://sputnikiran.github.io/news/106071-با-افزایش-کوه-بدهیها،-انض.html</link>
@@ -448,15 +457,6 @@
       <description>بخشی از بیانیه نیروی دریایی سپاه: از این پس، شناورهای مشارکت‌کننده در انتقال غیرمجاز نفت خام به روش کشتی‌به‌کشتی (STS)، با حساسیت و جدیت بیشتری تحت رصد اطلاعاتی قرار خواهند گرفت. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106018.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106018.jpg" medium="image" />
-    </item>
-    <item>
-      <title>نشست برلین/ اروپا در جست‌وجوی نقش تازه در بحران ایران</title>
-      <link>https://sputnikiran.github.io/news/106017-نشست-برلین-اروپا-در-جستوج.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106017-نشست-برلین-اروپا-در-جستوج.html</guid>
-      <pubDate>Fri, 18 Dec 2026 12:18:00 GMT</pubDate>
-      <description>💬امیرعلی صادقی، پژوهشگر مسائل بین‌الملل، در گفت‌وگو با اسپوتنیک اظهار داشت: نشست هشت‌جانبه برلین با حضور وزرای خارجه بریتانیا، فرانسه، آلمان، ایتالیا، عربستان، پاکستان، مصر و ترکیه به نوعی تلاش برای ایجاد هماهنگی میان اروپا و قدرت‌های منطقه‌ای در مدیریت بحران ایران و جلوگیری از گسترش درگیری‌ها به نظر می‌رسد. 💬امیرعلی صادقی افزود: تشدید حملات به نفتکش‌ها، اختلال در انتقال انرژی و افزایش نگرانی‌ها درباره امنیت تنگه هرمز، کشورهای اروپایی را به سمت تحرک دیپلماتیک سوق داده است. 💬این پژوهشگر مسائل </description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106017.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106017.jpg" medium="image" />
     </item>
   </channel>
 </rss>
