@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 19 Dec 2026 17:48:23 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 18:18:21 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>بحران هرمز ناشی از جنگ ایران، اقتصادهای در حال توسعه را با بمب بدهی</title>
+      <link>https://sputnikiran.github.io/news/106082-بحران-هرمز-ناشی-از-جنگ-ای.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106082-بحران-هرمز-ناشی-از-جنگ-ای.html</guid>
+      <pubDate>Sat, 19 Dec 2026 18:17:00 GMT</pubDate>
+      <description>میلیارد دلاری تهدید می‌کند ◼️کنفرانس تجارت و توسعه سازمان ملل متحد (آنکتاد) هشدار داد اختلال در تردد کشتی‌ها در تنگه هرمز که هزینه‌های سوخت، غذا، کود و حمل‌ونقل را بالا برده، کشورهایی را که از پیش با بدهی و هزینه استقراض بالا دست‌وپنجه نرم می‌کنند، تحت فشار قرار داده و خطر نکول و فقر عمیق‌تر را در سال 2027 افزایش داده است. یافته‌های کلیدی: 🔶 تردد در هرمز بین اواخر اکتبر و اواخر نوامبر بیش از 90% نسبت به سال قبل کاهش یافت. 🔶 بازده اوراق قرضه دولتی در آفریقا 148 واحد پایه، در آسیای در حال توسعه </description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106082.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106082.jpg" medium="image" />
+    </item>
     <item>
       <title>فرانسه</title>
       <link>https://sputnikiran.github.io/news/106079-فرانسه.html</link>
@@ -450,15 +459,6 @@
       <description>شهرک را آزاد کردند و بیش از 8,350 کیلومتر مربع از خاک را تحت کنترل گرفتند 🔶والری گراسیموف، رئیس ستاد کل نیروهای مسلح روسیه، اعلام کرد که نیروهای مسلح روسیه یک گروه 2,000 نفری محاصره‌شده نیروهای مسلح اوکراین…</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106026.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106026.jpg" medium="image" />
-    </item>
-    <item>
-      <title>گراسیموف: نیروهای مسلح روسیه در طول یک سال بیش از</title>
-      <link>https://sputnikiran.github.io/news/106025-گراسیموف-نیروهای-مسلح-روس.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106025-گراسیموف-نیروهای-مسلح-روس.html</guid>
-      <pubDate>Fri, 18 Dec 2026 14:18:00 GMT</pubDate>
-      <description>شهرک را آزاد کردند و بیش از 8,350 کیلومتر مربع از خاک را تحت کنترل گرفتند 🔶والری گراسیموف، رئیس ستاد کل نیروهای مسلح روسیه، اعلام کرد که نیروهای مسلح روسیه یک گروه 2,000 نفری محاصره‌شده نیروهای مسلح اوکراین را در مساحتی بیش از 460 کیلومتر مربع در استان خارکوف به‌طور کامل منهدم کردند. 🔶گراسیموف افزود نیروهای مسلح روسیه تمام خاک جمهوری خلق لوگانسک، بیش از 92% خاک جمهوری خلق دونتسک، بیش از 85% استان زاپوروژیه و حدود 77% استان خرسون را آزاد کردند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106025.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106025.jpg" medium="image" />
     </item>
   </channel>
 </rss>
