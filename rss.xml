@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 19 Dec 2026 08:48:43 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:18:46 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>ارتش اسرائیل شب گذشته سطح آماده‌باش خود را در حوزه مسئولیت فرماندهی مرکزی افزایش داد</title>
+      <link>https://sputnikiran.github.io/news/106059-ارتش-اسرائیل-شب-گذشته-سطح.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106059-ارتش-اسرائیل-شب-گذشته-سطح.html</guid>
+      <pubDate>Sat, 19 Dec 2026 09:18:00 GMT</pubDate>
+      <description>🔸ارتش اسرائیل اعلام کرد که عملیات‌های پیشگیرانه‌ای را برای تأمین امنیت شهروندان در کرانه باختری رود اردن انجام می‌دهد. 🔸به گزارش رسانه‌های اسرائیلی، ارتش یک هشدار اطلاعاتی فوری درباره خطر وقوع یک حمله بزرگ در این منطقه دریافت کرده است. ارتش نیروهای کمکی را به منطقه اعزام کرده و ورودی‌های شماری از شهرها و روستاهای فلسطینی را مسدود کرده است. 🔸گزارش شده است که نیروهای اسرائیلی از شب گذشته در حال جست‌وجو برای یافتن یک گروه مسلح هستند که قصد انجام حمله در شمال کرانه باختری را دارد. 🔸در پی تشدید ت</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106059.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106059.jpg" medium="image" />
+    </item>
     <item>
       <title>تصاویری از آتش سوزی در دو فروند نفتکش متخلف در شب گذشته هنگام تردد از مسیرهای غیرمجاز تنگه هرمز، بر اثر برخورد با مین‌های دریایی</title>
       <link>https://sputnikiran.github.io/news/106058-تصاویری-از-آتش-سوزی-در-دو.html</link>
@@ -450,15 +459,6 @@
       <description>▫️وزارت دفاع روسیه اعلام کرد که نیروهای روسی به یک ایستگاه برق در لوتسک، منطقه ولین، که از عملیات شرکت‌های نظامی اوکراین پشتیبانی می‌کند، حمله کردند. سایر اهدافی کع مورد حمله قرار گرفته اند: ▫️یک نیروگاه حرارتی به نام «بوگویاولنسکایا» در نیکولایف مورد حمله قرار گرفت. ▫️لوکوموتیوهای راه‌آهن مورد استفاده برای حمل محموله‌های نظامی در زاپاروژیه و پاولوگراد مورد حمله قرار گرفتند. ▫️در دریای سیاه، در جنوب شرقی اودسا، یک کشتی باری خشک حامل محموله‌های نظامی مورد حمله قرار گرفت. 🛰 Sputnik Iran | Rubika </description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106005.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106005.jpg" medium="image" />
-    </item>
-    <item>
-      <title>رسانه‌ها: روبیو به دلیل حملات لفظی زلنسکی به ترامپ، دیگر به تماس‌های تلفنی او پاسخ نداد</title>
-      <link>https://sputnikiran.github.io/news/106004-رسانهها-روبیو-به-دلیل-حمل.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106004-رسانهها-روبیو-به-دلیل-حمل.html</guid>
-      <pubDate>Fri, 18 Dec 2026 08:18:00 GMT</pubDate>
-      <description>🔸علاوه بر این، به گفته رسانه‌های غربی، ویتکاف و کوشنر نیز به شدت به این حملات واکنش نشان دادند. 🔸زلنسکی مرتباً از واشنگتن انتقاد می‌کند. زلنسکی در مصاحبه‌های اخیر خود با رسانه‌های غربی به حملات لفظی خود به رئیس جمهور آمریکا ادامه داد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106004.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106004.jpg" medium="image" />
     </item>
   </channel>
 </rss>
