@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 19 Dec 2026 17:18:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:48:23 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>فرانسه</title>
+      <link>https://sputnikiran.github.io/news/106079-فرانسه.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106079-فرانسه.html</guid>
+      <pubDate>Sat, 19 Dec 2026 17:47:00 GMT</pubDate>
+      <description>پلیس را به کار گرفت؛ اعتراضات علیه هزینه‌های بالای زندگی سراسر کشور را فرا گرفت 🔶پلیس فرانسه در 19 دسامبر نیروها و یگان‌های ویژه را با خودروهای زرهی و ماشین‌های آب‌پاش در سراسر کشور بسیج کرد، زیرا مقامات برای موج جدیدی از اعتراضات آماده می‌شدند. 🔶تظاهرات در مراکز شهرها و نزدیک مناطق تجاری در سراسر کشور ممنوع شد و گزارش شده که بازرسی‌های سیار پلیس در ایستگاه‌های قطار و جاده‌ها برنامه‌ریزی شده است. 🔶حدود 1,500 تظاهرات در سراسر کشور اعلام شده است. این اعتراضات با انگیزه افزایش قیمت‌ها و نارضایتی</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106079.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106079.jpg" medium="image" />
+    </item>
     <item>
       <title>مؤسسه پژوهش‌های فضایی آکادمی علوم روسیه: احتمال آغاز اختلالات مغناطیسی در زمین از عصر شنبه</title>
       <link>https://sputnikiran.github.io/news/106078-مؤسسه-پژوهشهای-فضایی-آکاد.html</link>
@@ -450,15 +459,6 @@
       <description>شهرک را آزاد کردند و بیش از 8,350 کیلومتر مربع از خاک را تحت کنترل گرفتند 🔶والری گراسیموف، رئیس ستاد کل نیروهای مسلح روسیه، اعلام کرد که نیروهای مسلح روسیه یک گروه 2,000 نفری محاصره‌شده نیروهای مسلح اوکراین را در مساحتی بیش از 460 کیلومتر مربع در استان خارکوف به‌طور کامل منهدم کردند. 🔶گراسیموف افزود نیروهای مسلح روسیه تمام خاک جمهوری خلق لوگانسک، بیش از 92% خاک جمهوری خلق دونتسک، بیش از 85% استان زاپوروژیه و حدود 77% استان خرسون را آزاد کردند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106025.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106025.jpg" medium="image" />
-    </item>
-    <item>
-      <title>در آمریکا یک کشتی بادبانی چوبی با قدمت نزدیک به</title>
-      <link>https://sputnikiran.github.io/news/106024-در-آمریکا-یک-کشتی-بادبانی.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106024-در-آمریکا-یک-کشتی-بادبانی.html</guid>
-      <pubDate>Fri, 18 Dec 2026 14:18:00 GMT</pubDate>
-      <description>سال کشف شد 🔶کشتی چوبی «تام بوی» که در سال 1880 غرق شده بود، در بستر دریاچه سوپریور در سواحل ایالت میشیگان پیدا شد. این کشتی در وضعیت شگفت‌آور خوبی حفظ شده است: هر دو دکل پابرجا هستند، میله جلویی و طناب‌ها سالم‌اند و لنگر و پمپ دستی نیز در عرشه باقی مانده‌اند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106024.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106024.jpg" medium="image" />
     </item>
   </channel>
 </rss>
