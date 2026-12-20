@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:48:54 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:20:11 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>رسانه ها: عملیات نظامی ارتش اسرائیل در قلقلیه، شامل بازرسی‌ها و دستگیری‌های از جمله افرادی است که قبلاً آزاد شده‌ بودند</title>
+      <link>https://sputnikiran.github.io/news/106094-رسانه-ها-عملیات-نظامی-ارت.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106094-رسانه-ها-عملیات-نظامی-ارت.html</guid>
+      <pubDate>Sun, 20 Dec 2026 06:18:00 GMT</pubDate>
+      <description>🔸طبق گزارش رسانه‌های فلسطینی. این عملیات در چارچوب تشدید مداوم فعالیت‌های نظامی اسرائیل در کرانه باختری صورت می‌گیرد، که شامل دستگیری‌ها، بستن راه‌ها و ورودی‌های شهرها و روستاها، و همچنین افزایش حضور نظامی و بستن بیش از 50 ایستگاه بازرسی و دروازه، با بهانه‌ی وجود تهدیدات امنیتی است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106094.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106094.jpg" medium="image" />
+    </item>
     <item>
       <title>گزارش جوی از تاتراس لهستان: بادهای شدید و ابرهای سنگین قله‌های کوه را پوشاندند</title>
       <link>https://sputnikiran.github.io/news/106093-گزارش-جوی-از-تاتراس-لهستا.html</link>
@@ -450,15 +459,6 @@
       <description>دسامبر 🔹ماریا زاخارووا، سخنگوی وزارت امور خارجه روسیه: اروپا با کمک به کی‌یف همه ادعاهایش درباره تمایل به صلح را نقض می‌کند. 🔹والری گراسیموف، رئیس ستاد کل نیروهای مسلح روسیه: نیروهای مسلح روسیه در طول یک سال بیش از 300 شهرک را آزاد کردند و بیش از 8,350 کیلومتر مربع از خاک را تحت کنترل گرفتند. 🔹دمیتری پسکوف، سخنگوی کرملین: مسکو از پیشنهادهای آمریکا که استیو ویتکاف و جارد کوشنر، فرستادگان ویژه رئیس‌جمهور آمریکا، به کی‌یف منتقل کردند، اطلاعی ندارد. 🔹ارتش اسرائیل ساختمان‌های مسکونی را در شهر خان</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106038.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106038.jpg" medium="image" />
-    </item>
-    <item>
-      <title>کارشناس: کشورهای رفاه‌گرای بیمار اروپا ارزش فتح کردن ندارند</title>
-      <link>https://sputnikiran.github.io/news/106037-کارشناس-کشورهای-رفاهگرای.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106037-کارشناس-کشورهای-رفاهگرای.html</guid>
-      <pubDate>Fri, 18 Dec 2026 19:17:00 GMT</pubDate>
-      <description>🗣کارن کویاتکوفسکی، تحلیلگر پیشین وزارت دفاع آمریکا، در گفت‌وگو با اسپوتنیک توضیح داد که نخبگان اروپایی تنها به این دلیل روایت «تهاجم قریب‌الوقوع روسیه» را تکرار می‌کنند که «جنگ و ترس‌افکنی ابزار سیاستمداران برای ماندن در قدرت است». کویاتکوفسکی همچنین خاطرنشان کرد: 🔶 طرح تهدید روسیه به دست نشاندگان ایالات متحده در اروپا کمک می‌کند تا اطمینان حاصل کنند که ایالات متحده آنها را رها نمی‌کند و حمایت نظامی خود را حفظ می‌کند. 🔶 ترس واقعی اروپا از زرادخانه هسته‌ای روسیه نیست، بلکه از استفاده ایالات مت</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106037.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106037.jpg" medium="image" />
     </item>
   </channel>
 </rss>
