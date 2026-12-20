@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 20 Dec 2026 13:18:31 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:48:50 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>ترکیه از موشک بالستیک F</title>
+      <link>https://sputnikiran.github.io/news/106118-ترکیه-از-موشک-بالستیک-f.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106118-ترکیه-از-موشک-بالستیک-f.html</guid>
+      <pubDate>Sun, 20 Dec 2026 13:48:00 GMT</pubDate>
+      <description>مجهز به “اولین سامانه موشکی پیشرانه هیبریدی جهان” رونمایی کرد 🔸این سیستم که توسط DELTAV توسعه یافته است، برای ارائه راه حل های پیشرانه پایدار و مقرون به صرفه تر طراحی شده است. 🔸به گفته مقامات ترکیه، این موشک آزمایش های پروازی موفقیت آمیزی را پشت سر گذاشته است 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106118.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106118.jpg" medium="image" />
+    </item>
     <item>
       <title>آتش‌سوزی گسترده در یک کارخانه بازیافت پلاستیک در تایوان</title>
       <link>https://sputnikiran.github.io/news/106117-آتشسوزی-گسترده-در-یک-کارخ.html</link>
@@ -450,15 +459,6 @@
       <description>🔸 یگانی از نیروهای اوکراینی توسط نیروهای روسی در نزدیکی روستای «کیروف» در استان زاپروژیا ثبه محاصره درآمده اند. 🔸 طی 24 ساعت گذشته، نیروهای مسلح روسیه حملاتی را علیه فرودگاه‌های نظامی اوکراین، انبارهای نگهداری پهپاد و بخش‌هایی از زیرساخت‌های حمل‌ونقل و انرژی مورد استفاده ارتش اوکراین انجام دادند. 🔸 تلفات نیروی انسانی اوکراین: حدود 1,030 نظامی اوکراینی بوده است. 🔸 تلفات تجهیزات نظامی اوکراین: 5 قبضه توپ، 13 دستگاه خودروی زرهی و 61 دستگاه خودروی نظامی بوده است. 🔸 سامانه‌ پدافند هوایی روسیه 58</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106064.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106064.jpg" medium="image" />
-    </item>
-    <item>
-      <title>سخنگوی وزارت کشور ایران: محاصره دریایی آمریکا نتوانسته است بر تجارت کالاهای اساسی در ایران تاثیر بگذارد</title>
-      <link>https://sputnikiran.github.io/news/106063-سخنگوی-وزارت-کشور-ایران-م.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106063-سخنگوی-وزارت-کشور-ایران-م.html</guid>
-      <pubDate>Sat, 19 Dec 2026 11:17:00 GMT</pubDate>
-      <description>🔸خبرنگار اسپوتنیک در تهران پرسشی را از «علی زینی وند، سخنگوی وزارت کشور» مطرح نمود، اینکه در خصوص محاصره دریای و ترانزیت، شما پیشتر اعلام کرده بودید که…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106063.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106063.jpg" medium="image" />
     </item>
   </channel>
 </rss>
