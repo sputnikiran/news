@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 20 Dec 2026 16:48:47 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 17:48:31 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>نیروی دریایی سپاه ایران: دو فروند نفتکش متخلف هنگام عبور از مسیرهای غیرمجاز تنگه هرمز، بر اثر برخورد با مین‌های دریایی دچار آتش‌سوزی شدند</title>
+      <link>https://sputnikiran.github.io/news/106125-نیروی-دریایی-سپاه-ایران-د.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106125-نیروی-دریایی-سپاه-ایران-د.html</guid>
+      <pubDate>Sun, 20 Dec 2026 17:47:00 GMT</pubDate>
+      <description>🔸یکی از این نفتکش‌ها در شمال جزیره غنم و دیگری در محدوده غربی تنگه هرمز گرفتار انفجار شد. 🔸نیروی دریایی سپاه ث اعلام کرد که مقررات تردد دریایی بارها از طریق اطلاعیه‌های رسمی و ایستگاه‌های رادیویی به شناورها ابلاغ شده است. مالکان و فرماندهان کشتی‌ها مسئول رعایت این مقررات‌اند و هرگونه سرپیچی از آن، با برخورد قاطع مواجه خواهد شد. در تنگه هرمز، هشدارهای دریایی نه تشریفاتی‌اند و نه قابل چشم‌پوشی؛ مسئولیت نادیده‌گرفتن آن‌ها بر عهده متخلفان است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106125.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106125.jpg" medium="image" />
+    </item>
     <item>
       <title>بزرگ‌ترین گردهمایی هواداران حزب‌الله از زمان آغاز اعتراضات در چند هفته پیش، در بیروت برگزار شد</title>
       <link>https://sputnikiran.github.io/news/106124-بزرگترین-گردهمایی-هوادارا.html</link>
@@ -452,15 +461,6 @@
       <description>📄به گزارش رسانه غربی، فریدریش مرتس، صدراعظم آلمان، در حال تدارک برای استقراضی بی‌سابقه است؛ چرا که هزینه‌های نظامی‌سازی، رکود اقتصادی و تداوم حمایت‌های گسترده از اوکراین رو به افزایش است. 🔶 آلمان قصد دارد در سال 2027 مبلغ بی‌سابقه معادل 637 میلیارد دلار استقراض کند که بالاترین میزان انتشار اوراق قرضه در منطقه یورو محسوب می‌شود. 🔶 پیش‌بینی می‌شود کسری بودجه این کشور از 5.25 درصدِ تولید ناخالص داخلی (GDP) فراتر رود؛ رقمی که از هدف‌گذاری 5 درصدی فرانسه نیز بیشتر است. 🔶 بدهی عمومی ممکن است در سا</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106071.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106071.jpg" medium="image" />
-    </item>
-    <item>
-      <title>رونمایی هند از یکی از کوچک‌ترین تراشه‌های درایور ال‌ای‌دی با مساحت</title>
-      <link>https://sputnikiran.github.io/news/106070-رونمایی-هند-از-یکی-از-کوچ.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106070-رونمایی-هند-از-یکی-از-کوچ.html</guid>
-      <pubDate>Sat, 19 Dec 2026 14:18:00 GMT</pubDate>
-      <description>میلی‌متر مربع 🔹این تراشه درایور ال‌ای‌دی توان رسیده به ال‌ای‌دی‌ها را تنظیم می‌کند و نور را پایدار نگه می‌دارد. 🔹از آن می‌توان در همه چیز، از چراغ‌های اتاق خواب تا چراغ‌های خیابانی شهر، استفاده کرد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106070.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106070.jpg" medium="image" />
     </item>
   </channel>
 </rss>
