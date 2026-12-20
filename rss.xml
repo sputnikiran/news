@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 20 Dec 2026 15:48:30 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 16:18:42 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>خبرنگار اسپوتنیک:</title>
+      <link>https://sputnikiran.github.io/news/106122-خبرنگار-اسپوتنیک.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106122-خبرنگار-اسپوتنیک.html</guid>
+      <pubDate>Sun, 20 Dec 2026 16:18:00 GMT</pubDate>
+      <description>نمایشگاه حمل و نقل و لجستیک تهران امسال همزمان با 21 نمایشگاه بین المللی قطعات، لوازم و مجموعه های خودرو برگزار شد 🔸این دو نمایشگاه در شرایط تحریم، جنگ و محاصره در ایران برگزار شده اما با این وجود به گفته ی برگزار کننده ی نمایشگاه شرکت هایی از اسپانیا، ارمنستان، ایتالیا، چین و کشورهای دیگر در آنها حضور داشتند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106122.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106122.jpg" medium="image" />
+    </item>
     <item>
       <title>بزرگ‌ترین گردهمایی هواداران حزب‌الله از زمان آغاز اعتراضات در چند هفته پیش، در بیروت برگزار شد</title>
       <link>https://sputnikiran.github.io/news/106121-بزرگترین-گردهمایی-هوادارا.html</link>
@@ -452,15 +461,6 @@
       <description>سال گذشته رسید 🔸 بر اساس گزارش رسانه‌ها، بیش از 500 کشتی تجاری در سال 2026 هدف حمله قرار گرفته یا آسیب دیده‌اند. 🔸 آمارهای شرکت امنیت دریایی «امبری» تعداد کشتی‌های آسیب‌دیده را 504 فروند اعلام کرده است؛ رقمی که نزدیک به 6 برابر مجموع سال گذشته و 60 برابر آمار سال 2008 است. 🔸 این جهش، آسیب‌پذیری فزاینده اقتصاد جهانی را آشکار می‌کند؛ چرا که حدود 80 درصد تجارت جهان از طریق دریا انجام می‌شود و این موضوع خطوط کشتیرانی را به یک اهرم فشار قدرتمند تبدیل کرده است. 🔸 حملات ایران به کشتی‌هایی که از مسی</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106068.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106068.jpg" medium="image" />
-    </item>
-    <item>
-      <title>افتتاح بزرگترین پارک تفریحی زمستانی جهان در چین</title>
-      <link>https://sputnikiran.github.io/news/106067-افتتاح-بزرگترین-پارک-تفری.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106067-افتتاح-بزرگترین-پارک-تفری.html</guid>
-      <pubDate>Sat, 19 Dec 2026 13:17:00 GMT</pubDate>
-      <description>🔸بیست و هشتمین دوره «دنیای یخ و برف هاربین» شامل مجموعه‌ای یخی و وسیع است که با استفاده از چهارصد هزار متر مکعب یخِ برداشت‌شده از رودخانه «سونگ‌هوا» ساخته شده است. 🔸این مجموعه تفریحی نخستین بار در دسامبر سال 1999 و به مناسبت آغاز هزاره جدید افتتاح شد و از آن زمان به بزرگترین پارک موضوعیِ مجسمه‌های یخی و برفی در جهان تبدیل شده است. این پارک در واقع ادامه سنت محلیِ «فانوس‌های یخی» است که قدمت آن به سال 1963 بازمی‌گردد. امسال، مساحت این مجموعه به رقم بی‌سابقه 1,25 میلیون متر مربع رسیده است. 🛰 Sp</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106067.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106067.jpg" medium="image" />
     </item>
   </channel>
 </rss>

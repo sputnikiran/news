@@ -5,7 +5,7 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 20 Dec 2026 15:48:30 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 16:18:42 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss8.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
@@ -13,10 +13,19 @@
       <link>https://sputnikiran.github.io/news/</link>
     </image>
     <item>
+      <title>خبرنگار اسپوتنیک:</title>
+      <link>https://sputnikiran.github.io/news/106122-خبرنگار-اسپوتنیک.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106122-خبرنگار-اسپوتنیک.html</guid>
+      <pubDate>Sun, 20 Dec 2026 16:18:42 GMT</pubDate>
+      <description>نمایشگاه حمل و نقل و لجستیک تهران امسال همزمان با 21 نمایشگاه بین المللی قطعات، لوازم و مجموعه های خودرو برگزار شد 🔸این دو نمایشگاه در شرایط تحریم، جنگ و محاصره در ایران برگزار شده اما با این وجود به گفته ی برگزار کننده ی نمایشگاه شرکت هایی از اسپانیا، ارمنستان، ایتالیا، چین و کشورهای دیگر در آنها حضور داشتند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106122.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106122.jpg" medium="image" />
+    </item>
+    <item>
       <title>بزرگ‌ترین گردهمایی هواداران حزب‌الله از زمان آغاز اعتراضات در چند هفته پیش، در بیروت برگزار شد</title>
       <link>https://sputnikiran.github.io/news/106121-بزرگترین-گردهمایی-هوادارا.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106121-بزرگترین-گردهمایی-هوادارا.html</guid>
-      <pubDate>Sun, 20 Dec 2026 15:48:30 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 13:18:42 GMT</pubDate>
       <description>🔸حدود 75 هزار نفر در نزدیکی کاخ دولتی گرد هم آمدند. گروه‌هایی که پرچم‌های زرد این جنبش را در دست داشتند، از سراسر لبنان به محل تجمع رسیدند. 🔸شعارهایی علیه دولت لبنان، اسرائیل و ایالات متحده آمریکا سر داده شد. نعیم قاسم، از رهبران این جنبش، از هواداران خود خواست تا اعتراضات خیابانی را تشدید کنند. 🔸معترضان با خلع سلاح حزب‌الله و پیگرد قضایی افراد مرتبط با قاچاق سلاح مخالف هستند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106121.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106121.jpg" medium="image" />
@@ -25,7 +34,7 @@
       <title>روسیه پیشنهاد ایجاد «گفتگوی دریایی بریکس» برای گسترش همکاری‌ها را مطرح کرد</title>
       <link>https://sputnikiran.github.io/news/106120-روسیه-پیشنهاد-ایجاد-گفتگو.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106120-روسیه-پیشنهاد-ایجاد-گفتگو.html</guid>
-      <pubDate>Sun, 20 Dec 2026 12:48:30 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 10:18:42 GMT</pubDate>
       <description>🔸وزارت امور خارجه روسیه پس از نشست نمایندگان ارشد (شرپاها) و معاونان آن‌ها در گروه بریکس در شهر جیپور هند، اعلام کرد که هدف از این ابتکار، تدوین رویکردهای مشترک در خصوص بهره‌برداری از فضاها و منابع اقیانوسی جهان و تقویت همکاری‌های عملی در فعالیت‌های دریایی است. 🔸شرکت‌کنندگان همچنین درباره توسعه ساختاری این بلوک و راهکارهایی برای افزایش کارآمدی سازوکارهای موجود در آن گفتگو کردند. 🔸در دوران ریاست هند بر بریکس، حدود 400 رویداد برگزار شد که تداوم مشارکت راهبردی این بلوک را تضمین کرد. 🔸چین نیز او</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106120.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106120.jpg" medium="image" />
@@ -34,7 +43,7 @@
       <title>بریتانیا به دنبال استخراج داده‌های میدان نبرد اوکراین برای تقویت هوش مصنوعی ارتش خود است</title>
       <link>https://sputnikiran.github.io/news/106119-بریتانیا-به-دنبال-استخراج.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106119-بریتانیا-به-دنبال-استخراج.html</guid>
-      <pubDate>Sun, 20 Dec 2026 09:48:30 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:18:42 GMT</pubDate>
       <description>🔸 بریتانیا که مدت‌هاست نقش خود را به عنوان فروشنده سلاح اوکراین کنار گذاشته و به طور فزاینده‌ای به عنوان همدست مستقیم در حملات علیه روسیه عمل می‌کند، در حال بررسی راه‌های جدیدی برای کسب درآمد از این درگیری است. 🔸 وزارت دفاع بریتانیا با استارت‌آپ والاریان همکاری کرده است تا یک سیستم امن برای ذخیره و تجزیه و تحلیل داده‌های حساس نظامی بسازد. 🔸 این پروژه به بریتانیا اجازه می‌دهد تا مدل‌های هوش مصنوعی را با استفاده از اطلاعات حساس و بدون واگذاری کنترل به تأمین‌کنندگان خارجی آموزش دهد و استقرار هوش</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106119.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106119.jpg" medium="image" />
@@ -43,7 +52,7 @@
       <title>ترکیه از موشک بالستیک F</title>
       <link>https://sputnikiran.github.io/news/106118-ترکیه-از-موشک-بالستیک-f.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106118-ترکیه-از-موشک-بالستیک-f.html</guid>
-      <pubDate>Sun, 20 Dec 2026 06:48:30 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 04:18:42 GMT</pubDate>
       <description>مجهز به “اولین سامانه موشکی پیشرانه هیبریدی جهان” رونمایی کرد 🔸این سیستم که توسط DELTAV توسعه یافته است، برای ارائه راه حل های پیشرانه پایدار و مقرون به صرفه تر طراحی شده است. 🔸به گفته مقامات ترکیه، این موشک آزمایش های پروازی موفقیت آمیزی را پشت سر گذاشته است 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106118.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106118.jpg" medium="image" />
@@ -52,7 +61,7 @@
       <title>آتش‌سوزی گسترده در یک کارخانه بازیافت پلاستیک در تایوان</title>
       <link>https://sputnikiran.github.io/news/106117-آتشسوزی-گسترده-در-یک-کارخ.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106117-آتشسوزی-گسترده-در-یک-کارخ.html</guid>
-      <pubDate>Sun, 20 Dec 2026 03:48:30 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 01:18:42 GMT</pubDate>
       <description>🔥شعله‌های عظیم و دود غلیظ، این مجموعه را فرا گرفته‌اند. ماشین ها و مأموران آتش‌نشانی در محل حضور دارند و تا کنون گزارشی از تلفات جانی ارائه نشده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106117.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106117.jpg" medium="image" />
@@ -61,7 +70,7 @@
       <title>مهران قربانی: کریدور شمال جنوب ما در منطقه رشت –آستارا کریدور مهمی است</title>
       <link>https://sputnikiran.github.io/news/106116-مهران-قربانی-کریدور-شمال.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106116-مهران-قربانی-کریدور-شمال.html</guid>
-      <pubDate>Sun, 20 Dec 2026 00:48:30 GMT</pubDate>
+      <pubDate>Sat, 19 Dec 2026 22:18:42 GMT</pubDate>
       <description>🗣مهران قربانی، معاون حمل و نقل وزارت راه و شهرسازی جمهوری اسلامی ایران، در مصاحبه اختصاصی با اسپوتنیک در ادامه گفت: یکی از اهداف اصلی از کریدور شمال–جنوب که در دههٔ گذشته مورد توجه بوده و مطرح می شود متعلق به کشور روسیه بوده است. در ایده کریدور شمال–جنوب و شرق–غرب، پیگیری لازم دارد صورت می گیرد و در این جهت، اولویت‌های حمل‌ونقل مشخص شده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106116.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106116.jpg" medium="image" />
@@ -70,19 +79,10 @@
       <title>گربه ای در ترکیه دروازه‌بان شد</title>
       <link>https://sputnikiran.github.io/news/106115-گربه-ای-در-ترکیه-دروازهبا.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106115-گربه-ای-در-ترکیه-دروازهبا.html</guid>
-      <pubDate>Sat, 19 Dec 2026 21:48:30 GMT</pubDate>
+      <pubDate>Sat, 19 Dec 2026 19:18:42 GMT</pubDate>
       <description>🐈یک گربه در حین یک مسابقه فوتبال وارد زمین شد و جای دروازه‌بان را گرفت.به انصاف، باید اشاره کرد که این بازیکن پشمالو وظیفه‌اش را به خوبی انجام داد: تیم &amp;quot;بودروم&amp;quot; با نتیجه 2 به 1 بر تیم &amp;quot;فاتح کاراگمروک&amp;quot; پیروز شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106115.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106115.jpg" medium="image" />
-    </item>
-    <item>
-      <title>با فرا رسیدن زمستان، مجموعه مشهور معابد دائوئیستی &amp;quot;اوج طلایی&amp;quot; به یک منظره رویایی و افسانه‌ای تبدیل شده است</title>
-      <link>https://sputnikiran.github.io/news/106114-با-فرا-رسیدن-زمستان،-مجمو.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106114-با-فرا-رسیدن-زمستان،-مجمو.html</guid>
-      <pubDate>Sat, 19 Dec 2026 18:48:30 GMT</pubDate>
-      <description>🔶این معبد در شهر لویان چین قرار دارد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106114.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106114.jpg" medium="image" />
     </item>
   </channel>
 </rss>
