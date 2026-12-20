@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 20 Dec 2026 14:19:21 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:18:17 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>روسیه پیشنهاد ایجاد «گفتگوی دریایی بریکس» برای گسترش همکاری‌ها را مطرح کرد</title>
+      <link>https://sputnikiran.github.io/news/106120-روسیه-پیشنهاد-ایجاد-گفتگو.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106120-روسیه-پیشنهاد-ایجاد-گفتگو.html</guid>
+      <pubDate>Sun, 20 Dec 2026 15:17:00 GMT</pubDate>
+      <description>🔸وزارت امور خارجه روسیه پس از نشست نمایندگان ارشد (شرپاها) و معاونان آن‌ها در گروه بریکس در شهر جیپور هند، اعلام کرد که هدف از این ابتکار، تدوین رویکردهای مشترک در خصوص بهره‌برداری از فضاها و منابع اقیانوسی جهان و تقویت همکاری‌های عملی در فعالیت‌های دریایی است. 🔸شرکت‌کنندگان همچنین درباره توسعه ساختاری این بلوک و راهکارهایی برای افزایش کارآمدی سازوکارهای موجود در آن گفتگو کردند. 🔸در دوران ریاست هند بر بریکس، حدود 400 رویداد برگزار شد که تداوم مشارکت راهبردی این بلوک را تضمین کرد. 🔸چین نیز او</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106120.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106120.jpg" medium="image" />
+    </item>
     <item>
       <title>بریتانیا به دنبال استخراج داده‌های میدان نبرد اوکراین برای تقویت هوش مصنوعی ارتش خود است</title>
       <link>https://sputnikiran.github.io/news/106119-بریتانیا-به-دنبال-استخراج.html</link>
@@ -450,15 +459,6 @@
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106066-تصادف-یک-قطار-سریعالسیر-د.html</guid>
       <pubDate>Sat, 19 Dec 2026 12:47:00 GMT</pubDate>
       <description>🔸به گفته پلیس آلمان، یک قطار سریع‌السیر «ICE 655» که از بُن به سمت ایستگاه «برلین اوست‌بان‌هوف» در حرکت بود، در یک گذرگاه هم‌سطح در نزدیکی برلین با یک خودرو برخورد کرد که این حادثه منجر به جان باختن دو نفر شد. 🔸هر دو قربانی در خودرویی حضور داشتند که در منطقه «پوتسدام-گولم» با قطار برخورد کرد. این خودرو بر اثر شدت برخورد به‌طور کامل منهدم شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-    </item>
-    <item>
-      <title>چین ماهواره سنجش از دور یائوگان-</title>
-      <link>https://sputnikiran.github.io/news/106065-چین-ماهواره-سنجش-از-دور-ی.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106065-چین-ماهواره-سنجش-از-دور-ی.html</guid>
-      <pubDate>Sat, 19 Dec 2026 12:17:00 GMT</pubDate>
-      <description>را به فضا پرتاب کرد 🔸 چین ماهواره «یائوگان-50 05» را با استفاده از یک فروند موشک اصلاح‌شده «لانگ مارچ-6» از مرکز پرتاب ماهواره تای‌یوان در استان شانشی به مدار زمین فرستاد. 🔸 به گفته مقامات چینی، از این ماهواره برای نقشه‌برداری زمینی، برآورد میزان محصول کشاورزی و پیشگیری و امدادرسانی در بلایای طبیعی استفاده خواهد شد. این مأموریت پنجمین پرتاب از سری ماهواره‌های یائوگان-50 در سال 2026 به شمار می‌رود. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106065.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106065.jpg" medium="image" />
     </item>
   </channel>
 </rss>
