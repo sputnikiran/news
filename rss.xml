@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 20 Dec 2026 19:18:59 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:48:27 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>سخنگوی وزارت خارجه روسیه: زلنسکی در جایی قرار خواهد گرفت که شایسته‌ی آن است: درون یک چمدان</title>
+      <link>https://sputnikiran.github.io/news/106129-سخنگوی-وزارت-خارجه-روسیه.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106129-سخنگوی-وزارت-خارجه-روسیه.html</guid>
+      <pubDate>Sun, 20 Dec 2026 19:47:00 GMT</pubDate>
+      <description>🔸ماریا زاخارووا سخنگوی وزارت خارجه روسیه در واکنش به یک شوخی فرانسوی که در آن گفته شده بود مکرون با یک چمدان بزرگ به اجلاس گروه 20 در میامی می‌رود، در حالی که رئیس رژیم کی‌یف درون آن پنهان شده است. 🔸وی در ادامه افزود که زلنسکی فاقد تحصیلات مرتبط، تجربه سیاسی یا استعداد لازم برای اداره یک کشور است. 🔸این دیپلمات در گفتگو با نشریه فرانسوی «ژئوپلیتیک پروفوند» گفت: «در واقع، این داستانِ یک دلقک است؛ مضمونی که احتمالاً برای مردم فرانسه، مخاطبان در سراسر اروپای غربی و حتی در ادبیات خودِ ما، یعنی ادب</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106129.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106129.jpg" medium="image" />
+    </item>
     <item>
       <title>مهم‌ترین اخبار شامگاهی در</title>
       <link>https://sputnikiran.github.io/news/106128-مهمترین-اخبار-شامگاهی-در.html</link>
@@ -452,15 +461,6 @@
       <description>اسعد الشیبانی، وزیر امور خارجه سوریه، و شیشیر خانال، وزیر امور خارجه نپال، این موضوع را در یک کنفرانس مطبوعاتی مشترک در دمشق اعلام کردند. مهم‌ترین اظهارات اسعد الشیبانی، وزیر امور خارجه سوریه: 🔶سوریه مسئولیت کامل کشته شدن چهار نظامی نپالی را بر عهده اسرائیل می‌داند. 🔶دمشق چهار نقض مرتبط از سوی اسرائیل را ثبت کرده است: تجاوز به حاکمیت سوریه، نقض توافق سال 1974، کشته شدن چهار صلح‌بان و ممانعت از دسترسی تیم‌های دفاع مدنی برای تخلیه مجروحان، با وجود سازوکارهای رفع تداخل موجود. 🔶سوریه و نپال خواست</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106075.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106075.jpg" medium="image" />
-    </item>
-    <item>
-      <title>ارتش اسرائیل از کشته شدن دو عضو حزب‌الله در جنوب لبنان خبر داد</title>
-      <link>https://sputnikiran.github.io/news/106074-ارتش-اسرائیل-از-کشته-شدن.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106074-ارتش-اسرائیل-از-کشته-شدن.html</guid>
-      <pubDate>Sat, 19 Dec 2026 15:47:00 GMT</pubDate>
-      <description>🔶ارتش اسرائیل اعلام کرد که آنها سوار بر یک موتورسیکلت در منطقه الدمشقیه در نزدیکی منطقه امنیتی در جنوب لبنان، در حال حرکت بودند که مورد اصابت قرار گرفتند. بر اساس بیانیه دفتر مطبوعاتی ارتش اسرائیل، این حمله شامگاه دیروز توسط نیروی هوایی اسرائیل انجام شده است؛ ارتش اعلام کرده که قصد دارد ضمن حفظ آتش‌بس، به خنثی‌سازی تهدیدها ادامه دهد. 🔶طی ماه گذشته، با وجود برقراری آتش‌بس، ارتش اسرائیل به انجام حملات هوایی و تخریب ساختمان‌ها در جنوب لبنان و دره بقاع ادامه داده و مدعی است که اهداف مورد حمله، تأس</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106074.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106074.jpg" medium="image" />
     </item>
   </channel>
 </rss>
