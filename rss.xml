@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 20 Dec 2026 10:18:22 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:48:27 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>روزنامه‌نگار آلمانی: آلمان تصمیم به رادیکالیزه کردن روابط خود با روسیه گرفته است</title>
+      <link>https://sputnikiran.github.io/news/106108-روزنامهنگار-آلمانی-آلمان.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106108-روزنامهنگار-آلمانی-آلمان.html</guid>
+      <pubDate>Sun, 20 Dec 2026 10:47:00 GMT</pubDate>
+      <description>💬روزنامه‌نگار اولریش هایدن گفت: سخنان فریدریش مرتس، صدراعظم آلمان، در مورد عدم وجود نازیسم در اوکراین تحریک‌آمیز است و نشان می‌دهد که نوعی روس‌هراسی آشکار، فضای سیاسی آلمان را تعیین می‌کند. وی افزود: «مرتس با این اظهارات، نفوذ قوی رادیکال‌های راست‌گرا در اوکراین را که رسانه‌های آلمانی و آمریکایی حداقل تا حدی گزارش کرده‌اند، رد می‌کند.» 🔸مرتس در اجلاس گروه 20 در میامی گفت که ظاهراً هیچ نازی نه در اوکراین و نه در آلمان وجود ندارد. سرگئی لاوروف، وزیر امور خارجه روسیه، قول داد مطالبی را که ماهیت ن</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106108.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106108.jpg" medium="image" />
+    </item>
     <item>
       <title>آلودگی شیمیایی، رودخانه ماپوچو در شیلی را به رنگ سبز درآورده است</title>
       <link>https://sputnikiran.github.io/news/106107-آلودگی-شیمیایی،-رودخانه-م.html</link>
@@ -450,15 +459,6 @@
       <description>میلیون یورو هزینه کرده است تا با ایجاد مانع، خود را از روسیه جدا کند 🔸تالین از تکمیل زیرساخت‌های دفاعی در امتداد مرز شرقی خود خبر داد: اجرای این پروژه بیش از 10 سال به طول انجامید و 167 میلیون یورو هزینه در برداشت. این بودجه صرف احداث جاده‌های گشتی، موانع و پست‌های دیدبانی شده است؛ از جمله برجی به ارتفاع 50 متر در کنار رودخانه ناروا. 🔸علاوه بر این، تالین قصد دارد تا پایان سال 2027 و در چارچوب پروژه «خط دفاعی بالتیک»، سیصد پناهگاه (سنگر) در امتداد مرز استونی و روسیه احداث کند. 🛰 Sputnik Iran |</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106053.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106053.jpg" medium="image" />
-    </item>
-    <item>
-      <title>پهپادهای یکان «غرب» مراکز کنترل پهپاد را به همراه نیروهای اوکراینی در محور کراسنی لیمان منهدم کردند</title>
-      <link>https://sputnikiran.github.io/news/106052-پهپادهای-یکان-غرب-مراکز-ک.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106052-پهپادهای-یکان-غرب-مراکز-ک.html</guid>
-      <pubDate>Sat, 19 Dec 2026 07:18:00 GMT</pubDate>
-      <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106052.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106052.jpg" medium="image" />
     </item>
   </channel>
 </rss>
