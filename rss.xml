@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 20 Dec 2026 09:48:30 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:18:22 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>آلودگی شیمیایی، رودخانه ماپوچو در شیلی را به رنگ سبز درآورده است</title>
+      <link>https://sputnikiran.github.io/news/106107-آلودگی-شیمیایی،-رودخانه-م.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106107-آلودگی-شیمیایی،-رودخانه-م.html</guid>
+      <pubDate>Sun, 20 Dec 2026 10:17:00 GMT</pubDate>
+      <description>🔸مقامات در بحبوحه گزارش‌هایی مبنی بر غلظت بسیار بالای فلزات سنگین در رودخانه، دستور تعلیق عملیات در معدن مسئول و بستن ورودی‌های آب کانال‌های آبیاری را داده‌اند تا از رسیدن آلاینده‌ها به زمین‌های کشاورزی و آسیب رساندن به تولید مواد غذایی جلوگیری شود. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106107.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106107.jpg" medium="image" />
+    </item>
     <item>
       <title>روبیو: روسیه به‌عنوان یکی از بزرگ‌ترین اقتصادهای جهان، جایگاهش در گروه</title>
       <link>https://sputnikiran.github.io/news/106106-روبیو-روسیه-بهعنوان-یکی-ا.html</link>
@@ -450,15 +459,6 @@
       <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106052.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106052.jpg" medium="image" />
-    </item>
-    <item>
-      <title>رسانه: ایالات متحده آمریکا برای اعمال فشار بر کوبا، تفنگداران دریایی خود را به پایگاه گوانتانامو اعزام می‌کند</title>
-      <link>https://sputnikiran.github.io/news/106051-رسانه-ایالات-متحده-آمریکا.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106051-رسانه-ایالات-متحده-آمریکا.html</guid>
-      <pubDate>Sat, 19 Dec 2026 06:18:00 GMT</pubDate>
-      <description>🔸به گزارش روزنامه آمریکایی، واشنگتن در هفته‌های آینده یگان‌هایی از تفنگداران دریایی را برای برگزاری رزمایش‌های نظامی به پایگاه گوانتانامو در کوبا اعزام خواهد کرد؛ این اقدام بخشی از تلاش‌های بیش‌تر با هدف در بی‌خبری نگه داشتن رهبران کوبا و استفاده از چشم‌انداز مداخله مسلحانه به عنوان اهرم فشار در مذاکرات با دولت هاوانا است.» 🔸 دولت آمریکا چندین ماه است که سناریوهای نظامی در قبال کوبا را بررسی می‌کنند، اما این طرح‌ها تاکنون به مرحله اجرا نرسیده است. 🔸پیش‌تر،وزیر امور خارجه آمریکا، به وزیر امور </description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106051.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106051.jpg" medium="image" />
     </item>
   </channel>
 </rss>
