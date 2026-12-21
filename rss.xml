@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 21 Dec 2026 19:19:07 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:49:11 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>ثروتمندترین خانواده های جهان</title>
+      <link>https://sputnikiran.github.io/news/106179-ثروتمندترین-خانواده-های-ج.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106179-ثروتمندترین-خانواده-های-ج.html</guid>
+      <pubDate>Mon, 21 Dec 2026 19:48:00 GMT</pubDate>
+      <description>▫️طبق برآوردهای بلومبرگ، ثروت ثروتمندترین خانواده جهان، والتون‌ها، از نوادگان بنیانگذار فروشگاه‌های زنجیره‌ای آمریکایی والمارت، به ۵۷۶ میلیارد دلار افزایش یافته است. ▫️رتبه دوم به خانواده نهیان، سلسله حاکم بر شیوخ و امیران ابوظبی، با ثروت خالص تخمینی ۳۰۶.۵ میلیارد دلار اختصاص دارد. ▫️رتبه سوم به خانواده سلطنتی سعودی آل سعود (۲۰۹.۶ میلیارد دلار) اختصاص دارد. ▫️رتبه چهارم به خانواده حاکم قطری آل ثانی (۱۹۳.۱ میلیارد دلار) اختصاص دارد. ▫️رتبه پنجم به خانواده فرد کوک، بنیانگذار شرکت آمریکایی صنایع کو</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106179.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106179.jpg" medium="image" />
+    </item>
     <item>
       <title>رویدادهای مهم خبری جهان تا شامگاه</title>
       <link>https://sputnikiran.github.io/news/106178-رویدادهای-مهم-خبری-جهان-ت.html</link>
@@ -450,15 +459,6 @@
       <description>🔸ماریا زاخارووا سخنگوی وزارت خارجه روسیه در واکنش به یک شوخی فرانسوی که در آن گفته شده بود مکرون با یک چمدان بزرگ به اجلاس گروه 20 در میامی می‌رود، در حالی که رئیس رژیم کی‌یف درون آن پنهان شده است. 🔸وی در ادامه افزود که زلنسکی فاقد تحصیلات مرتبط، تجربه سیاسی یا استعداد لازم برای اداره یک کشور است. 🔸این دیپلمات در گفتگو با نشریه فرانسوی «ژئوپلیتیک پروفوند» گفت: «در واقع، این داستانِ یک دلقک است؛ مضمونی که احتمالاً برای مردم فرانسه، مخاطبان در سراسر اروپای غربی و حتی در ادبیات خودِ ما، یعنی ادب</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106129.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106129.jpg" medium="image" />
-    </item>
-    <item>
-      <title>مهم‌ترین اخبار شامگاهی در</title>
-      <link>https://sputnikiran.github.io/news/106128-مهمترین-اخبار-شامگاهی-در.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106128-مهمترین-اخبار-شامگاهی-در.html</guid>
-      <pubDate>Sun, 20 Dec 2026 19:18:00 GMT</pubDate>
-      <description>دسامبر: 🔸وزارت دفاع روسیه گزارش داد که نیروهای مسلح این کشور کنترل شهرک «برژنوئه» در منطقه خارکیف را به دست گرفته‌اند. 🔸بیروت شاهد بزرگ‌ترین گردهمایی هواداران حزب‌الله از زمان آغاز اعتراضات در چند هفته پیش بود. 🔸به گفته یک روزنامه‌نگار، آلمان تصمیم دارد که رویکردی تندتر و رادیکال‌تر در قبال روسیه در پیش بگیرد. 🔸در پی افزایش خشم عمومی نسبت به هزینه‌های زندگی، حدود 73 هزار نفر در سراسر فرانسه به خیابان‌ها آمدند. 🔸نیروی دریایی سپاه ایران: دو فروند نفتکش متخلف هنگام عبور از مسیرهای غیرمجاز تنگه</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106128.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106128.jpg" medium="image" />
     </item>
   </channel>
 </rss>
