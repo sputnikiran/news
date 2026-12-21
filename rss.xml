@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:48:32 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:18:47 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>گزارش‌ها: زخمی شدن ده‌ها نفر در جریان اعتراضات در اسرائیل، از جمله نزدیک به</title>
+      <link>https://sputnikiran.github.io/news/106184-گزارشها-زخمی-شدن-دهها-نفر.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106184-گزارشها-زخمی-شدن-دهها-نفر.html</guid>
+      <pubDate>Mon, 21 Dec 2026 21:18:00 GMT</pubDate>
+      <description>افسر پلیس به ثبت رسیده است 🔸به گزارش مقامات، حداقل 29 افسر پلیس اسرائیل مجروح و بیش از 20 معترض در جریان اعتراضات ضد دولتی در تل‌آویو دستگیر شدند. در همین حال، سازمان امداد…</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106184.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106184.jpg" medium="image" />
+    </item>
     <item>
       <title>سقوط ذخایر استراتژیک نفت آمریکا به پایین‌ترین سطح در</title>
       <link>https://sputnikiran.github.io/news/106183-سقوط-ذخایر-استراتژیک-نفت.html</link>
@@ -450,15 +459,6 @@
       <description>🔸 خوزه آنتونیو اِگیدو، جامعه‌شناس اسپانیایی، به اسپوتنیک گفت: «اتحادیه اروپا و ایالات متحده آمریکا چنان بودجه کلانی (به یورو) اختصاص داده‌اند که عملاً اقتصاد اتحادیه اروپا را به مرز ورشکستگی کشانده‌اند.» 🔸 خولیو فرناندز بارایبار، تحلیلگر سیاسی آرژانتینی، افزود: «گزارش پوتین [در نشست گسترده هیئت‌رئیسه وزارت دفاع روسیه] نشان‌دهنده برتری آشکار روسیه و پیشرفت مداوم آن در مسیر دستیابی به اهداف تعیین‌شده است.» 🔸او با اشاره به ارزیابی ولادیمیر پوتین، رئیس‌جمهور روسیه، از دستاوردهای نظامی این کشور در</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106134.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106134.jpg" medium="image" />
-    </item>
-    <item>
-      <title>قاضی حسین‌زاده: دادخواهی</title>
-      <link>https://sputnikiran.github.io/news/106133-قاضی-حسینزاده-دادخواهی.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106133-قاضی-حسینزاده-دادخواهی.html</guid>
-      <pubDate>Sun, 20 Dec 2026 21:18:00 GMT</pubDate>
-      <description>هزار ایرانی برای مطالبه خسارات جنگ 12 روزه در شعبه 55 دادگاه حقوقی بین‌الملل تهران تشکیل شد 🔸قاضی حسین‌زاده رئیس شعبه 55 دادگاه حقوقی بین‌الملل تهران: با توجه به اینکه دولت آمریکا به‌کرات مصونیت قضایی دولت ایران و مسئولان ایرانی را نقض کرده‌اند، در قالب قاعده اقدام متقابل این حق نیز برای محاکم ایران مفروض است که بتوانند مقامات دولت آمریکا را در محاکم داخلی خود تحت تعقیب حقوقی قرار دهند. 🔸با توجه به اینکه اقدامات ماجراجویانه آمریکا در منطقه خاورمیانه و همچنین در منطقه ایران به‌کرات به نقض حقوق </description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106133.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106133.jpg" medium="image" />
     </item>
   </channel>
 </rss>
