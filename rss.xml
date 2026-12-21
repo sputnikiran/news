@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:18:38 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:48:51 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>مجروح شدن</title>
+      <link>https://sputnikiran.github.io/news/106167-مجروح-شدن.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106167-مجروح-شدن.html</guid>
+      <pubDate>Mon, 21 Dec 2026 14:48:00 GMT</pubDate>
+      <description>نفر در تونس بر اثر برخورد قطار با یک کامیون 🔸به گزارش رسانه‌های تونسی، این حادثه در نزدیکی ایستگاه «تونس-مارین» رخ داد و موجب اختلال در رفت‌وآمد شد. 🔸گزارش‌ها حاکی از آن است که حال چهار تن از مجروحان وخیم است. این حادثه تلفات جانی در پی نداشت. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106167.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106167.jpg" medium="image" />
+    </item>
     <item>
       <title>ثبت تصویر پهپاد اسرائیلی به فاصله‌ای بسیار نزدیک از یک ساختمان مسکونی در شهرک «زیبقین» در جنوب لبنان</title>
       <link>https://sputnikiran.github.io/news/106166-ثبت-تصویر-پهپاد-اسرائیلی.html</link>
@@ -452,15 +461,6 @@
       <description>🔥شعله‌های عظیم و دود غلیظ، این مجموعه را فرا گرفته‌اند. ماشین ها و مأموران آتش‌نشانی در محل حضور دارند و تا کنون گزارشی از تلفات جانی ارائه نشده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106117.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106117.jpg" medium="image" />
-    </item>
-    <item>
-      <title>مهران قربانی: کریدور شمال جنوب ما در منطقه رشت –آستارا کریدور مهمی است</title>
-      <link>https://sputnikiran.github.io/news/106116-مهران-قربانی-کریدور-شمال.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106116-مهران-قربانی-کریدور-شمال.html</guid>
-      <pubDate>Sun, 20 Dec 2026 13:17:00 GMT</pubDate>
-      <description>🗣مهران قربانی، معاون حمل و نقل وزارت راه و شهرسازی جمهوری اسلامی ایران، در مصاحبه اختصاصی با اسپوتنیک در ادامه گفت: یکی از اهداف اصلی از کریدور شمال–جنوب که در دههٔ گذشته مورد توجه بوده و مطرح می شود متعلق به کشور روسیه بوده است. در ایده کریدور شمال–جنوب و شرق–غرب، پیگیری لازم دارد صورت می گیرد و در این جهت، اولویت‌های حمل‌ونقل مشخص شده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106116.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106116.jpg" medium="image" />
     </item>
   </channel>
 </rss>
