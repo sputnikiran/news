@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 21 Dec 2026 16:49:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:18:33 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>حملات روسیه به شناورهای حامل محموله‌های نظامی اوکراین به مقصد اودسا</title>
+      <link>https://sputnikiran.github.io/news/106173-حملات-روسیه-به-شناورهای-ح.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106173-حملات-روسیه-به-شناورهای-ح.html</guid>
+      <pubDate>Mon, 21 Dec 2026 17:17:00 GMT</pubDate>
+      <description>▫️وزارت دفاع روسیه گزارش داد که دو کشتی باری حامل تجهیزات نظامی به مقصد بندر اودسا در اوکراین، در دریا هدف قرار گرفتند. ▫️یک یدک‌کش دریایی نیز که توسط ارتش اوکراین مورد استفاده قرار می‌گرفت، هدف حمله واقع شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106173.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106173.jpg" medium="image" />
+    </item>
     <item>
       <title>تبدیل نفت خام به فرآورده‌های نفتی،  راهکاری برای کاهش آسیب‌پذیری اقتصادی ایران</title>
       <link>https://sputnikiran.github.io/news/106172-تبدیل-نفت-خام-به-فرآوردهه.html</link>
@@ -450,15 +459,6 @@
       <description>🔸زمین‌لرزه‌ای به بزرگی 5,7 ریشتر استان «وان» در شرق ترکیه را لرزاند. بر اساس گزارش رسانه‌های محلی، پنج نفر در این حادثه مجروح شده‌اند. 🔸تصاویری که در شبکه‌های اجتماعی دست‌به‌دست می‌شود، مردمی را نشان می‌دهد که با سراسیمگی از یک کافه می‌گریزند؛ همچنین در سوپرمارکت‌ها، هم‌زمان با وقوع ‌زمین لرزه، کالاها از قفسه‌ها به پایین می‌ریزند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106123.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106123.jpg" medium="image" />
-    </item>
-    <item>
-      <title>خبرنگار اسپوتنیک:</title>
-      <link>https://sputnikiran.github.io/news/106122-خبرنگار-اسپوتنیک.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106122-خبرنگار-اسپوتنیک.html</guid>
-      <pubDate>Sun, 20 Dec 2026 16:18:00 GMT</pubDate>
-      <description>نمایشگاه حمل و نقل و لجستیک تهران امسال همزمان با 21 نمایشگاه بین المللی قطعات، لوازم و مجموعه های خودرو برگزار شد 🔸این دو نمایشگاه در شرایط تحریم، جنگ و محاصره در ایران برگزار شده اما با این وجود به گفته ی برگزار کننده ی نمایشگاه شرکت هایی از اسپانیا، ارمنستان، ایتالیا، چین و کشورهای دیگر در آنها حضور داشتند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106122.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106122.jpg" medium="image" />
     </item>
   </channel>
 </rss>
