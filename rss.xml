@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:48:27 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:18:34 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>سفیر ایران در مسکو: با گرامیداشت یاد و نام و خاطره سردار شهید قاسم سلیمانی، سمبل مبارزه با تروریسم، از تندیس او رونمایی می کنیم</title>
+      <link>https://sputnikiran.github.io/news/106153-سفیر-ایران-در-مسکو-با-گرا.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106153-سفیر-ایران-در-مسکو-با-گرا.html</guid>
+      <pubDate>Mon, 21 Dec 2026 10:17:00 GMT</pubDate>
+      <description>🛰کاظم جلالی سفیر ایران در مسکو، پیش از کنفرانس مطبوعاتی نهایی در سفارت ایران در مسکو، مراسم رونمایی از تندیس قاسم سلیمانی را برگزار کرد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106153.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106153.jpg" medium="image" />
+    </item>
     <item>
       <title>رسانه‌های محلی: موج عظیمی نزدیک بود گردشگران را در نازاره، پرتغال، زیر آب ببرد</title>
       <link>https://sputnikiran.github.io/news/106152-رسانههای-محلی-موج-عظیمی-ن.html</link>
@@ -452,15 +461,6 @@
       <description>💬رابرت فیتسو، نخست وزیر اسلواکی، گفت که براتیسلاوا در مذاکرات مربوط به عضویت احتمالی اوکراین در اتحادیه اروپا در حوزه کشاورزی، موضع سختی اتخاذ خواهد کرد و هشدار داد که این اختلاف می‌تواند کل روند الحاق را سال‌ها به تأخیر بیندازد. فیتسو در یک سخنرانی ویدیویی گفت: «در مذاکرات مربوط به عضویت احتمالی اوکراین در آینده در اتحادیه اروپا، ما قاطعانه از کشاورزی خود محافظت خواهیم کرد - که ممکن است کل روند الحاق را سال‌ها تمدید کند.» 🔸اسلواکی در حال حاضر واردات برخی از کالاهای کشاورزی اوکراین را ممنوع کر</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106102.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106102.jpg" medium="image" />
-    </item>
-    <item>
-      <title>حریق در انبار روغن موتور قم در ایران/ دود سیاه در آسمان شهر پخش شد</title>
-      <link>https://sputnikiran.github.io/news/106100-حریق-در-انبار-روغن-موتور.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106100-حریق-در-انبار-روغن-موتور.html</guid>
-      <pubDate>Sun, 20 Dec 2026 07:47:00 GMT</pubDate>
-      <description></description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106100.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106100.jpg" medium="image" />
     </item>
   </channel>
 </rss>
