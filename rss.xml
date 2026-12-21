@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 21 Dec 2026 16:18:26 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:49:05 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>تبدیل نفت خام به فرآورده‌های نفتی،  راهکاری برای کاهش آسیب‌پذیری اقتصادی ایران</title>
+      <link>https://sputnikiran.github.io/news/106172-تبدیل-نفت-خام-به-فرآوردهه.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106172-تبدیل-نفت-خام-به-فرآوردهه.html</guid>
+      <pubDate>Mon, 21 Dec 2026 16:47:00 GMT</pubDate>
+      <description>▫️دکتر مصطفی تارین، مدرس دانشگاه و پژوهشگر روابط بین‌الملل، در گفت‌وگو با اسپوتنیک اظهار داشت: محدودیت‌های ایجادشده در منطقه به واسطه جنگ‌های اخیر، می‌تواند فرصتی برای جمهوری اسلامی ایران فراهم سازد تا با تبدیل نفت خام به فرآورده‌های نفتی، بخشی از نیازهای وارداتی خود را تأمین کند و حتی در شرایط محدودیت صادرات نفت خام، از محل صادرات فرآورده‌ها، درآمد ارزی به دست آورد. 🔶در واقع این موضوع یکی از مهم‌ترین ظرفیت‌های راهبردی ایران برای کاهش آسیب‌پذیری اقتصادی در شرایط اختلال صادرات نفت خام است. اما ت</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106172.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106172.jpg" medium="image" />
+    </item>
     <item>
       <title>رسانه: نخست وزیر جدید اسرائیل دستور بررسی استراتژی ایران را صادر کرد</title>
       <link>https://sputnikiran.github.io/news/106171-رسانه-نخست-وزیر-جدید-اسرا.html</link>
@@ -450,15 +459,6 @@
       <description>نمایشگاه حمل و نقل و لجستیک تهران امسال همزمان با 21 نمایشگاه بین المللی قطعات، لوازم و مجموعه های خودرو برگزار شد 🔸این دو نمایشگاه در شرایط تحریم، جنگ و محاصره در ایران برگزار شده اما با این وجود به گفته ی برگزار کننده ی نمایشگاه شرکت هایی از اسپانیا، ارمنستان، ایتالیا، چین و کشورهای دیگر در آنها حضور داشتند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106122.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106122.jpg" medium="image" />
-    </item>
-    <item>
-      <title>بزرگ‌ترین گردهمایی هواداران حزب‌الله از زمان آغاز اعتراضات در چند هفته پیش، در بیروت برگزار شد</title>
-      <link>https://sputnikiran.github.io/news/106121-بزرگترین-گردهمایی-هوادارا.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106121-بزرگترین-گردهمایی-هوادارا.html</guid>
-      <pubDate>Sun, 20 Dec 2026 15:47:00 GMT</pubDate>
-      <description>🔸حدود 75 هزار نفر در نزدیکی کاخ دولتی گرد هم آمدند. گروه‌هایی که پرچم‌های زرد این جنبش را در دست داشتند، از سراسر لبنان به محل تجمع رسیدند. 🔸شعارهایی علیه دولت لبنان، اسرائیل و ایالات متحده آمریکا سر داده شد. نعیم قاسم، از رهبران این جنبش، از هواداران خود خواست تا اعتراضات خیابانی را تشدید کنند. 🔸معترضان با خلع سلاح حزب‌الله و پیگرد قضایی افراد مرتبط با قاچاق سلاح مخالف هستند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106121.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106121.jpg" medium="image" />
     </item>
   </channel>
 </rss>
