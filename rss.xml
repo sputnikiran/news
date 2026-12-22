@@ -5,13 +5,31 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:18:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:48:51 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>یک جرثقیل روی یک ساختمان مسکونی شش طبقه در استانبول سقوط کرد</title>
+      <link>https://sputnikiran.github.io/news/106193-یک-جرثقیل-روی-یک-ساختمان.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106193-یک-جرثقیل-روی-یک-ساختمان.html</guid>
+      <pubDate>Tue, 22 Dec 2026 07:47:00 GMT</pubDate>
+      <description>🔸این حادثه هیچ مصدومی نداشت. در زمان حادثه هیچ اپراتوری در کابین جرثقیل نبود و آپارتمان‌های آسیب‌دیده خالی بودند. 🔸علت سقوط هنوز مشخص نشده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106193.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106193.jpg" medium="image" />
+    </item>
+    <item>
+      <title>نرخ ارز، سکه و طلا تا ساعت</title>
+      <link>https://sputnikiran.github.io/news/106192-نرخ-ارز،-سکه-و-طلا-تا-ساع.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106192-نرخ-ارز،-سکه-و-طلا-تا-ساع.html</guid>
+      <pubDate>Tue, 22 Dec 2026 07:47:00 GMT</pubDate>
+      <description>:00 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106192.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106192.jpg" medium="image" />
+    </item>
     <item>
       <title>سرویس امنیت فدرال روسیه توطئه اوکراینی‌ها برای بمب‌گذاری در جرثقیل راه‌آهن در حومه مسکو را خنثی کرد</title>
       <link>https://sputnikiran.github.io/news/106191-سرویس-امنیت-فدرال-روسیه-ت.html</link>
@@ -441,24 +459,6 @@
       <description>🔥بر اساس گزارش رسانه‌های سوری، حدود 50 دانشجو در اثر آتش‌سوزی در خوابگاه دانشجویی در شهر حما، واقع در غرب سوریه، دچار مشکلاتی مانند خفگی موقت، ازدحام و وحشت شدند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106143.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106143.jpg" medium="image" />
-    </item>
-    <item>
-      <title>رسانه: جنگجویان کلمبیایی برای یادگیری نحوه کار با پهپاد به اوکراین سفر می‌کنند</title>
-      <link>https://sputnikiran.github.io/news/106142-رسانه-جنگجویان-کلمبیایی-ب.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106142-رسانه-جنگجویان-کلمبیایی-ب.html</guid>
-      <pubDate>Mon, 21 Dec 2026 07:18:00 GMT</pubDate>
-      <description></description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106142.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106142.jpg" medium="image" />
-    </item>
-    <item>
-      <title>ارتش روسیه حملاتی به زیرساخت‌های نظامی اوکراین به انجام رساند</title>
-      <link>https://sputnikiran.github.io/news/106141-ارتش-روسیه-حملاتی-به-زیرس.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106141-ارتش-روسیه-حملاتی-به-زیرس.html</guid>
-      <pubDate>Mon, 21 Dec 2026 06:47:00 GMT</pubDate>
-      <description>▫️وزارت دفاع روسیه اعلام کرد، ارتش این کشور در جریان حملات شب گذشته زیرساخت‌های نظامی اوکراین را در چندین منطقه هدف قرار داد. ▫️طبق این گزارش، پل کابلی جاده‌ای زاپاروژیه مرتبط با ترانزیت تجهیزات و محموله‌های نظامی برای اوکراین، زیرساخت‌های بندری چرنومورسک مرتبط با تخلیه محموله‌های نظامی و دو منظوره برای اوکراین و یک کشتی باری حامل محموله‌های نظامی به مقصد بندر اودسا هدف قرار گرفتند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106141.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106141.jpg" medium="image" />
     </item>
   </channel>
 </rss>
