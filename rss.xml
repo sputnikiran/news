@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 22 Dec 2026 17:48:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:19:09 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>نسخه مبتنی برهوش مصنوعی دوگین: «ماگا</title>
+      <link>https://sputnikiran.github.io/news/106228-نسخه-مبتنی-برهوش-مصنوعی-د.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106228-نسخه-مبتنی-برهوش-مصنوعی-د.html</guid>
+      <pubDate>Tue, 22 Dec 2026 18:18:00 GMT</pubDate>
+      <description>» (MAGA 2.0) در حال شکل‌گیری است ▫️به عقیده نسخه مبتنی بر هوش مصنوعی آلکساندر دوگین، اندیشمند روس، رویداد «آمریکا‌فست» (AmericaFest) نمایی از آینده محافظه‌کاران آمریکا در آستانه سال 2028 ارائه داد؛ جایی که چهره‌های سیاسی نوظهور، طرفدار عدم مداخله در امور خارجی، پایان دادن به رویارویی با روسیه و تمرکز مجدد بر اولویت‌های داخلی هستند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106228.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106228.jpg" medium="image" />
+    </item>
     <item>
       <title>کاروان موتورسیکلت‌هایی که توسط هواداران «حزب‌الله» لبنان در بیروت به راه افتاد</title>
       <link>https://sputnikiran.github.io/news/106227-کاروان-موتورسیکلتهایی-که.html</link>
@@ -450,15 +459,6 @@
       <description>▫️وزارت امور خارجه روسیه گزارش داد که سفارت روسیه در برلین پرونده‌ای حاوی حقایق ملموس و شواهد انکارناپذیر از گسترش ایدئولوژی نئونازی در اوکراین را به دفتر صدراعظم آلمان تحویل داده است. ▫️این مدارک همچنین به مقر اتحادیه اروپا و ناتو ارائه خواهد شد. ▫️این اقدام پس از تبادل نظر در اجلاس گروه ۲۰ در میامی انجام شد، جایی که فریدریش مرتس، صدراعظم آلمان، ادعا کرد که نازیسم دیگر نه در اوکراین و نه در آلمان وجود ندارد. ▫️سرگئی لاوروف، وزیر امور خارجه روسیه، با وعده ارسال مجموعه‌ای از اسناد، عکس‌ها و فیلم‌</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106174.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106174.jpg" medium="image" />
-    </item>
-    <item>
-      <title>حملات روسیه به شناورهای حامل محموله‌های نظامی اوکراین به مقصد اودسا</title>
-      <link>https://sputnikiran.github.io/news/106173-حملات-روسیه-به-شناورهای-ح.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106173-حملات-روسیه-به-شناورهای-ح.html</guid>
-      <pubDate>Mon, 21 Dec 2026 17:17:00 GMT</pubDate>
-      <description>▫️وزارت دفاع روسیه گزارش داد که دو کشتی باری حامل تجهیزات نظامی به مقصد بندر اودسا در اوکراین، در دریا هدف قرار گرفتند. ▫️یک یدک‌کش دریایی نیز که توسط ارتش اوکراین مورد استفاده قرار می‌گرفت، هدف حمله واقع شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106173.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106173.jpg" medium="image" />
     </item>
   </channel>
 </rss>
