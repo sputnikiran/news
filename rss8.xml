@@ -5,7 +5,7 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:19:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:49:11 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss8.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
@@ -13,10 +13,28 @@
       <link>https://sputnikiran.github.io/news/</link>
     </image>
     <item>
+      <title>کارشناس: حملات روسیه به پل‌های منطقه زاپاروژیه، لجستیک نظامی اوکراین را فلج کرده است</title>
+      <link>https://sputnikiran.github.io/news/106233-کارشناس-حملات-روسیه-به-پل.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106233-کارشناس-حملات-روسیه-به-پل.html</guid>
+      <pubDate>Tue, 22 Dec 2026 19:49:11 GMT</pubDate>
+      <description>▫️الکسی بورزنکو، تحلیلگر نظامی و خبرنگار نظامی سابق، به خبرگزاری اسپوتنیک گفت که حمله به پل «پراوبراژنسکی» (Preobrazhensky) پس از آسیب دیدن دو گذرگاه دیگر — یعنی پل کابلی و جاده‌ای که از روی سد نیروگاه برق‌آبی «دنیپر» می‌گذرد — صورت گرفته است. ▫️بورزنکو خاطرنشان می‌کند که نیروهای اوکراینی دیگر نمی‌توانند از این پل آسیب‌دیده برای انتقال تجهیزات سنگین نظامی و کامیون‌های حامل مهمات استفاده کنند. 🗣 او توضیح می‌دهد: «با قطع این مسیر، ما عملاً یگان‌های اوکراینی مستقر در کرانه چپ را بدون مهمات رها می‌</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106233.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106233.jpg" medium="image" />
+    </item>
+    <item>
+      <title>حمله اسرائیل به شهرک «براشیت» در جنوب لبنان</title>
+      <link>https://sputnikiran.github.io/news/106232-حمله-اسرائیل-به-شهرک-براش.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106232-حمله-اسرائیل-به-شهرک-براش.html</guid>
+      <pubDate>Tue, 22 Dec 2026 16:49:11 GMT</pubDate>
+      <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106232.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106232.jpg" medium="image" />
+    </item>
+    <item>
       <title>اخبار مهم جهان تا شبانگاه</title>
       <link>https://sputnikiran.github.io/news/106231-اخبار-مهم-جهان-تا-شبانگاه.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106231-اخبار-مهم-جهان-تا-شبانگاه.html</guid>
-      <pubDate>Tue, 22 Dec 2026 19:19:04 GMT</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:49:11 GMT</pubDate>
       <description>دسامبر ▫️پوتین: تا پایان سال 2026، کل گردش مالی تجاری بین کشورهای عضو اتحادیه اقتصادی اوراسیا باید از 100 میلیارد دلار فراتر رود. ▫️کرملین: مسکو به برگزاری مذاکرات جدید روسیه، آمریکا و اوکراین پس از تعطیلات سال نو میلادی امیدوار است. ▫️رسانه‌های فلسطینی گزارش می‌دهند که حمله اسرائیل به غزه منجر به کشته شدن یک نفر و زخمی شدن 13 نفر دیگر شده است. ▫️راهپیمایی موتورسواران که توسط حامیان جنبش حزب‌الله لبنان سازماندهی شده، در بیروت در حال برگزاری است. ▫️کارشناس: تحریم‌های آمریکا نتوانسته اقتصادهای هدف</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106231.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106231.jpg" medium="image" />
@@ -25,7 +43,7 @@
       <title>حداقل</title>
       <link>https://sputnikiran.github.io/news/106230-حداقل.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106230-حداقل.html</guid>
-      <pubDate>Tue, 22 Dec 2026 16:19:04 GMT</pubDate>
+      <pubDate>Tue, 22 Dec 2026 10:49:11 GMT</pubDate>
       <description>نفر در اثر رانش زمین در پرو جان خود را از دست داده‌اند ▫️مارکو ویگنلی، وزیر کشاورزی و آبیاری پرو این خبر را اعلام کرد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106230.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106230.jpg" medium="image" />
@@ -34,7 +52,7 @@
       <title>سردار شکارچی: ارتش تحقیر شده آمریکا قدرت نزدیک شدن به آب‌های ایران را ندارد</title>
       <link>https://sputnikiran.github.io/news/106229-سردار-شکارچی-ارتش-تحقیر-ش.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106229-سردار-شکارچی-ارتش-تحقیر-ش.html</guid>
-      <pubDate>Tue, 22 Dec 2026 13:19:04 GMT</pubDate>
+      <pubDate>Tue, 22 Dec 2026 07:49:11 GMT</pubDate>
       <description>سخنگوی ارشد نیروهای مسلح ایران: ▫️فرمانده سنتکام باید بداند که قدرت در لفاظی‌های رسانه‌ای و نمایش ناوهای پوسیده و زنگ‌زده، تجهیزات فرسوده و نظامیان افسرده در حال خودکشی نیست؛ بلکه قدرت در اراده‌ای است که ایران با آن شما را شکست داده است. ▫️چنین اراده‌ای ارتش ورشکسته آمریکا را از خلیج فارس، تنگه هرمز و دریای عمان اخراج کرد، به‌طوری که ارتش تحقیرشده آمریکا قدرت نزدیک شدن به مرزهای آبی ایران مقتدر را ندارد. ▫️اقدامات رسانه‌ای تحت عنوان عملیات روانی، تنها پوششی برای پنهان کردن یک ارتش ویران و تحقیرش</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106229.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106229.jpg" medium="image" />
@@ -43,7 +61,7 @@
       <title>نسخه مبتنی برهوش مصنوعی دوگین: «ماگا</title>
       <link>https://sputnikiran.github.io/news/106228-نسخه-مبتنی-برهوش-مصنوعی-د.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106228-نسخه-مبتنی-برهوش-مصنوعی-د.html</guid>
-      <pubDate>Tue, 22 Dec 2026 10:19:04 GMT</pubDate>
+      <pubDate>Tue, 22 Dec 2026 04:49:11 GMT</pubDate>
       <description>» (MAGA 2.0) در حال شکل‌گیری است ▫️به عقیده نسخه مبتنی بر هوش مصنوعی آلکساندر دوگین، اندیشمند روس، رویداد «آمریکا‌فست» (AmericaFest) نمایی از آینده محافظه‌کاران آمریکا در آستانه سال 2028 ارائه داد؛ جایی که چهره‌های سیاسی نوظهور، طرفدار عدم مداخله در امور خارجی، پایان دادن به رویارویی با روسیه و تمرکز مجدد بر اولویت‌های داخلی هستند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106228.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106228.jpg" medium="image" />
@@ -52,7 +70,7 @@
       <title>کاروان موتورسیکلت‌هایی که توسط هواداران «حزب‌الله» لبنان در بیروت به راه افتاد</title>
       <link>https://sputnikiran.github.io/news/106227-کاروان-موتورسیکلتهایی-که.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106227-کاروان-موتورسیکلتهایی-که.html</guid>
-      <pubDate>Tue, 22 Dec 2026 07:19:04 GMT</pubDate>
+      <pubDate>Tue, 22 Dec 2026 01:49:11 GMT</pubDate>
       <description>▫️نعیم قاسم، دبیرکل حزب‌الله، پیش‌تر اظهار داشته بود که مسیر کنونیِ در پیش گرفته شده توسط مقامات لبنان، به فتنه، هرج‌ومرج و ویرانی لبنان منجر خواهد شد؛ وی همچنین نسبت به تداوم اجرای تصمیمات و اقداماتی که آن‌ها را «خصمانه» و «ویرانگر» توصیف کرد، هشدار داد. ▫️در همین حال، نواف سلام، نخست‌وزیر مأمور به تشکیل کابینه در لبنان، بر ضرورت مسالمت‌آمیز ماندن هرگونه اعتراضات خیابانی تأکید کرد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106227.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106227.jpg" medium="image" />
@@ -61,28 +79,10 @@
       <title>عراقچی: اتهاماتی که رژیم اسرائیل می‌زند، اعتراف به جرائم خودشان است</title>
       <link>https://sputnikiran.github.io/news/106226-عراقچی-اتهاماتی-که-رژیم-ا.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106226-عراقچی-اتهاماتی-که-رژیم-ا.html</guid>
-      <pubDate>Tue, 22 Dec 2026 04:19:04 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 22:49:11 GMT</pubDate>
       <description>وزیر خارجه ایران: هر اتهامی که اسرائیل (و طرفدارانِ «اول اسرائیل») می‌زنند، همیشه اعترافی به جرائم خودشان است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106226.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106226.jpg" medium="image" />
-    </item>
-    <item>
-      <title>از بنای یادبود برادری رزمی سربازان روسیه و کره‌ شمالی در کورسک رونمایی شد</title>
-      <link>https://sputnikiran.github.io/news/106225-از-بنای-یادبود-برادری-رزم.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106225-از-بنای-یادبود-برادری-رزم.html</guid>
-      <pubDate>Tue, 22 Dec 2026 01:19:04 GMT</pubDate>
-      <description>▫️بلائوسوف، وزیر دفاع روسیه، الکساندر خینشتاین، استاندار کورسک و نماینده‌ای از فرماندهی ارتش خلق کره شمالی در این مراسم شرکت کردند. ▫️بلائوسوف خاطرنشان کرد: «رویداد امروز نقطه عطف مهمی در تاریخ مشترک ماست.» 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106225.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106225.jpg" medium="image" />
-    </item>
-    <item>
-      <title>شویگو: شورای علمی و کارشناسی روسیه در تدوین راهبرد امنیت ملی نقش دارد</title>
-      <link>https://sputnikiran.github.io/news/106224-شویگو-شورای-علمی-و-کارشنا.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106224-شویگو-شورای-علمی-و-کارشنا.html</guid>
-      <pubDate>Mon, 21 Dec 2026 22:19:04 GMT</pubDate>
-      <description>▫️سرگئی شویگو، دبیر شورای امنیت روسیه، امروز در نشست این شورا اعلام کرد که «شورای علمی و کارشناسی» وابسته به شورای امنیت، در سال 2026 تعداد 25 گزارش به ولادیمیر پوتین، رئیس‌جمهور روسیه، ارائه کرده است. شویگو تأکید کرد: «توصیه‌های اعضای شورای علمی و کارشناسی در تدوین تصمیمات شورای امنیت به‌طور گسترده مورد استفاده قرار گرفته است.» این کارشناسان در موارد زیر مشارکت داشته‌اند: 🟠 تشکیل نیروهای سامانه‌های بدون سرنشین روسیه و به‌کارگیری فناوری‌های نظامی پیشرفته 🟠 مقابله با تهدیدات پهپادهای دریایی و ح</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106224.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106224.jpg" medium="image" />
     </item>
   </channel>
 </rss>
