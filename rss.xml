@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 22 Dec 2026 18:50:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:19:04 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>اخبار مهم جهان تا شبانگاه</title>
+      <link>https://sputnikiran.github.io/news/106231-اخبار-مهم-جهان-تا-شبانگاه.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106231-اخبار-مهم-جهان-تا-شبانگاه.html</guid>
+      <pubDate>Tue, 22 Dec 2026 19:18:00 GMT</pubDate>
+      <description>دسامبر ▫️پوتین: تا پایان سال 2026، کل گردش مالی تجاری بین کشورهای عضو اتحادیه اقتصادی اوراسیا باید از 100 میلیارد دلار فراتر رود. ▫️کرملین: مسکو به برگزاری مذاکرات جدید روسیه، آمریکا و اوکراین پس از تعطیلات سال نو میلادی امیدوار است. ▫️رسانه‌های فلسطینی گزارش می‌دهند که حمله اسرائیل به غزه منجر به کشته شدن یک نفر و زخمی شدن 13 نفر دیگر شده است. ▫️راهپیمایی موتورسواران که توسط حامیان جنبش حزب‌الله لبنان سازماندهی شده، در بیروت در حال برگزاری است. ▫️کارشناس: تحریم‌های آمریکا نتوانسته اقتصادهای هدف</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106231.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106231.jpg" medium="image" />
+    </item>
     <item>
       <title>حداقل</title>
       <link>https://sputnikiran.github.io/news/106230-حداقل.html</link>
@@ -450,15 +459,6 @@
       <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106177.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106177.jpg" medium="image" />
-    </item>
-    <item>
-      <title>نشست غیررسمی سالانه رهبران کشورهای مستقل مشترک المنافع در سن پترزبورگ آغاز شد</title>
-      <link>https://sputnikiran.github.io/news/106176-نشست-غیررسمی-سالانه-رهبرا.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106176-نشست-غیررسمی-سالانه-رهبرا.html</guid>
-      <pubDate>Mon, 21 Dec 2026 18:47:00 GMT</pubDate>
-      <description>بیانات کلیدی ولادیمیر پوتین: ▫️انتخاب کشورهای مستقل مشترک المنافع برای حفظ روابط نزدیک سیاسی و اقتصادی کاملاً خود را توجیه کرده است. ▫️سهم ارزهای ملی کشورهای مستقل مشترک المنافع در تسویه حساب‌های متقابل از 90 درصد فراتر رفته است. ▫️پویایی مثبت تجارت متقابل در کشورهای مستقل مشترک المنافع به رشد اقتصادی کشورهای مشترک المنافع کمک می‌کند. ▫️انتظار می‌رود گردش مالی تجاری روسیه با شرکای خود در کشورهای مستقل مشترک المنافع تا پایان سال از 120 میلیارد دلار فراتر رود. ▫️رئیس جمهور روسیه پیشنهاد اعلام سال </description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106176.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106176.jpg" medium="image" />
     </item>
   </channel>
 </rss>
