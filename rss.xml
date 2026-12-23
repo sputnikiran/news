@@ -5,13 +5,20 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 23 Dec 2026 10:48:56 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:18:39 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>نماینده مصری خواستار تحقیق درباره دست داشتن بریتانیا و اوکراین در کشتار معترضان در سال</title>
+      <link>https://sputnikiran.github.io/news/106262-نماینده-مصری-خواستار-تحقی.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106262-نماینده-مصری-خواستار-تحقی.html</guid>
+      <pubDate>Wed, 23 Dec 2026 11:17:00 GMT</pubDate>
+      <description>شد 🔶عطف مغاوری، نماینده مجلس و رئیس فراکسیون پارلمانی حزب اتحادیه پیشروی ملی در مجلس نمایندگان مصر، به اسپوتنیک گفت: «بر اساس روایت ارائه‌شده، اطلاعات بریتانیا این عملیات را هدایت کرده و اتباع اوکراین مستقیماً در اجرای آن مشارکت داشته‌اند. باید تحقیقاتی انجام شود تا مسئولیت هر یک از طرف‌ها مشخص گردد.» «به نظر من، تحقیقات در این پرونده برای حمایت از حقوق قربانیان و جلوگیری از تکرار مداخله خارجی ضروری است. نبود مسئولیت‌پذیری، سرویس‌های اطلاعاتی خارجی را به تلاش برای تأثیرگذاری بر زندگی سیاسی مصر </description>
+    </item>
     <item>
       <title>کنفرانس مطبوعاتی ترامپ و گادی آیزنکوت پس از نخستین دیدار؛ از ایران تا توافق‌های ابراهیم</title>
       <link>https://sputnikiran.github.io/news/106261-کنفرانس-مطبوعاتی-ترامپ-و.html</link>
@@ -446,15 +453,6 @@
       <description>🔸در روستای یوسف‌پت در ایالت تلانگانا، دوربین‌های مداربسته، صحنه‌ای را ثبت کردند که در آن این حیوان به سمت روستاییان حمله‌ور شد و یک مرد را به زمین انداخت، و سپس ناپدید شد. دو نفر دچار جراحات جزئی شدند و به بیمارستان منتقل شدند. 🔸همچنین، پلنگ در نزدیکی یک مدرسه دولتی مشاهده شد. به منظور حفظ امنیت، مقامات 220 دانش‌آموز را تخلیه کردند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106208.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106208.jpg" medium="image" />
-    </item>
-    <item>
-      <title>جانشین فرمانده نیروی پدافند ارتش ایران: افسانه رادارگریزی پرنده‌های آمریکایی با عملیات‌های موفقِ شبکهِ یکپارچه پدافند کشور، در آسمان تنگه هرمز و خلیج فارس شکسته شده است</title>
-      <link>https://sputnikiran.github.io/news/106206-جانشین-فرمانده-نیروی-پداف.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106206-جانشین-فرمانده-نیروی-پداف.html</guid>
-      <pubDate>Tue, 22 Dec 2026 12:18:00 GMT</pubDate>
-      <description>🔸وقتی کوچک‌ترین تحرکات جنگنده F-15 آمریکایی زیر ذره‌بین پدافند ایران است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106206.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106206.jpg" medium="image" />
     </item>
   </channel>
 </rss>
