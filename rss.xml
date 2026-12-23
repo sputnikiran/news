@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:18:23 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:48:44 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>ترامپ وعده داد در صورتی که ایران تسلیم نشود، در مورد آن تصمیم‌گیری خواهد کرد</title>
+      <link>https://sputnikiran.github.io/news/106244-ترامپ-وعده-داد-در-صورتی-ک.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106244-ترامپ-وعده-داد-در-صورتی-ک.html</guid>
+      <pubDate>Wed, 23 Dec 2026 06:48:00 GMT</pubDate>
+      <description>🔶ترامپ پس از دیدار با گادی آیزنکوت، مقام اسرائیلی، گفت: «اگر آن‌ها — می‌دانید — اساساً تسلیم نشوند، ما تصمیم خواهیم گرفت.» 🔶با این حال، رهبر آمریکا اظهار داشت که دولت او در حال حاضر «برنامه فوری» مشخصی برای اقدامات بعدی در مناقشه با تهران ندارد. 🔶در اواسط ماه ژوئن، واشنگتن و تهران یادداشتی را امضا کردند که هدف آن آغاز یک روند صلح بود. با این حال، حملات متقابل به‌زودی از سر گرفته شد. از آن زمان تاکنون، هر دو طرف تلاش‌هایی برای حل‌وفصل این وضعیت انجام داده‌اند، اما به دلیل اختلافات مداوم، این ت</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106244.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106244.jpg" medium="image" />
+    </item>
     <item>
       <title>روسیه اهداف صنایع نظامی و زیرساختی اوکراین را مورد اصابت قرار داد</title>
       <link>https://sputnikiran.github.io/news/106243-روسیه-اهداف-صنایع-نظامی-و.html</link>
@@ -450,15 +459,6 @@
       <description>پهپاد اوکراینی بر فراز خاک روسیه ▫️وزارت دفاع روسیه اعلام کرد که سامانه های پدافند هوایی این کشور طی شب گذشته 73 پهپاد اوکراینی را بر فراز مناطق مختلف روسیه سرنگون کرده اند. ▫️اسپوتنیک تاریخچهٔ درگیری اوکراین را در اینجا برای شما گردآوری کرده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106189.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106189.jpg" medium="image" />
-    </item>
-    <item>
-      <title>اسپیس ایکس پس از پرتاب استارشیپ، موشک سوپر هوی را با موفقیت فرود آورد</title>
-      <link>https://sputnikiran.github.io/news/106188-اسپیس-ایکس-پس-از-پرتاب-اس.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106188-اسپیس-ایکس-پس-از-پرتاب-اس.html</guid>
-      <pubDate>Tue, 22 Dec 2026 06:17:00 GMT</pubDate>
-      <description>🚀این موشک توسط بازوهای رباتیک برج پرتاب در محل پرتاب استارشیپ در تگزاس برداشته شد. خود استارشیپ به پرواز مداری خود ادامه می‌دهد و قرار است در طی آن 24 ماهواره استارلینک را به فضا پرتاب کند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106188.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106188.jpg" medium="image" />
     </item>
   </channel>
 </rss>
