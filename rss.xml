@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:48:32 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:19:47 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>هنرمند کنیایی، ضایعات فلزی را به آثار هنری مد روز تبدیل می‌کند</title>
+      <link>https://sputnikiran.github.io/news/106319-هنرمند-کنیایی،-ضایعات-فلز.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106319-هنرمند-کنیایی،-ضایعات-فلز.html</guid>
+      <pubDate>Thu, 24 Dec 2026 12:18:00 GMT</pubDate>
+      <description>🔸سیم‌های قدیمی، خرده‌های فلز و قطعات الکترونیکی - برای اکثر مردم، اینها فقط زباله هستند. اما برای هنرمند کنیایی، سیروس کبیرو، این مواد به لوازم جانبی منحصر به فردی تبدیل می‌شوند که صحنه مد جهانی را طوفانی می‌کنند. راز پشت کار او چیست؟ 🔸کبیرو که در نایروبی متولد شده است، در کوروگوچو، محله ای در نزدیکی یک محل دفن زباله، بزرگ شد. از سنین جوانی، از ساختن اشیاء غیرمعمول از اقلام دور ریختنی لذت می‌برد و به آنها زندگی دوباره می‌بخشید. 🔸امروزه، این هنرمند عینک‌های متمایزی به نام “C-Stunners” می‌سازد.</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106319.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106319.jpg" medium="image" />
+    </item>
     <item>
       <title>نیروهای مسلح سودان از وقوع یک حمله پهپادی خبر دادند که از خاک اتیوپی انجام شده است</title>
       <link>https://sputnikiran.github.io/news/106318-نیروهای-مسلح-سودان-از-وقو.html</link>
@@ -448,15 +457,6 @@
       <description>🗣سید حسین نقوی حسینی، نماینده ادوار مجلس شورای اسلامی و عضو سابق کمیسیون امنیت ملی و سیاست خارجی مجلس ایران، در خصوص ناکامی آمریکا و اسرائیل در دستیابی به اهداف نظامی علیه ایران و دیدار ترامپ و آیزنکوت به شیوا ابشناس، خبرنگار اسپوتنیک در تهران گفت: اخبار و گزارش‌هایی که از دیدار ترامپ و آیزنکوت منتشر شده، هیچ نشانه‌ای از تصمیم‌گیری درباره انجام عملیات نظامی یا حمله مجدد به جمهوری اسلامی ایران در بر ندارد. 🔶ترامپ و نتانیاهو، دو بار برخلاف تمامی موازین بین‌المللی به کشور ما حمله کردند و رهبر، فر</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106265.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106265.jpg" medium="image" />
-    </item>
-    <item>
-      <title>کرملین: احتمال موفقیت آتش‌بسِ پیشِ رو به مناسبت کریسمس میان روسیه و اوکراین وجود دارد</title>
-      <link>https://sputnikiran.github.io/news/106264-کرملین-احتمال-موفقیت-آتشب.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106264-کرملین-احتمال-موفقیت-آتشب.html</guid>
-      <pubDate>Wed, 23 Dec 2026 11:47:00 GMT</pubDate>
-      <description>دمیتری پسکوف، سخنگوی کرملین، اعلام کرد: 🔶 آتش‌بس در صورتی برقرار خواهد شد که طرف اوکراینی شرایط آن را رعایت کند. 🔶 نیروهای روسیه به هرگونه تلاش کی‌یف برای نقض آتش‌بس، فوراً و به‌صورت گسترده واکنش نشان خواهند داد. 🔶 اروپا با توجه به درگیر بودن فعال بسیاری از کشورهای اتحادیه اروپا در مناقشه، به‌سختی می‌تواند مدعی نقش میانجی در حل‌وفصل اوکراین باشد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106264.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106264.jpg" medium="image" />
     </item>
   </channel>
 </rss>
