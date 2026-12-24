@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 24 Dec 2026 14:48:39 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:18:55 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>«خاورمیانه عاری از جنگ - این آرزوی من است»: تهران چگونه برای کریسمس آماده می‌شود</title>
+      <link>https://sputnikiran.github.io/news/106327-خاورمیانه-عاری-از-جنگ-این.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106327-خاورمیانه-عاری-از-جنگ-این.html</guid>
+      <pubDate>Thu, 24 Dec 2026 15:17:00 GMT</pubDate>
+      <description>🔶چراغ‌ها، ریسه‌ها، ویترین‌های جشن و انتظار کریسمس: تهران با وجود تنش در منطقه به استقبال این جشن می‌رود. پشت خیابان‌های آراسته، واقعیتی نگران‌کننده پنهان است، اما ساکنان از مذاهب مختلف می‌کوشند ایمان به صلح و شادی جشن را حفظ کنند. 🔶اسپوتنیک با آن‌ها درباره آنچه کمک می‌کند در شرایط ناآرام امید را از دست ندهند، گفت‌وگو کرد. 🗣دلارام: چون که الان مناسبت کریسمس است و سال میلادی نزدیک است و جشن هم برپا شده، ما داریم آنجا شکلات‌های خارجی می‌فروشیم. مشتری داشتیم که به خاطر مثلاً وایرال شدن ویدیوهای ا</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106327.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106327.jpg" medium="image" />
+    </item>
     <item>
       <title>کارشناس ترک: اقدامات اوکراینی‌های به‌کارگرفته‌شده توسط غرب در منطقه، دخالت مستقیم در حقوق حاکمیتی محسوب می‌شود</title>
       <link>https://sputnikiran.github.io/news/106326-کارشناس-ترک-اقدامات-اوکرا.html</link>
@@ -446,15 +455,6 @@
       <description>روابط عمومی نیروی دریایی ارتش ایران: ▫️ساعت 14:27 امروز، یک کشتی متخلف حامل گاز طبیعی در انتهای شرق تنگه هرمز(ورودی دریای عمان) با مین دریایی برخورد کرد و دچار آتش سوزی شد. ▫️نیروی دریایی ایران تاکید کرد؛ آتش‌سوزی مکرر نفتکش ها و سایر شناورهای متخلف، بیانگر واقعیت میدانی تنگه هرمز است، مالکان شناورها هشدارها را جدی بگیرند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106274.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106274.jpg" medium="image" />
-    </item>
-    <item>
-      <title>کارشناس: بریکس پس از بحران خاورمیانه، اتحاد خود را قوی‌تر نشان می‌دهد</title>
-      <link>https://sputnikiran.github.io/news/106273-کارشناس-بریکس-پس-از-بحران.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106273-کارشناس-بریکس-پس-از-بحران.html</guid>
-      <pubDate>Wed, 23 Dec 2026 14:18:00 GMT</pubDate>
-      <description>▫️ویکتوریا پانووا، عضو شورای بریکس-روسیه، در جریان بحثی در باشگاه والدای گفت: با وجود تمام چالش‌هایی که بریکس در سال 2026 با آن مواجه بود، این گروه تاب‌آوری و توانایی خود را در تحمل بحران‌ها ثابت کرده است. ▫️وی خاطرنشان کرد که تجاوز ایالات متحده و اسرائیل علیه ایران یک چالش بزرگ برای بریکس بود، زیرا برخی از اعضای جدید آن در دو طرف مخالف این درگیری قرار داشتند. 💬 «ما نگران بودیم که بریکس نتواند از چنین وضعیت دشواری جان سالم به در ببرد. با این حال، این گروه نه تنها جان سالم به در برد، بلکه در مور</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106273.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106273.jpg" medium="image" />
     </item>
   </channel>
 </rss>
