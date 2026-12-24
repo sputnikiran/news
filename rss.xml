@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 24 Dec 2026 20:18:42 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:49:50 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>سگ اهل یاکوتسک یک هفته با اتوبوس‌ها سفر کرد تا صاحبش او را پیدا کند</title>
+      <link>https://sputnikiran.github.io/news/106347-سگ-اهل-یاکوتسک-یک-هفته-با.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106347-سگ-اهل-یاکوتسک-یک-هفته-با.html</guid>
+      <pubDate>Thu, 24 Dec 2026 20:47:00 GMT</pubDate>
+      <description>🤩ریچارد از سرمای 50 درجه زیر صفر در حمل‌ونقل عمومی پناه می‌گرفت؛ ویدئوی این مسافر غیرعادی میلیون‌ها بازدید در شبکه‌های اجتماعی گرفت. 🐕صاحب او تصادفاً با ویدئوی وایرال‌شده روبه‌رو شد و حیوان خانگی‌اش را شناخت؛ شهروندان به یافتن ریچی کمک کردند. حالا سگ در خانه است. 📍یاکوتسک در شرق سیبری، در ناحیه فدرال خاور دور روسیه قرار دارد و مرکز جمهوری ساخا (یاقوتستان) است 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106347.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106347.jpg" medium="image" />
+    </item>
     <item>
       <title>ارتش ایران از انهدام یک فروند پهپاد MQM-</title>
       <link>https://sputnikiran.github.io/news/106345-ارتش-ایران-از-انهدام-یک-ف.html</link>
@@ -442,15 +451,6 @@
       <description>نکات برجسته در سخنان رئیس جمهور روسیه در این دیدار: ▫️رئیس جمهور از کسب و کارهای بزرگ به خاطر حمایت غیررسمی آنها از سیستم مالی روسیه تشکر کرد. ▫️ثبات در روسیه نشان می‌دهد که این کشور سال آینده احساس اطمینان خواهد کرد. ▫️با وجود تمام مشکلاتی که کسب و کارهای بزرگ روسیه با آن مواجه هستند، پیشرفت واضح و پایداری وجود دارد. ▫️ارتباط مداوم بین کسب و کارهای بزرگ و کابینه وزیران نتایج مثبتی به همراه دارد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106291.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106291.jpg" medium="image" />
-    </item>
-    <item>
-      <title>اخبار مهم جهان تا شبانگاه</title>
-      <link>https://sputnikiran.github.io/news/106290-اخبار-مهم-جهان-تا-شبانگاه.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106290-اخبار-مهم-جهان-تا-شبانگاه.html</guid>
-      <pubDate>Wed, 23 Dec 2026 19:18:00 GMT</pubDate>
-      <description>دسامبر ▫️پسکوف، سخنگوی کرملین: روسیه انتظار ندارد مذاکره‌کنندگان آمریکایی تا پایان امسال در مسکو حضور داشته باشند. ▫️لاوروف، وزیر خارجه روسیه ابراز امیدواری کرد که یک معماری امنیتی در خلیج فارس ایجاد شود. ▫️پوتین در کرملین به چهره‌های برجسته کشور روسیه جوایز دولتی اهدا کرد. ▫️سرگئی شویگو، دبیر شورای امنیت روسیه، با وزیر امور خارجه مصر دیدار کرد. ▫️عبدالناصر همتی، رئیس‌کل بانک مرکزی ایران در رأس هیأتی با هدف تقویت و توسعه مناسبات پولی و بانکی دوجانبه، وارد مسکو شد. ▫️&amp;quot;اسپیس ایکس&amp;quot; از است</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106290.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106290.jpg" medium="image" />
     </item>
   </channel>
 </rss>
