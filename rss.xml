@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:48:22 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:18:42 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>ارتش ایران از انهدام یک فروند پهپاد MQM-</title>
+      <link>https://sputnikiran.github.io/news/106345-ارتش-ایران-از-انهدام-یک-ف.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106345-ارتش-ایران-از-انهدام-یک-ف.html</guid>
+      <pubDate>Thu, 24 Dec 2026 20:17:00 GMT</pubDate>
+      <description>در جنوب جزیره قشم خبر داد 🔶روابط عمومی ارتش ایران: در تداوم رصد و پایش مستمر تحرکات هوایی منطقه، یک فروند پهپاد MQM-170 در محدوده جنوب جزیره قشم و غرب تنگه هرمز توسط سامانه‌های بومی نیروی پدافند هوایی ارتش و تحت کنترل شبکه یکپارچه پدافند هوایی کشور شناسایی و منهدم شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106345.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106345.jpg" medium="image" />
+    </item>
     <item>
       <title>نیروهای مسلح سودان از وقوع یک حمله پهپادی خبر دادند که از خاک اتیوپی انجام شده است</title>
       <link>https://sputnikiran.github.io/news/106344-نیروهای-مسلح-سودان-از-وقو.html</link>
@@ -442,15 +451,6 @@
       <description>دسامبر ▫️پسکوف، سخنگوی کرملین: روسیه انتظار ندارد مذاکره‌کنندگان آمریکایی تا پایان امسال در مسکو حضور داشته باشند. ▫️لاوروف، وزیر خارجه روسیه ابراز امیدواری کرد که یک معماری امنیتی در خلیج فارس ایجاد شود. ▫️پوتین در کرملین به چهره‌های برجسته کشور روسیه جوایز دولتی اهدا کرد. ▫️سرگئی شویگو، دبیر شورای امنیت روسیه، با وزیر امور خارجه مصر دیدار کرد. ▫️عبدالناصر همتی، رئیس‌کل بانک مرکزی ایران در رأس هیأتی با هدف تقویت و توسعه مناسبات پولی و بانکی دوجانبه، وارد مسکو شد. ▫️&amp;quot;اسپیس ایکس&amp;quot; از است</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106290.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106290.jpg" medium="image" />
-    </item>
-    <item>
-      <title>یک مقام سازمان ملل: هرج‌ومرج در کشتیرانی تنگه هرمز، یکی از بدترین بحران‌ها از زمان شیوع کووید-</title>
-      <link>https://sputnikiran.github.io/news/106289-یک-مقام-سازمان-ملل-هرجومر.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106289-یک-مقام-سازمان-ملل-هرجومر.html</guid>
-      <pubDate>Wed, 23 Dec 2026 19:18:00 GMT</pubDate>
-      <description>است ▫️دیمیتری ماریاسین، معاون دبیر اجرایی کمیسیون اقتصادی سازمان ملل برای اروپا، اظهار داشت که تنش‌ها در تنگه هرمز، آسیب‌پذیری شبکه‌های حمل‌ونقل جهانی را آشکار کرده است. وی بر ضرورت تنوع‌بخشی به مسیرهای تجاری و منابع انرژی تأکید کرد. ▫️این آبراه راهبردی سهمی تقریباً به شرح زیر در تجارت جهانی دارد: 🔸20 درصد از تجارت جهانی نفت 🔸 20 درصد از تجارت جهانی گاز طبیعی مایع (LNG) 🔸نزدیک به 30 درصد از تجارت بین‌المللی کودهای شیمیایی 🔍از زمانی که ایالات متحده و اسرائیل در تاریخ 28 فوریه عملیات نظامی علی</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106289.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106289.jpg" medium="image" />
     </item>
   </channel>
 </rss>
