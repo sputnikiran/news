@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 24 Dec 2026 10:18:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:48:57 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>نتانیاهو در راه زندان</title>
+      <link>https://sputnikiran.github.io/news/106316-نتانیاهو-در-راه-زندان.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106316-نتانیاهو-در-راه-زندان.html</guid>
+      <pubDate>Thu, 24 Dec 2026 10:48:00 GMT</pubDate>
+      <description>🔸دکتر عماد آبشناس در سخنانی تصریح کرد که گادی ایزنکوت نخست وزیر اسراییل دستور پیگیری قضایی نتانیاهو ب دلیل صدور فرمان حمله به ایران در ۹ دسامبر و به طر انداختن جان هزاران اسراییلی فقط برای به هم زدن نتیجه انتخابات و بقا در قدرت را صادر کرد. به نظر می رسد فرایند پایان عمر سیاسی نتانیاهو کلید خورده . 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106316.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106316.jpg" medium="image" />
+    </item>
     <item>
       <title>وزارت دفاع روسیه: آتش‌بس کریسمس در منطقه عملیات ویژه نظامی روسیه در اوکراین به اجرا درآمد</title>
       <link>https://sputnikiran.github.io/news/106315-وزارت-دفاع-روسیه-آتشبس-کر.html</link>
@@ -448,15 +457,6 @@
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106262-نماینده-مصری-خواستار-تحقی.html</guid>
       <pubDate>Wed, 23 Dec 2026 11:17:00 GMT</pubDate>
       <description>شد 🔶عطف مغاوری، نماینده مجلس و رئیس فراکسیون پارلمانی حزب اتحادیه پیشروی ملی در مجلس نمایندگان مصر، به اسپوتنیک گفت: «بر اساس روایت ارائه‌شده، اطلاعات بریتانیا این عملیات را هدایت کرده و اتباع اوکراین مستقیماً در اجرای آن مشارکت داشته‌اند. باید تحقیقاتی انجام شود تا مسئولیت هر یک از طرف‌ها مشخص گردد.» «به نظر من، تحقیقات در این پرونده برای حمایت از حقوق قربانیان و جلوگیری از تکرار مداخله خارجی ضروری است. نبود مسئولیت‌پذیری، سرویس‌های اطلاعاتی خارجی را به تلاش برای تأثیرگذاری بر زندگی سیاسی مصر </description>
-    </item>
-    <item>
-      <title>کنفرانس مطبوعاتی ترامپ و گادی آیزنکوت پس از نخستین دیدار؛ از ایران تا توافق‌های ابراهیم</title>
-      <link>https://sputnikiran.github.io/news/106261-کنفرانس-مطبوعاتی-ترامپ-و.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106261-کنفرانس-مطبوعاتی-ترامپ-و.html</guid>
-      <pubDate>Wed, 23 Dec 2026 10:48:00 GMT</pubDate>
-      <description>🔶دونالد ترامپ، رئیس‌جمهور آمریکا، و گادی آیزنکوت، نخست‌وزیر اسرائیل، پس از نخستین دیدارشان درباره ایران، حماس و حزب‌الله گفت‌وگو کردند. 🔶 ترامپ گفت آمریکا «هیچ برنامه…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106261.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106261.jpg" medium="image" />
     </item>
   </channel>
 </rss>
