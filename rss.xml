@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 24 Dec 2026 06:18:45 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:48:20 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>انهدام چهارمین شناور بدون سرنشین آمریکایی در تنگه هرمز / شمپاد خودمختار «گارک» هدف قرار گرفت</title>
+      <link>https://sputnikiran.github.io/news/106302-انهدام-چهارمین-شناور-بدون.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106302-انهدام-چهارمین-شناور-بدون.html</guid>
+      <pubDate>Thu, 24 Dec 2026 06:47:00 GMT</pubDate>
+      <description>🔸روابط عمومی نیروی دریایی سپاه پاسداران ایران اعلام نمود که صبح امروز موفق شدند یک فروند شناور سطحی بدون سرنشین، هوشمند و خودمختار آمریکایی از نوع «گارک» (GARC) را در تنگه هرمز منهدم کنند. 🔸این شناور پس از شناسایی و قرارگرفتن تحت رصد و اشراف اطلاعاتی رزمندگان نیروی دریایی سپاه، طی عملیاتی دقیق هدف قرار گرفت و منهدم شد. 🔸این چهارمین شناور بدون سرنشین آمریکایی است که به دست سپاه منهدم یا به غنیمت گرفته شده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106302.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106302.jpg" medium="image" />
+    </item>
     <item>
       <title>وزارت دفاع روسیه: آتش‌بس کریسمس در منطقه عملیات ویژه نظامی روسیه در اوکراین به اجرا درآمد</title>
       <link>https://sputnikiran.github.io/news/106301-وزارت-دفاع-روسیه-آتشبس-کر.html</link>
@@ -446,15 +455,6 @@
       <description>:00 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106247.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106247.jpg" medium="image" />
-    </item>
-    <item>
-      <title>زاخارووا: غرب با اظهارات مستمر درباره حمله به کالینینگراد، مخاطبان خود را به این موضوع عادت می‌دهد و آن‌ها را در افسردگی فرو می‌برد</title>
-      <link>https://sputnikiran.github.io/news/106246-زاخارووا-غرب-با-اظهارات-م.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106246-زاخارووا-غرب-با-اظهارات-م.html</guid>
-      <pubDate>Wed, 23 Dec 2026 07:18:00 GMT</pubDate>
-      <description>🗣ماریا زاخارووا، سخنگوی وزارت امور خارجه روسیه: «آن‌ها به جای عادت دادن پیروان خود به خوبی و ارزش‌های ماندگار، راه دستکاری، جعل و نیرنگ را در پیش می‌گیرند و این موضوع را به‌گونه‌ای تحمیل می‌کنند که گویی اجتناب‌ناپذیر و بدون جایگزین است.» 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106246.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106246.jpg" medium="image" />
     </item>
   </channel>
 </rss>
