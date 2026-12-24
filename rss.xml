@@ -5,13 +5,20 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:48:36 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:18:23 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>معاون وزیر خارجه روسیه: دبیرکل بعدی سازمان ملل باید این سازمان را از بحران خارج کند</title>
+      <link>https://sputnikiran.github.io/news/106308-معاون-وزیر-خارجه-روسیه-دب.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106308-معاون-وزیر-خارجه-روسیه-دب.html</guid>
+      <pubDate>Thu, 24 Dec 2026 08:17:00 GMT</pubDate>
+      <description>&amp;nbsp; 🔸الکساندر آلیموف، معاون وزیر خارجه روسیه در مصاحبه با اسپوتنیک گفت، سازمان ملل متحد نیازمند انتخاب دبیرکلی است که در راستای منافع همه کشورهای عضو عمل کند و این نهاد را از بحران سیستماتیک خود خارج کند. &amp;nbsp; 🔸وی افزود، دو دوره دبیرکلی آنتونیو گوترش تایید کرد که اثربخشی سازمان ملل متحد در حل چالش‌های جهانی و حفظ اعتماد جهانی به آن، تا حد زیادی به دبیرکل بستگی دارد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+    </item>
     <item>
       <title>عصر دیروز، مه غلیظ در بزرگراه بیابانی قاهره–اسکندریه باعث شد رانندگان با دیدِ صفر مواجه شوند</title>
       <link>https://sputnikiran.github.io/news/106307-عصر-دیروز،-مه-غلیظ-در-بزر.html</link>
@@ -448,15 +455,6 @@
       <description>🔶در این نشست مقامات روسیه و کشورهای عربی گرد هم آمدند تا درباره همکاری و مسائل منطقه‌ای گفت‌وگو کنند. 🛰Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106251.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106251.jpg" medium="image" />
-    </item>
-    <item>
-      <title>سپاه از انفجار دو نفتکش متخلف در تنگه هرمز خبر داد</title>
-      <link>https://sputnikiran.github.io/news/106250-سپاه-از-انفجار-دو-نفتکش-م.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106250-سپاه-از-انفجار-دو-نفتکش-م.html</guid>
-      <pubDate>Wed, 23 Dec 2026 08:47:00 GMT</pubDate>
-      <description>نیروی دریایی سپاه پاسداران انقلاب اسلامی: 🔶دو نفتکش متخلف بامداد امروز هنگام تلاش برای عبور از مسیرهای غیرمجاز تنگه هرمز با مین‌های دریایی برخورد کردند و دچار انفجار و آتش‌سوزی شدید شدند؛ یکی در شمال خصب و دیگری در شرق مسندم. 🔶اسکورت جنگنده‌های آمریکایی نتوانست مانع این حوادث شود و تلاش شناورها ناکام ماند. 🔶تنگه هرمز تحت کنترل اطلاعاتی و هوشمند سپاه است؛ تردد بدون هماهنگی با مرکز کنترل تردد دریایی خطر برخورد با مین را دارد. 🔶فرماندهان آمریکایی باید بدانند اسکورت هوایی مصونیت دریایی نمی‌آورد </description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106250.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106250.jpg" medium="image" />
     </item>
   </channel>
 </rss>
