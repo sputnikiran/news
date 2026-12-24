@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:19:15 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:48:31 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>پاراگوئه به دلیل وقوع سیل وضعیت اضطراری آب و هوایی اعلام کرد</title>
+      <link>https://sputnikiran.github.io/news/106337-پاراگوئه-به-دلیل-وقوع-سیل.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106337-پاراگوئه-به-دلیل-وقوع-سیل.html</guid>
+      <pubDate>Thu, 24 Dec 2026 17:47:00 GMT</pubDate>
+      <description>🎥پدرو آلیانا، رئیس‌جمهور پاراگوئه، فرمان وضعیت اضطراری در سراسر کشور برای 120 روز را امضا کرد. نیروهای مسلح برای تخلیه، نجات و توزیع کمک‌ها بسیج شده‌اند. 🌧️بر اساس داده‌های مقام‌ها، بیش از 42 هزار خانواده آسیب دیده‌اند — این بیش از 200 هزار آواره است. در پایتخت، آسونسیون، حدود 70 هزار ساکن تحت تأثیر قرار گرفته‌اند. ☁️رود پاراگوئه به 8.82 متر رسیده است — تقریباً به رکورد تاریخی سال 1983 نزدیک شده است. پیش‌بینی‌ها افزایش تا 9.5 متر را در روزهای آینده رد نمی‌کنند. 🛰 Sputnik Iran | Rubika | Bale </description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106337.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106337.jpg" medium="image" />
+    </item>
     <item>
       <title>پیت هگست: آمریکا گزینه‌های متعدد اقدام در قبال کوبا را بررسی می‌کند</title>
       <link>https://sputnikiran.github.io/news/106336-پیت-هگست-آمریکا-گزینههای.html</link>
@@ -446,15 +455,6 @@
       <description>▫️بر اساس بیانیه‌ای که در وب‌سایت این شرکت منتشر شده، &amp;quot;اسپیس ‌ایکس&amp;quot; برای جلوگیری از تخلفات، محدودیت سرعت حرکت 80 مایل در ساعت را در پایانه‌های استارلینک در اوکراین اعمال کرد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106283.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106283.jpg" medium="image" />
-    </item>
-    <item>
-      <title>پوتین در مراسم اهدای جوایز دولتی در کرملین شرکت کرد</title>
-      <link>https://sputnikiran.github.io/news/106282-پوتین-در-مراسم-اهدای-جوای.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106282-پوتین-در-مراسم-اهدای-جوای.html</guid>
-      <pubDate>Wed, 23 Dec 2026 16:48:00 GMT</pubDate>
-      <description>▫️رهبر روسیه در سخنرانی خود در این مراسم گفت: خدمت به میهن از ویژگی‌های مردم روسیه است؛ این ویژگی به آنها کمک کرده است تا به موفقیت‌های عظیمی دست یابند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106282.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106282.jpg" medium="image" />
     </item>
   </channel>
 </rss>
