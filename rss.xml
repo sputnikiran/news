@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:48:29 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:18:46 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>مهم‌ترین رویدادهای خبری تا عصر</title>
+      <link>https://sputnikiran.github.io/news/106395-مهمترین-رویدادهای-خبری-تا.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106395-مهمترین-رویدادهای-خبری-تا.html</guid>
+      <pubDate>Fri, 25 Dec 2026 19:17:00 GMT</pubDate>
+      <description>دسامبر 🔹وزارت دفاع روسیه اعلام کرد نیروهای مسلح اوکراین در طول یک شبانه‌روز 3210 بار آتش‌بس را نقض کرده‌اند. 🔹ولادیمیر پوتین، رئیس‌جمهور روسیه: مقام‌های روسیه با چالش‌ها و مشکلات اصلی که در سال 2026 پیش آمد کنار آمدند. 🔹دمیتری پسکوف، سخنگوی کرملین: «قطب شمال باید منطقه همکاری باشد، نه تقابل». 🔹وزارت امور خارجه روسیه «سارمات» را ابزار قدرتمند بازدارندگی راهبردی خواند. 🔹صدها هزار مصرف‌کننده در آمریکا در آستانه تعطیلات برق خود را از دست دادند. 🔹سخنگوی سپاه: نیروهای نظامی آمریکا قادر نخواهند ب</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106395.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106395.jpg" medium="image" />
+    </item>
     <item>
       <title>کارشناس: اروپا از پرونده سایبری، تنگه هرمز و همکاری هسته‌ای برای افزایش فشار بر ایران استفاده می‌کند</title>
       <link>https://sputnikiran.github.io/news/106394-کارشناس-اروپا-از-پرونده-س.html</link>
@@ -448,15 +457,6 @@
       <description>🔶پیت هگست، وزیر دفاع آمریکا: ایالات متحده، گفت: «گزینه‌های متعددی برای اقدام در قبال کوبا وجود دارد. ما آن‌ها را بررسی می‌کنیم.» 🔶او در عین حال از توضیح درباره این گزینه‌ها خودداری کرد. 🔶به گفته او، کوبا نیز می‌داند که گزینه‌های متعددی دارد و واشینگتن امیدوار است که آن کشور راه درست را انتخاب کند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106336.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106336.jpg" medium="image" />
-    </item>
-    <item>
-      <title>رسانه: بارش برف در کوهستان‌های الجزایر؛ انباشت برف تا</title>
-      <link>https://sputnikiran.github.io/news/106335-رسانه-بارش-برف-در-کوهستان.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106335-رسانه-بارش-برف-در-کوهستان.html</guid>
-      <pubDate>Thu, 24 Dec 2026 16:48:00 GMT</pubDate>
-      <description>سانتی‌متر 🔶اداره ملی هواشناسی الجزایر گزارش داد که ضخامت پوشش برف به 10 تا 15 سانتی‌متر رسیده و در برخی نقاطِ رشته‌کوه‌های «جورجورا» و «بابور»، عمق برف به 20 سانتی‌متر یا بیشتر رسیده است. هم‌زمان، وقوع طوفان‌های تندری نیز در 23 استان این کشور به ثبت رسیده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106335.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106335.jpg" medium="image" />
     </item>
   </channel>
 </rss>
