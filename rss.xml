@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 25 Dec 2026 06:48:46 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:18:26 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>عراقچی: بازگشایی تنگه هرمز به توقف تجاوز آمریکا و پایان جنگ بستگی دارد</title>
+      <link>https://sputnikiran.github.io/news/106360-عراقچی-بازگشایی-تنگه-هرمز.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106360-عراقچی-بازگشایی-تنگه-هرمز.html</guid>
+      <pubDate>Fri, 25 Dec 2026 07:17:00 GMT</pubDate>
+      <description>🗣وزیر امور خارجه ایران در ازبکستان: بازگشایی تنگه هرمز به توقف تجاوز آمریکا و پایان جنگ بستگی دارد و ایران شرایط خود را برای خاتمه جنگ اعلام کرده و در صورت پذیرش این شروط از سوی آمریکا، جنگ پایان خواهد یافت. 🗣این جنگ به ایران تحمیل شده و اقدامات کشور در پاسخ به تجاوز آمریکا و حمله به اهداف غیرنظامی از جمله مدارس، دانشگاه‌ها و ورزشگاه‌ها در چارچوب دفاع مشروع و مطابق با قوانین بین‌المللی انجام می‌شود. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106360.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106360.jpg" medium="image" />
+    </item>
     <item>
       <title>گزارش‌ها: کشته شدن پنج عضو شبه‌نظامیان عراقی در حمله هوایی به خودروها اعلام شد</title>
       <link>https://sputnikiran.github.io/news/106359-گزارشها-کشته-شدن-پنج-عضو.html</link>
@@ -442,15 +451,6 @@
       <description>🔸 به گزارش وزارت دفاع روسیه، بیمارستان صحراییِ «تیپ 5 مستقل تفنگداران موتوری گارد» (موسوم به تیپ «زاخارچنکو»)، در مرحله نخستِ خدمات پزشکی، خدمات درمانی تخصصی ارائه می‌دهد. 🔸وظایف اصلی این واحد شامل تثبیت وضعیت بیماران و رسیدگی به شرایطی است که جان آن‌ها را تهدید می‌کند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106300.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106300.jpg" medium="image" />
-    </item>
-    <item>
-      <title>رسانه‌: حوثی‌ها به تعدادی تأسیسات صنعتی در عربستان سعودی حمله کردند</title>
-      <link>https://sputnikiran.github.io/news/106299-رسانه-حوثیها-به-تعدادی-تأ.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106299-رسانه-حوثیها-به-تعدادی-تأ.html</guid>
-      <pubDate>Thu, 24 Dec 2026 05:47:00 GMT</pubDate>
-      <description>🔸 به گزارش رسانه‌های غربی، پالایشگاه نفت ریاض، یک نیروگاه برق و واحد تقطیر پالایشگاه نفت در شهر ینبع هدف این حملات حوثی ها قرار گرفته‌اند. 🔸 گفتنی است، درگیری نظامی میان حوثی‌های یمن و ائتلاف عربی به رهبری عربستان در ژوئیه 2026 تشدید شد. حوثی‌ها اعلام کرده‌اند که حملات به خاک یمن در پاسخ به حملات هوایی نیروی هوایی عربستان به این کشوذ و ادامه محاصره انجام شده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106299.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106299.jpg" medium="image" />
     </item>
   </channel>
 </rss>
