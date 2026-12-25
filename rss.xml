@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 25 Dec 2026 14:49:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:18:36 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>افسر پلیس آمریکا صدای افتادن بلوط را با شلیک اشتباه گرفت و به سوی خودروی فرد بازداشت‌شده شلیک کرد</title>
+      <link>https://sputnikiran.github.io/news/106384-افسر-پلیس-آمریکا-صدای-افت.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106384-افسر-پلیس-آمریکا-صدای-افت.html</guid>
+      <pubDate>Fri, 25 Dec 2026 15:17:00 GMT</pubDate>
+      <description>🔫افسران پلیس که در پی یک تماس اضطراری به محل آمده بودند، یک ساکن محلی را بازداشت کردند و او را با دستبند در خودروی گشت نشاندند. 🔫هنگامی که افسر به خودرو نزدیک می‌شد، یک بلوط روی سقف خودرو افتاد. افسر تصور کرد بازداشت‌شده از داخل خودرو به سوی او شلیک کرده و شروع به شلیک «تلافی‌جویانه» کرد و از طریق بی‌سیم اعلام کرد که زخمی شده است. سپس همکارش نیز به تیراندازی به خودرو پیوست. 🔫وقتی خودرو سوراخ‌سوراخ شد و فشنگ‌ها تمام شد، پلیس تصمیم گرفت بازداشت‌شده را بررسی کند. 🔫مشخص شد که «جراحت» مأمور، تنها</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106384.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106384.jpg" medium="image" />
+    </item>
     <item>
       <title>همتی درباره نتایج مذاکرات در روسیه: از نظر گفت‌ وگو با رئیس بانک مرکزی روسیه و نیز بانک‌های بزرگ سفر به روسیه اقدامی راهبردی بود</title>
       <link>https://sputnikiran.github.io/news/106383-همتی-درباره-نتایج-مذاکرات.html</link>
@@ -446,15 +455,6 @@
       <description>🔶پیش‌تر وزارت دفاع روسیه اعلام کرد که نیروهای اوکراینی 346 بار آتش‌بسی را که در 24 دسامبر لازم‌الاجرا شده بود، نقض کرده‌اند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106325.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106325.jpg" medium="image" />
-    </item>
-    <item>
-      <title>استراتژی ایران برای شکستن محاصره دریایی</title>
-      <link>https://sputnikiran.github.io/news/106324-استراتژی-ایران-برای-شکستن.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106324-استراتژی-ایران-برای-شکستن.html</guid>
-      <pubDate>Thu, 24 Dec 2026 13:47:00 GMT</pubDate>
-      <description>🗣دکتر عماد آبشناس ، تحلیلگر مسائل سیاسی به اسپوتنیک: آنچه مشاهده می شود این است که طی چند هفته اخیر ایران آرام آرام دایره عملیات نظامی خود در منطقه را گسترش داده ‌ و دیگر عملیات ایران به تنگه هرمز محدود نمی باشد. 🔶به این ترتیب ایران دارد هزینه محاصره دریایی را برای آمریکایی ها و همپیمان آنها بالا می برد تا در نهایت این محاصره شکسته شود. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106324.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106324.jpg" medium="image" />
     </item>
   </channel>
 </rss>
