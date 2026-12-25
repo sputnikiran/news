@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:48:36 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:18:19 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>وزارت دفاع روسیه: نیروهای مسلح روسیه آتش‌بس را به شدت رعایت می‌کنند و در خطوط و مواضع قبلی خود باقی می‌مانند</title>
+      <link>https://sputnikiran.github.io/news/106365-وزارت-دفاع-روسیه-نیروهای.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106365-وزارت-دفاع-روسیه-نیروهای.html</guid>
+      <pubDate>Fri, 25 Dec 2026 09:17:00 GMT</pubDate>
+      <description>▫️وزارت دفاع روسیه گزارش داد که با وجود آتش‌بس اعلام شده، نیروهای مسلح اوکراین همچنان به شلیک توپخانه و حملات پهپادی ادامه می‌دهند. ▫️وزارت دفاع گزارش داد که نیروهای مسلح اوکراین در 24 ساعت گذشته 3210 بار آتش‌بس را نقض کرده‌اند. ▫️دشمن از 3023 هواپیمای بدون سرنشین، از جمله 2419 پهپاد FPV، استفاده کرده و 316 بار مهمات مختلف پرتاب کرده است. آنها همچنین 180 حمله با استفاده از سیستم‌های پرتاب چندگانه موشک، توپخانه، خمپاره و سلاح‌های سبک انجام داده‌اند. ▫️نیروهای مسلح روسیه به همه موارد نقض آتش‌بس به</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106365.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106365.jpg" medium="image" />
+    </item>
     <item>
       <title>تحلیل اسپوتنیک: با شتاب گرفتن برداشت‌ها در فصل زمستان، ذخایر گاز اتحادیه اروپا به پایین‌ترین سطح در</title>
       <link>https://sputnikiran.github.io/news/106364-تحلیل-اسپوتنیک-با-شتاب-گر.html</link>
@@ -442,15 +451,6 @@
       <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106307.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106307.jpg" medium="image" />
-    </item>
-    <item>
-      <title>ثبت نزدیک‌ترین فاصله ماه به زمین در روسیه</title>
-      <link>https://sputnikiran.github.io/news/106304-ثبت-نزدیکترین-فاصله-ماه-ب.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106304-ثبت-نزدیکترین-فاصله-ماه-ب.html</guid>
-      <pubDate>Thu, 24 Dec 2026 07:47:00 GMT</pubDate>
-      <description>🔸بامداد امروز ماه به نزدیک‌ترین فاصله خود نسبت به زمین (حضیض) از ژانویه 2018 تاکنون رسید؛ رویدادی که با پدیده ماه کامل (بدر) هم‌زمان شد. 🔸فاصله میان زمین و ماه در حال حاضر حدود 356,740 کیلومتر است؛ یعنی تقریباً 30,000 کیلومتر نزدیک‌تر از میانگین فاصله، و حدود 50,000 کیلومتر نزدیک‌تر از زمانی که ماه در دورترین نقطه مدار خود نسبت به زمین (اوج) قرار دارد. 🔸یکی از ویدیوها لحظه نزدیک‌ترین فاصله ماه به زمین را نشان می‌دهد که در منطقه کامچاتکا ثبت شده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106304.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106304.jpg" medium="image" />
     </item>
   </channel>
 </rss>
