@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:18:26 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:48:34 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>نرخ ارز، سکه و طلا تا ساعت</title>
+      <link>https://sputnikiran.github.io/news/106361-نرخ-ارز،-سکه-و-طلا-تا-ساع.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106361-نرخ-ارز،-سکه-و-طلا-تا-ساع.html</guid>
+      <pubDate>Fri, 25 Dec 2026 07:47:00 GMT</pubDate>
+      <description>:00 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106361.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106361.jpg" medium="image" />
+    </item>
     <item>
       <title>عراقچی: بازگشایی تنگه هرمز به توقف تجاوز آمریکا و پایان جنگ بستگی دارد</title>
       <link>https://sputnikiran.github.io/news/106360-عراقچی-بازگشایی-تنگه-هرمز.html</link>
@@ -442,15 +451,6 @@
       <description>🔸 آتش بس در ایام تعطیلات در بازه‌های زمانی زیر برقرار خواهد بود: از 24 تا 26 دسامبر، از 31 دسامبر تا 2 ژانویه و از 6 تا 8 ژانویه برگزار خواهد شد. 🔸 پیشنهاد اعلام آتش‌بس…</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106301.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106301.jpg" medium="image" />
-    </item>
-    <item>
-      <title>کادر پزشکی نظامی در نزدیکی جبهه، جان سربازان را نجات می دهند</title>
-      <link>https://sputnikiran.github.io/news/106300-کادر-پزشکی-نظامی-در-نزدیک.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106300-کادر-پزشکی-نظامی-در-نزدیک.html</guid>
-      <pubDate>Thu, 24 Dec 2026 06:18:00 GMT</pubDate>
-      <description>🔸 به گزارش وزارت دفاع روسیه، بیمارستان صحراییِ «تیپ 5 مستقل تفنگداران موتوری گارد» (موسوم به تیپ «زاخارچنکو»)، در مرحله نخستِ خدمات پزشکی، خدمات درمانی تخصصی ارائه می‌دهد. 🔸وظایف اصلی این واحد شامل تثبیت وضعیت بیماران و رسیدگی به شرایطی است که جان آن‌ها را تهدید می‌کند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106300.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106300.jpg" medium="image" />
     </item>
   </channel>
 </rss>
