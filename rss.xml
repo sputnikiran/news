@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:48:38 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:18:17 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>مارشال هوانوردی ایتالیا در مه غلیظ به یک هواپیمای مسافربری بزرگ سیگنال می‌دهد و به آن کمک می‌کند در جای مناسب متوقف شود</title>
+      <link>https://sputnikiran.github.io/news/106379-مارشال-هوانوردی-ایتالیا-د.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106379-مارشال-هوانوردی-ایتالیا-د.html</guid>
+      <pubDate>Fri, 25 Dec 2026 13:17:00 GMT</pubDate>
+      <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106379.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106379.jpg" medium="image" />
+    </item>
     <item>
       <title>در شهر یوکوگاما در ژاپن، کارکنان باغ وحش نوگه‌یاما، خوک‌های دریایی را با یک درخت کریسمس ویژه خوشحال کردند</title>
       <link>https://sputnikiran.github.io/news/106378-در-شهر-یوکوگاما-در-ژاپن،.html</link>
@@ -444,15 +453,6 @@
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106318-نیروهای-مسلح-سودان-از-وقو.html</guid>
       <pubDate>Thu, 24 Dec 2026 11:47:00 GMT</pubDate>
       <description>🔸 بر اساس بیانیه نیروهای مسلح سودان ، یک پهپاد متخاصم که از خاک اتیوپی به پرواز درآمده بود، چهار موشک به سمت اهداف نظامی و غیرنظامی در شهر «باساندا» شلیک کرد. 🔸 پهپاد دیگری نیز که از سمت اتیوپی آمده بود، با شلیک سه موشک به اهداف غیرنظامی در منطقه «دوکا» حمله کرد. 🔸 ارتش سودان تأکید کرد که این حملات از خاک اتیوپی، اقدامی تجاوزکارانه و نقض حاکمیت این کشور محسوب می‌شود. 🔸 خارطوم حق مشروع خود را برای اتخاذ تمامی تدابیر لازم جهت دفاع از امنیت و حاکمیتش محفوظ می‌دارد. 🛰 Sputnik Iran | Rubika | Ba</description>
-    </item>
-    <item>
-      <title>خاطره جالب هیلاری کلینتون از سفر به مسکو</title>
-      <link>https://sputnikiran.github.io/news/106317-خاطره-جالب-هیلاری-کلینتون.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106317-خاطره-جالب-هیلاری-کلینتون.html</guid>
-      <pubDate>Thu, 24 Dec 2026 11:17:00 GMT</pubDate>
-      <description>🔸هیلاری کلینتون ماجرایی را از سفرش به مسکو تعریف کرد؛ سفری که در آن، او و همسرش به‌طور اتفاقی تنها دخترشان، چلسی، را در کاخ کرملین جا گذاشتند: «زمانی که بیل [کلینتون] رئیس‌جمهور بود، در مسکو و در کاخ کرملین بودیم و داشتیم با یلتسین خداحافظی می‌کردیم. سوار خودروهای کاروان شدیم، اما در نهایت چلسی در کرملین جا ماند. خوشبختانه، «کاپریسیا مارشال» هم در تیم من حضور داشت... او توانست با استفاده از یک کامیون حمل لباس‌شویی وارد کرملین شود و خودش و چلسی سوار آن شدند... ما تازه داشتیم از خودرو پیاده می‌شد</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106317.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106317.jpg" medium="image" />
     </item>
   </channel>
 </rss>
