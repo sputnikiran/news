@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:48:34 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:18:46 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>یک سورپرایز پشمالو: در فرودگاه تایلند به مسافران</title>
+      <link>https://sputnikiran.github.io/news/106362-یک-سورپرایز-پشمالو-در-فرو.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106362-یک-سورپرایز-پشمالو-در-فرو.html</guid>
+      <pubDate>Fri, 25 Dec 2026 08:17:00 GMT</pubDate>
+      <description>خرس پشمالو به مناسبت کریسمس اهدا شد 🧸در فرودگاه بین‌المللی سووارنابوم در بانکوک، تصمیم گرفته شد تا با یک روش غیرمعمول از مسافران استقبال شود. در حالی که مسافران منتظر چمدان‌های خود بودند، خرس‌های پشمالوی سفیدبا شال‌های کریسمسی روی نوار نقاله ظاهر شدند. 🧸این کمپین جشن در تاریخ‌های 24 و 25 دسامبر برگزار می شود که به یک سنت سالانه در این فرودگاه تبدیل شده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106362.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106362.jpg" medium="image" />
+    </item>
     <item>
       <title>نرخ ارز، سکه و طلا تا ساعت</title>
       <link>https://sputnikiran.github.io/news/106361-نرخ-ارز،-سکه-و-طلا-تا-ساع.html</link>
@@ -442,15 +451,6 @@
       <description>🔸روابط عمومی نیروی دریایی سپاه پاسداران ایران اعلام نمود که صبح امروز موفق شدند یک فروند شناور سطحی بدون سرنشین، هوشمند و خودمختار آمریکایی از نوع «گارک» (GARC) را در تنگه هرمز منهدم کنند. 🔸این شناور پس از شناسایی و قرارگرفتن تحت رصد و اشراف اطلاعاتی رزمندگان نیروی دریایی سپاه، طی عملیاتی دقیق هدف قرار گرفت و منهدم شد. 🔸این چهارمین شناور بدون سرنشین آمریکایی است که به دست سپاه منهدم یا به غنیمت گرفته شده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106302.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106302.jpg" medium="image" />
-    </item>
-    <item>
-      <title>وزارت دفاع روسیه: آتش‌بس کریسمس در منطقه عملیات ویژه نظامی روسیه در اوکراین به اجرا درآمد</title>
-      <link>https://sputnikiran.github.io/news/106301-وزارت-دفاع-روسیه-آتشبس-کر.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106301-وزارت-دفاع-روسیه-آتشبس-کر.html</guid>
-      <pubDate>Thu, 24 Dec 2026 06:18:00 GMT</pubDate>
-      <description>🔸 آتش بس در ایام تعطیلات در بازه‌های زمانی زیر برقرار خواهد بود: از 24 تا 26 دسامبر، از 31 دسامبر تا 2 ژانویه و از 6 تا 8 ژانویه برگزار خواهد شد. 🔸 پیشنهاد اعلام آتش‌بس…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106301.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106301.jpg" medium="image" />
     </item>
   </channel>
 </rss>
