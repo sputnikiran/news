@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 26 Dec 2026 12:48:34 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 13:18:42 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>بیش از</title>
+      <link>https://sputnikiran.github.io/news/106427-بیش-از.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106427-بیش-از.html</guid>
+      <pubDate>Sat, 26 Dec 2026 13:17:00 GMT</pubDate>
+      <description>نفر در تله‌سیژِ یک تفرجگاه در ترکیه گرفتار شدند 🔸تیم‌های امداد و نجات در تلاشند تا این افراد را از تله‌سیژ پایین بیاورند. مصطفی چیفتچی، از مقامات وزارت کشور ترکیه، در شبکه اجتماعی «ایکس» نوشت: «تاکنون 48 نفر نجات یافته‌اند و تحت معاینات پزشکی قرار دارند.» 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106427.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106427.jpg" medium="image" />
+    </item>
     <item>
       <title>معاون وزیر خارجه روسیه: اروپا در حال تضعیف تلاش‌های آمریکا برای پیشبرد روند صلح اوکراین است</title>
       <link>https://sputnikiran.github.io/news/106426-معاون-وزیر-خارجه-روسیه-ار.html</link>
@@ -452,15 +461,6 @@
       <description>🔸طبق گزارشی تعداد مشتریانی که برق نداشتند از 240 هزار نفر فراتر رفت. آب و هوای نامساعد همچنین عملیات فرودگاه بین‌المللی رالی-دورهام در کارولینای شمالی را مختل کرد و یک ترمینال را…</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106373.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106373.jpg" medium="image" />
-    </item>
-    <item>
-      <title>آیا بازگشت باران ها به خاطر نابودی ایستگاه های خشکسالی است؟</title>
-      <link>https://sputnikiran.github.io/news/106371-آیا-بازگشت-باران-ها-به-خا.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106371-آیا-بازگشت-باران-ها-به-خا.html</guid>
-      <pubDate>Fri, 25 Dec 2026 10:47:00 GMT</pubDate>
-      <description>🗣بارش باران در ایران دارد کم کم به شرایط قبلی بر می گردد و این سوال را ایجاد کرده که آیا به دلیل نابودی پایگاه های ابر دزدی در منطقه بوده یا نه؟ 🗣اینکه آمریکا و اسراییل اماکن درمانی در ایران و تولید دارو و واکسن را هدف قرار داده اند چیست؟ 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106371.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106371.jpg" medium="image" />
     </item>
   </channel>
 </rss>
