@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:48:17 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:18:28 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>آتش‌سوزی در جنوب فیلیپین در شب کریسمس به انفجار گسترده مواد محترقه منجر شد</title>
+      <link>https://sputnikiran.github.io/news/106424-آتشسوزی-در-جنوب-فیلیپین-د.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106424-آتشسوزی-در-جنوب-فیلیپین-د.html</guid>
+      <pubDate>Sat, 26 Dec 2026 12:17:00 GMT</pubDate>
+      <description>🔹در این حادثه، شعله‌های آتش به‌سرعت به دو فروشگاه لوازم آتش‌بازی سرایت کرد و باعث انفجار مواد محترقه شد. در این حادثه 65 مغازه آسیب دیدند، اما گزارشی از تلفات جانی یا مجروحان منتشر نشده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106424.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106424.jpg" medium="image" />
+    </item>
     <item>
       <title>وزارت خارجه روسیه: مسکو به دنبال تبادل بین‌المللی تجربیات در زمینه مدل‌های ملی هوش مصنوعی است</title>
       <link>https://sputnikiran.github.io/news/106423-وزارت-خارجه-روسیه-مسکو-به.html</link>
@@ -452,15 +461,6 @@
       <description>🔸طبق گزارشی تعداد مشتریانی که برق نداشتند از 240 هزار نفر فراتر رفت. آب و هوای نامساعد همچنین عملیات فرودگاه بین‌المللی رالی-دورهام در کارولینای شمالی را مختل کرد و یک ترمینال را بیش از سه ساعت در تاریکی فرو برد. 🔸مسافران مجبور شدند با استفاده از چراغ قوه تلفن همراه خود به دنبال چمدان‌هایشان بگردند. بیش از 1200 پرواز در 24 دسامبر در ایالات متحده لغو شد و هزاران پرواز دیگر نیز به تأخیر افتاد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106368.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106368.jpg" medium="image" />
-    </item>
-    <item>
-      <title>&amp;quot;آهنربای ایرانی&amp;quot; برای نیروی دریایی ایالات متحده</title>
-      <link>https://sputnikiran.github.io/news/106367-quot-آهنربای-ایرانی-quot.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106367-quot-آهنربای-ایرانی-quot.html</guid>
-      <pubDate>Fri, 25 Dec 2026 09:47:00 GMT</pubDate>
-      <description>🛰خدمه ناو هواپیمابر USS George H.W. Bush، تقریباً 5000 ملوان - 267 روز در دریا مستقر بوده‌اند. این کشتی در ماه مارس، ویرجینیا را در حالی ترک کرد که برای استقرار تقریباً شش ماه برنامه‌ریزی شده بود. از آن زمان، تنها یک توقف چهار روزه در بندر وجود داشت؛ دومین توقف لغو شد و بازگشت برای سومین بار بدون اینکه تاریخی به خانواده‌ها اعلام شود، به تعویق افتاده است. 🛰پس از یک استقرار طولانی، کشتی‌ها به ماه‌ها تعمیر نیاز دارند؛ نیروی دریایی فقط به صورت چرخشی عادی فعالیت می‌کند: یک خدمه برمی‌گردد، دیگری می‌</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106367.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106367.jpg" medium="image" />
     </item>
   </channel>
 </rss>
