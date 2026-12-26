@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 26 Dec 2026 14:18:20 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:48:45 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>نمایشی با استفاده از</title>
+      <link>https://sputnikiran.github.io/news/106433-نمایشی-با-استفاده-از.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106433-نمایشی-با-استفاده-از.html</guid>
+      <pubDate>Sat, 26 Dec 2026 14:48:00 GMT</pubDate>
+      <description>پهپاد و با الهام از مجموعه «هری پاتر» در مالزی برگزار شد 🤩در شب کریسمس، آسمانِ بر فراز دریاچه‌ای در کوالالامپور به صحنه‌ای از دنیای «هری پاتر» تبدیل شد؛ پهپادها تصاویری از یک جغدِ نامه‌رسان، قطار «هاگوارتز اکسپرس»، «گوی طلایی»، نشان‌های گروه‌های هاگوارتز و «کلاه گروه‌بندی» را در آسمان به نمایش درآوردند. 🤩هم‌زمان در ساحل دریاچه، دنیایی کاملاً جادویی با چیدمان‌های موضوعی، برف مصنوعی و تزییناتی شبیه به قصه‌های پریان خلق شد. این رویدادِ جشن‌گونه تا سوم ژانویه ادامه خواهد داشت. 🛰 Sputnik Iran | Ru</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106433.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106433.jpg" medium="image" />
+    </item>
     <item>
       <title>در پی بارش سنگین برف در مناطق ساحلی دریای ژاپن، دست‌کم</title>
       <link>https://sputnikiran.github.io/news/106430-در-پی-بارش-سنگین-برف-در-م.html</link>
@@ -452,15 +461,6 @@
       <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106378.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106378.jpg" medium="image" />
-    </item>
-    <item>
-      <title>سخنگوی سپاه: نیروهای نظامی آمریکایی قادر نخواهند بود از واردات و صادرات ما جلوگیری کنند</title>
-      <link>https://sputnikiran.github.io/news/106377-سخنگوی-سپاه-نیروهای-نظامی.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106377-سخنگوی-سپاه-نیروهای-نظامی.html</guid>
-      <pubDate>Fri, 25 Dec 2026 12:47:00 GMT</pubDate>
-      <description>🗣ما به‌دنبال صفر کردن صادرات نفت خام و تقویت صنایع تبدیلی هستیم. 🗣اکنون وابستگی اقتصاد ما به نفت خام کمتر از 10 درصد است. 🗣فکر نکنید با محاصره اقتصادی می‌توانید مردم ما را از پای درآورید. 🗣جنگ هیئت حاکمه آمریکا علیه ایران به بن‌بست رسیده و ادامه آن با موانع جدی روبه‌روست. 🗣هرگونه لشکرکشی زمینی با مقاومت نیروهای ایرانی مواجه خواهد شد و تجربه شکست آمریکا در افغانستان و عراق، هزینه‌های سنگین چنین جنگی را نشان می‌دهد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106377.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106377.jpg" medium="image" />
     </item>
   </channel>
 </rss>
