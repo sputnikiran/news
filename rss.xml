@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 26 Dec 2026 19:48:48 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:18:46 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>هواداران حزب‌الله اعتراضات خود را از سر گرفته و جاده منتهی به فرودگاه بیروت را با آتش زدن لاستیک‌ها و ایجاد موانع خاکی مسدود کردند</title>
+      <link>https://sputnikiran.github.io/news/106449-هواداران-حزبالله-اعتراضات.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106449-هواداران-حزبالله-اعتراضات.html</guid>
+      <pubDate>Sat, 26 Dec 2026 20:17:00 GMT</pubDate>
+      <description>🔶معترضان در واکنش به تصمیم هیئت دولت لبنان — که در اول دسامبر اتخاذ شد — مبنی بر ارجاع پرونده مواد منفجره «ظهر البیدر» به «شورای…</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106449.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106449.jpg" medium="image" />
+    </item>
     <item>
       <title>آمریکا می‌گوید «در دفاع از مردم کوبا»</title>
       <link>https://sputnikiran.github.io/news/106448-آمریکا-میگوید-در-دفاع-از.html</link>
@@ -448,15 +457,6 @@
       <description>کشته در ازدحام جمعیت برای توزیع کمک‌های خیریه کریسمس 🔶در نیجریه جمعیت انبوهی در مقابل ساختمانی که قرار بود رویدادی خیریه در آن برگزار شود، گرد آمده بودند؛ برخی از افراد از ساعت 3 بامداد در محل حاضر شده بودند. در سپیده‌دم، اوضاع از کنترل خارج شد؛ جمعیت درها را شکستند و به زور وارد ساختمان شدند. بعدها مشخص شد که اخبار مربوط به برگزاری این رویداد خیریه، چیزی جز شایعه نبوده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106392.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106392.jpg" medium="image" />
-    </item>
-    <item>
-      <title>وزارت امور خارجه روسیه «سارمات» را ابزار قدرتمند بازدارندگی راهبردی خواند</title>
-      <link>https://sputnikiran.github.io/news/106391-وزارت-امور-خارجه-روسیه-سا.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106391-وزارت-امور-خارجه-روسیه-سا.html</guid>
-      <pubDate>Fri, 25 Dec 2026 17:48:00 GMT</pubDate>
-      <description>🔶سرگئی ریابکوف، معاون وزیر امور خارجه روسیه، گفت: «درباره قرار گرفتن سامانه راهبردی «سارمات» در حالت آماده‌باش رزمی، بی‌تردید توانمندی‌ها و ظرفیت آن از نظر تأمین بازدارندگی عظیم است.» 🔶پیش‌تر ولادیمیر پوتین، رئیس‌جمهور روسیه، گفته بود روسیه به بهبود مجموعه موشکی «سارمات» ادامه خواهد داد. او خاطرنشان کرد که نخستین سامانه‌های پرتاب مجموعه موشکی «سارمات» در حالت آماده‌باش رزمی قرار گرفته‌اند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106391.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106391.jpg" medium="image" />
     </item>
   </channel>
 </rss>
