@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 26 Dec 2026 18:49:10 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 19:18:49 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>اعتراضات ضد دولت آیزنکوت در تل‌آویو آغاز شد</title>
+      <link>https://sputnikiran.github.io/news/106446-اعتراضات-ضد-دولت-آیزنکوت.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106446-اعتراضات-ضد-دولت-آیزنکوت.html</guid>
+      <pubDate>Sat, 26 Dec 2026 19:17:00 GMT</pubDate>
+      <description>🔶رسانه‌های اسرائیلی گزارش دادند که اعتراضات شامگاه شنبه آغاز شد و پلیس نیروهای زیادی را به محل اعتراض اعزام کرد. 🔶بنیامین نتانیاهو، نخست‌وزیر سابق، از زمان کناره‌گیری از قدرت، حامیان خود را به طور مکرر به اعتراض علیه دولت گادی آیزنکوت، نخست‌وزیر فعلی، تشویق کرده است. آیزنکوت در 10 دسامبر جانشین نتانیاهو شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106446.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106446.jpg" medium="image" />
+    </item>
     <item>
       <title>ترکیه جنگنده «کان-</title>
       <link>https://sputnikiran.github.io/news/106445-ترکیه-جنگنده-کان.html</link>
@@ -448,15 +457,6 @@
       <description>ترکیب‌بندی در 1.5 میلیون متر مربع ☃️سی‌ونهمین نمایشگاه بین‌المللی مجسمه‌های برفی در جزیره آفتابی در حالت آزمایشی آغاز به کار کرد. این نمایشگاه با شعار «یخ و برف — جهان شادی» هنر مجسمه‌سازی برفی و جاذبه‌های تفریحی را گرد هم آورده است. ☃️برای ساخت ترکیب‌بندی‌ها حدود 150 هزار متر مکعب برف استفاده شده است. ❄️هاربین مرکز استان هیلونگ‌جیانگ در شمال شرقی چین است. این شهر در کنار رود سونگهوا و در دشت مانچوری قرار دارد و یکی از بزرگ‌ترین شهرهای شمال شرقی چین به شمار می‌رود. هاربین به دلیل آب‌وهوای بسیار </description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106389.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106389.jpg" medium="image" />
-    </item>
-    <item>
-      <title>آیا لابی اسرائیلی پشت نتانیاهو را خالی کرده؟</title>
-      <link>https://sputnikiran.github.io/news/106388-آیا-لابی-اسرائیلی-پشت-نتا.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106388-آیا-لابی-اسرائیلی-پشت-نتا.html</guid>
-      <pubDate>Fri, 25 Dec 2026 16:17:00 GMT</pubDate>
-      <description>🗣دکتر عماد آبشناس ، تحلیلگر مسائل سیاسی به اسپوتنیک: گادی آیزنکوت نخست وزیر اسراییل پس از بازگشت از آمریکا بحث محاکمه و مجازات نتانیاهو به خاطر دستور حمله به ایران در 9 دسامبر، پیشاپیش تشکیل دولت اسراییل، را صادر کرد. 🔶همه باور دارند این دستور برای آن بود که وی بتواند روند تشکیل دولت جدید در اسراییل را به هم بزند ولی به دلیل نبودن آمادگی و عدم هماهنگی با آمریکا جان هزاران اسراییلی هم به خطر می افتاد. 🔶اینکه آیزنکوت چنین مطلبی را بله فاصله پس از بازگشت از آمریکا مطرح کرده این احتمال را هم ایجا</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106388.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106388.jpg" medium="image" />
     </item>
   </channel>
 </rss>
