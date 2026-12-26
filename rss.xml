@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 26 Dec 2026 16:18:29 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 16:48:17 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>عراق پس از تهدیدهای «کتائب حزب‌الله» علیه سفارت آمریکا، آماده‌باش امنیتی را افزایش داد</title>
+      <link>https://sputnikiran.github.io/news/106441-عراق-پس-از-تهدیدهای-کتائب.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106441-عراق-پس-از-تهدیدهای-کتائب.html</guid>
+      <pubDate>Sat, 26 Dec 2026 16:47:00 GMT</pubDate>
+      <description>🔶وزارت دفاع عراق تأکید کرد که نیروهای امنیتی «با قاطعیت با هرگونه تلاش برای خدشه‌دار کردن حاکمیت و تمامیت ارضی کشور مقابله خواهند کرد». 🔶این بیانیه پس از آن صادر شد که کتائب حزب‌الله از ساکنان اطراف سفارت آمریکا در بغداد خواست از آنجا دور شوند و از کارکنان شرکت‌های مرتبط با علی الزیدی، نخست‌وزیر عراق، خواست ظرف 3 روز مقر کار خود را تخلیه کنند؛ این اقدام در اعتراض به دستور بازداشت شماری از اعضای این گروه است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106441.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106441.jpg" medium="image" />
+    </item>
     <item>
       <title>نفر در پی سقوط یک بالگرد نظامی در سودان جنوبی جان باختند</title>
       <link>https://sputnikiran.github.io/news/106439-نفر-در-پی-سقوط-یک-بالگرد.html</link>
@@ -452,15 +461,6 @@
       <description>🔶همزمان با سفر عبدالناصر همتی رئیس‌کل بانک مرکزی جمهوری اسلامی به روسیه، مرحله سوم و پایانی اتصال شبکه‌های بانکی شتاب ایران و میر روسیه عملیاتی و امکان خرید شهروندان ایرانی با کارت بانکی خود از فروشگاه‌های روسیه فراهم شد. 🔶شهروندان ایران با استفاده از یک برنامه کاربردی نصب شده روی تلفن همراه و ثبت کارت بانکی ایران در آن از این پس قادر هستند که در فروشگاه‌های روسیه خرید خود را پرداخت کنند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106383.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106383.jpg" medium="image" />
-    </item>
-    <item>
-      <title>مشاور سابق زلنسکی: مقامات و نخبگان اوکراین در فساد غرق شده‌اند، در حالی که مردم عادی تلاش می‌کنند زنده بمانند</title>
-      <link>https://sputnikiran.github.io/news/106382-مشاور-سابق-زلنسکی-مقامات.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106382-مشاور-سابق-زلنسکی-مقامات.html</guid>
-      <pubDate>Fri, 25 Dec 2026 14:48:00 GMT</pubDate>
-      <description>🔶یولیا مندل، مشاور سابق زلنسکی، گفت: اکنون در کی‌یف کسی نیست که بخواهد به این درگیری پایان دهد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106382.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106382.jpg" medium="image" />
     </item>
   </channel>
 </rss>
