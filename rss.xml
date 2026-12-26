@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:18:36 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:48:34 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>برفی به عمقِ تا دو متر، شمال هند را پوشاند</title>
+      <link>https://sputnikiran.github.io/news/106437-برفی-به-عمقِ-تا-دو-متر،-ش.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106437-برفی-به-عمقِ-تا-دو-متر،-ش.html</guid>
+      <pubDate>Sat, 26 Dec 2026 15:47:00 GMT</pubDate>
+      <description>⛄️ منطقه «مینامارگ-زوجیلا» در نواحی کوهستانی کشمیر، شاهد بارش سنگین و مداوم برف است؛ وضعیتی که منجر به انباشت حجم زیادی از برف شده و سراسر این منطقه را یکپارچه سفیدپوش کرده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106437.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106437.jpg" medium="image" />
+    </item>
     <item>
       <title>وزارت دفاع روسیه: نیروهای مسلح روسیه به یک شرکت نظامی و بخش انرژی اوکراین حمله کردند</title>
       <link>https://sputnikiran.github.io/news/106436-وزارت-دفاع-روسیه-نیروهای.html</link>
@@ -452,15 +461,6 @@
       <description>🔶الکساندر نوواک، معاون نخست‌وزیر روسیه: این اقتصاد در 3 سال گذشته 10٪ رشد کرده است. در همین حال، سرمایه‌گذاری در 4 سال 36٪ افزایش یافته است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106380.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106380.jpg" medium="image" />
-    </item>
-    <item>
-      <title>مارشال هوانوردی ایتالیا در مه غلیظ به یک هواپیمای مسافربری بزرگ سیگنال می‌دهد و به آن کمک می‌کند در جای مناسب متوقف شود</title>
-      <link>https://sputnikiran.github.io/news/106379-مارشال-هوانوردی-ایتالیا-د.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106379-مارشال-هوانوردی-ایتالیا-د.html</guid>
-      <pubDate>Fri, 25 Dec 2026 13:17:00 GMT</pubDate>
-      <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106379.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106379.jpg" medium="image" />
     </item>
   </channel>
 </rss>
