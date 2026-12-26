@@ -5,13 +5,31 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 26 Dec 2026 06:48:36 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:18:29 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>حماس و شورای صلح برگزاری نشست میان خلیل الحیه و کوشنر در استانبول را تکذیب کردند</title>
+      <link>https://sputnikiran.github.io/news/106411-حماس-و-شورای-صلح-برگزاری.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106411-حماس-و-شورای-صلح-برگزاری.html</guid>
+      <pubDate>Sat, 26 Dec 2026 07:17:00 GMT</pubDate>
+      <description>🔸 شورای صلح و طاهر النونو، مشاور رسانه‌ای خلیل الحیه، در بیانیه‌هایی جداگانه تأکید کردند که گزارش‌های منتشرشده درباره این دیدار کاملاً بی‌اساس است. 🔸 جمعه، رسانه‌های مختلف به نقل از یک منبع ناشناس گزارش داده بودند که در این نشست، اجرای طرح آمریکا برای غزه، تعیین جدول زمانی برای خلع سلاح حماس و واگذاری اداره نوار غزه به شورای صلح مورد بررسی قرار گرفته است. 🔸 این منبع همچنین افزود که الحیه از فرستاده رئیس‌جمهور آمریکا خواسته است موافقت واشنگتن را برای تبدیل شدن حماس به یک حزب سیاسی و مشارکت آن </description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106411.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106411.jpg" medium="image" />
+    </item>
+    <item>
+      <title>تصاویری از حملات نیروهای روسیه به نیروگاه حرارتی «دارنیتسکایا CHP-</title>
+      <link>https://sputnikiran.github.io/news/106410-تصاویری-از-حملات-نیروهای.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106410-تصاویری-از-حملات-نیروهای.html</guid>
+      <pubDate>Sat, 26 Dec 2026 07:17:00 GMT</pubDate>
+      <description>» در کی‌یف 🔸 به گفته وزارت دفاع روسیه، این تأسیسات برای واحدهای فعال در مجتمع صنایع دفاعی اوکراین انرژی تأمین می‌کرد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106410.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106410.jpg" medium="image" />
+    </item>
     <item>
       <title>اعتراضات حزب‌الله، بار دیگر در خارج از کاخ دولتی بیروت آغاز شد</title>
       <link>https://sputnikiran.github.io/news/106407-اعتراضات-حزبالله،-بار-دیگ.html</link>
@@ -443,24 +461,6 @@
       <description>💬آویگدور لیبرمن، وزیر دفاع اسرائیل: «امروز از دیدار با همتای ایتالیایی‌ام، گیدو کروستو، خرسند شدم. ما درباره وضعیت لبنان و نوار غزه، تهدید ایران، و همچنین اهمیت تقویت همکاری‌های امنیتی میان اسرائیل و ایتالیا گفتگو کردیم.» 💬این وزیر اظهار داشت که اسرائیل باید برای تأمین امنیت خود و حفاظت از شهروندانش به صورت مستقل آمادگی داشته باشد؛ با این حال، او قصد دارد تمام تلاش خود را به کار گیرد تا این کشور در برابر تهدیدهای نوظهور، تنها نماند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106354.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106354.jpg" medium="image" />
-    </item>
-    <item>
-      <title>لونا، کوشنر را مورد اعتمادترین متحد ترامپ در مذاکرات مربوط به اوکراین می‌داند</title>
-      <link>https://sputnikiran.github.io/news/106353-لونا،-کوشنر-را-مورد-اعتما.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106353-لونا،-کوشنر-را-مورد-اعتما.html</guid>
-      <pubDate>Fri, 25 Dec 2026 05:17:00 GMT</pubDate>
-      <description>💬آنا پائولینا لونا، عضو کنگره آمریکا، گفت: «اینکه رئیس‌جمهور دامادش را برای کمک به مذاکرات می‌فرستد، زیرا او مورد اعتمادترین متحدش در این گفتگوهاست، خود گویای نکات بسیاری است.» 💬او همچنین خاطرنشان کرد که مشارکت کوشنر در این مذاکرات به ترامپ و ولادیمیر پوتین، رئیس‌جمهور روسیه، کمک کرد تا رابطه‌ای مبتنی بر احترام متقابل برقرار کنند. 💬این عضو کنگره افزود: «گفتگوی بسیار خوبی میان پرزیدنت ترامپ و پرزیدنت پوتین شکل گرفته و احترام متقابلی در میان است؛ نتیجه‌ی این امر، ایجاد فرصت‌ها، توافق‌های صلح و </description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106353.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106353.jpg" medium="image" />
-    </item>
-    <item>
-      <title>ترامپ امیدوار است آتش‌بس بین روسیه و اوکراین نقض نشود</title>
-      <link>https://sputnikiran.github.io/news/106352-ترامپ-امیدوار-است-آتشبس-ب.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106352-ترامپ-امیدوار-است-آتشبس-ب.html</guid>
-      <pubDate>Fri, 25 Dec 2026 05:17:00 GMT</pubDate>
-      <description>🔸او همچنین ابراز عقیده کرد که روسیه و اوکراین «از آتش‌بس راضی هستند.» 🔸وزارت دفاع روسیه از آتش‌بس در کل خط تماس در منطقه عملیات ویژه و همچنین در سراسر اوکراین، در طول تعطیلات سال نو و کریسمس خبر داد. این آتش‌بس برای کریسمس مسیحیان غربی - از ساعت 12:01 بامداد به وقت مسکو در 24 دسامبر تا 12:01 بامداد به وقت مسکو در 26 دسامبر؛ برای سال نو - از ساعت 12:01 بامداد به وقت مسکو در 31 دسامبر تا 12:01 بامداد به وقت مسکو در 2 ژانویه؛ و برای کریسمس ارتدوکس - از ساعت 12:01 بامداد به وقت مسکو در 6 ژانویه تا</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106352.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106352.jpg" medium="image" />
     </item>
   </channel>
 </rss>
