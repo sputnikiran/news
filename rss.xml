@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 27 Dec 2026 09:48:47 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 10:18:34 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>لاوروف: همگرایی بین روسیه و غرب روزی اتفاق خواهد افتاد، اما هنوز هیچ چشم‌اندازی وجود ندارد</title>
+      <link>https://sputnikiran.github.io/news/106475-لاوروف-همگرایی-بین-روسیه.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106475-لاوروف-همگرایی-بین-روسیه.html</guid>
+      <pubDate>Sun, 27 Dec 2026 10:17:00 GMT</pubDate>
+      <description>🛰سرگئی لاوروف، وزیر امور خارجه روسیه، خاطرنشان کرد که روسیه هرگز از تماس با کشورهای غربی امتناع نمی‌کند و همیشه آماده گوش دادن به آنهاست. 🛰لاوروف همچنین اظهار داشت که روسیه در تماس‌های آینده خود با کشورهای غربی، به جای حدس و گمان یا پیش‌بینی هرگونه تغییر در روابط به دلیل تغییرات نخبگان در آنجا، به حقایق تکیه خواهد کرد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106475.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106475.jpg" medium="image" />
+    </item>
     <item>
       <title>چین</title>
       <link>https://sputnikiran.github.io/news/106474-چین.html</link>
@@ -448,15 +457,6 @@
       <description>🔸 به گزارش رسانه‌ها، در شهر گوانتانامو دانش‌آموزان مدرسه پناه گرفتن در زیر نیمکت‌ها را تمرین می‌کنند و در اطراف شهر نیز سامانه‌های موشکی استتار شده مستقر شده‌اند. 🔸 در گزارش ارتش کوبا به پارلمان این کشور، به افزایش فعالیت‌های اطلاعاتی آمریکا و همچنین اعزام تک‌تیراندازها و متخصصان نظامی به تمامی شهرداری‌های کشور اشاره شده است. 🔸پیش‌تر رئیس‌جمهور کوبا، به متجاوزان احتمالی وعده «جهنم روی زمین» داده بود. 🔸 با این حال، رسانه‌ها به نقل از ناظران خاطرنشان می‌کنند که فرسودگی تجهیزات، کاهش شمار نیروه</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106414.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106414.jpg" medium="image" />
-    </item>
-    <item>
-      <title>وزیر خارجه ایران: روابط ایران و روسیه همواره بسیار خوب بوده است</title>
-      <link>https://sputnikiran.github.io/news/106413-وزیر-خارجه-ایران-روابط-ای.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106413-وزیر-خارجه-ایران-روابط-ای.html</guid>
-      <pubDate>Sat, 26 Dec 2026 08:18:00 GMT</pubDate>
-      <description>🔸 سید عباس عراقچی وزیر امور خارجه ایران در گفتگو با خبرگزاری های روسیه تاکید کرد که باید بگویم که در حال حاضر، روند جدی مذاکراتی وجود ندارد. هنوز پس از انتخابات میان‌دوره‌ای آمریکا، سیاست روشنی برای ادامه مذاکرات از سوی آمریکا نمی‌بینیم. آنچه مسلم است، این است که آن‌ها از جنگ و عملیات نظامی ناامید شده‌اند و دوباره به محاصره و فشار اقتصادی روی آورده‌اند؛ درحالی‌که تحریم و فشار اقتصادی سیاستی شکست‌خورده است. آن‌ها 47 سال است که این سیاست را اجرا می‌کنند، اما به هیچ نتیجه‌ای نرسیده‌اند. ما امیدوار</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106413.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106413.jpg" medium="image" />
     </item>
   </channel>
 </rss>
