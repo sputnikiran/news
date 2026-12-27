@@ -5,13 +5,31 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 27 Dec 2026 12:18:36 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:48:36 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>داروسازی ایران با فناوری هسته ای</title>
+      <link>https://sputnikiran.github.io/news/106485-داروسازی-ایران-با-فناوری.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106485-داروسازی-ایران-با-فناوری.html</guid>
+      <pubDate>Sun, 27 Dec 2026 12:47:00 GMT</pubDate>
+      <description>🗣به گزارش خبرنگار اسپوتنیک در تهران، امروز با حضور محمد اسلامی، معاون رئیس‌جمهور و رئیس سازمان انرژی اتمی ایران از آخرین دستاوردهای پژوهشگاه علوم و فنون هسته‌ای همزمان با هفته پژوهش در نمایشگاه فن بازار رونمایی شد. 🗣سه دستاورد دارویی و کشاورزی سازامان انرژی اتمی، در نمایشگاه فن بازار رونمایی شد، دارویی برای درمان سرطان، پیش داروی تولید رادیو دارو و روشی نوین برای تولید برنج با آب کمتر که برای ایران با اقلیم خشک مهم است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106485.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106485.jpg" medium="image" />
+    </item>
+    <item>
+      <title>بزرگترین چیدمان درخت کریسمس جهان در گوبیو، ایتالیا روشن شد</title>
+      <link>https://sputnikiran.github.io/news/106484-بزرگترین-چیدمان-درخت-کریس.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106484-بزرگترین-چیدمان-درخت-کریس.html</guid>
+      <pubDate>Sun, 27 Dec 2026 12:47:00 GMT</pubDate>
+      <description>🎄یک چیدمان نوری غول‌پیکر بار دیگر در دامنه‌های مونته اینجینو می‌درخشد. این اثر هنری 750 متر ارتفاع و 450 متر عرض در پایه دارد و با ستاره‌ای به مساحت تقریبی 1000 متر مربع تاج‌گذاری شده است. طرح کلی درخت با تقریباً 300 فانوس سبز ترسیم شده و فضای داخلی آن با 400 چراغ رنگارنگ پر شده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106484.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106484.jpg" medium="image" />
+    </item>
     <item>
       <title>رسانه: آتش‌سوزی در ساعات اولیه صبح، عملیات نجات در مرکز ایالت ریودوژانیرو را به دنبال داشت</title>
       <link>https://sputnikiran.github.io/news/106482-رسانه-آتشسوزی-در-ساعات-او.html</link>
@@ -439,24 +457,6 @@
       <description>🔸الکساندر علیموف، معاون وزیر امور خارجه روسیه، به اسپوتنیک گفت: «روسیه به‌عنوان یکی از اعضای بنیان‌گذار [سازمان جهانی همکاری در زمینه هوش مصنوعی (WAICO)]، به اجرای پروژه‌های مشترک برای گسترش ظرفیت‌های محاسباتی و تبادل تجربیات در توسعه مدل‌های ملی هوش مصنوعی علاقه‌مند است.» 🔸وی افزود که این سازمان به شرکت‌های روسی کمک خواهد کرد تا شرکایی برای معرفی فناوری‌های بومی در بازارهای خارجی پیدا کنند، و دانشگاه‌ها و مراکز تحقیقاتی قادر خواهند بود پژوهش‌های مشترک انجام دهند و متخصصان را آموزش دهند. 🔸روس</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106423.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106423.jpg" medium="image" />
-    </item>
-    <item>
-      <title>رسانه: کشتی دوزیست آمریکایی «هرشل “وودی” ویلیامز» که حامل بالگردهای «بلک هاوک» است، به سواحل کوبا رسیده است</title>
-      <link>https://sputnikiran.github.io/news/106421-رسانه-کشتی-دوزیست-آمریکای.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106421-رسانه-کشتی-دوزیست-آمریکای.html</guid>
-      <pubDate>Sat, 26 Dec 2026 11:18:00 GMT</pubDate>
-      <description>🔸هم‌زمان، نیروی هوایی ایالات متحده آمریکا در حال اعزام هواپیماهای سوخت‌رسان به یک پایگاه نظامی در فلوریدا است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106421.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106421.jpg" medium="image" />
-    </item>
-    <item>
-      <title>سپاه از انفجار دو نفتکش متخلف در غرب تنگه هرمز خبر داد</title>
-      <link>https://sputnikiran.github.io/news/106420-سپاه-از-انفجار-دو-نفتکش-م.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106420-سپاه-از-انفجار-دو-نفتکش-م.html</guid>
-      <pubDate>Sat, 26 Dec 2026 10:47:00 GMT</pubDate>
-      <description>🔸روابط عمومی نیروی دریایی سپاه: صبح امروز، دو فروند نفتکش متخلف در آب‌های غرب تنگه هرمز، بر اثر برخورد با مین‌های دریایی دچار انفجار و آتش‌سوزی شدند. 🔸این دو نفتکش که در پناه جنگنده‌های ارتش آمریکا، سودای عبور پنهانی محموله‌های نفت قاچاق از تنگه هرمز را در سر داشتند، با وجود برخورداری از پوشش هوایی، در اجرای مأموریت خود ناکام ماندند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106420.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106420.jpg" medium="image" />
     </item>
   </channel>
 </rss>
