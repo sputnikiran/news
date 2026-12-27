@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:19:57 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:48:31 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>وزارت انرژی سوریه: پس از گلوله‌باران توپخانه‌ای اسرائیل به ایستگاه پمپاژ اسبه در استان قنیطره، چندین روستا در جنوب سوریه بدون برق ماندند</title>
+      <link>https://sputnikiran.github.io/news/106480-وزارت-انرژی-سوریه-پس-از-گ.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106480-وزارت-انرژی-سوریه-پس-از-گ.html</guid>
+      <pubDate>Sun, 27 Dec 2026 11:47:00 GMT</pubDate>
+      <description>🔸به گفته وزارت انرژی سوریه، این ایستگاه آسیب دیده و موقتاً از کار افتاده است. شبکه برق نیز آسیب دیده است. 🔸به دلیل آتشباری ارتش اسرائیل در مجاورت ایستگاه، تیم‌های تعمیراتی نتوانستند به آن برسند. 🔸پیش از این، ارتش اسرائیل از حمله هوایی به مردی که به سمت یک موضع نظامی در جنوب سوریه آتش گشوده بود، خبر داده بود. به گفته ارتش، پس از این حمله، نیروها به جستجوی منطقه برای یافتن تهدیدات احتمالی ادامه دادند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106480.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106480.jpg" medium="image" />
+    </item>
     <item>
       <title>کریسمس به دنیای حیوانات آمد: لمورها و اورانگوتان‌ها در یک پارک زیستی در شیلی، هدایای غیرمنتظره‌ای دریافت کردند</title>
       <link>https://sputnikiran.github.io/news/106479-کریسمس-به-دنیای-حیوانات-آ.html</link>
@@ -448,15 +457,6 @@
       <description>🔹عباس عزاقچی در دیامی نوشت که به مناسبت میلاد پربرکت حضرت عیسی مسیح، با دعا برای صلح، صمیمانه‌ترین تبریکات خود را به همه کسانی که این مناسبت را جشن می‌گیرند تقدیم می‌کنم. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106419.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106419.jpg" medium="image" />
-    </item>
-    <item>
-      <title>نیروهای هوافضای روسیه، موشک «سایوز-</title>
-      <link>https://sputnikiran.github.io/news/106418-نیروهای-هوافضای-روسیه،-مو.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106418-نیروهای-هوافضای-روسیه،-مو.html</guid>
-      <pubDate>Sat, 26 Dec 2026 10:47:00 GMT</pubDate>
-      <description>B» حامل یک ماهواره نظامی را از پایگاه فضایی «پلستسک» پرتاب کردند 🔸وزارت دفاع روسیه اعلام کرد این ماهواره در مدار قرار گرفته و به‌صورت عادی مشغول به کار است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106418.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106418.jpg" medium="image" />
     </item>
   </channel>
 </rss>
