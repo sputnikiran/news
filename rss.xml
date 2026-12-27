@@ -5,13 +5,40 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 27 Dec 2026 20:18:19 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 20:48:40 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>بنگلادش پیش از بازگشت نخست وزیر برکنار شده به صحنه خشونت‌ تبدیل شد</title>
+      <link>https://sputnikiran.github.io/news/106509-بنگلادش-پیش-از-بازگشت-نخس.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106509-بنگلادش-پیش-از-بازگشت-نخس.html</guid>
+      <pubDate>Sun, 27 Dec 2026 20:47:00 GMT</pubDate>
+      <description>🔸 در حالی که شیخ حسینه، نخست وزیر برکنار شده، آماده بازگشت از تبعید در هند در 28 دسامبر می‌شود، خشونت‌ها در سراسر بنگلادش آغاز شده است. 🔸 در پی تیراندازی و پرتاب بمب‌های دست‌ساز توسط فعالان ناشناس به سمت پلیس در جاشور، نزدیک مرز بناپول، یک افسر پلیس کشته و حداقل 5 نفر دیگر زخمی شدند. 🔸 پلیس صدها نفر را در عملیات‌های جداگانه بازداشت کرده است، در حالی که معترضان رقیب خودروها را به آتش کشیده و علیه بازگشت او شعار داده‌اند. 🔸 حسینه در سال 2024 در یک قیام دانشجویی برکنار شد و به دلیل صدور دستور س</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106509.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106509.jpg" medium="image" />
+    </item>
+    <item>
+      <title>وزیر دفاع بلژیک: جنگنده‌های اف-</title>
+      <link>https://sputnikiran.github.io/news/106508-وزیر-دفاع-بلژیک-جنگندههای.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106508-وزیر-دفاع-بلژیک-جنگندههای.html</guid>
+      <pubDate>Sun, 27 Dec 2026 20:47:00 GMT</pubDate>
+      <description>اوکراین هنگام رهگیری پهپادهای روسی، مکرراً دچار نقص فنی می‌شوند 🔸تئو فرانکن اظهار داشت که به دلیل کمبود موشک، خلبانان اوکراینی ناچارند از توپ‌های نصب‌شده روی جنگنده‌ها استفاده کنند؛ و برخورد با بقایای پهپادهای سرنگون‌شده، موجب آسیب دیدن موتور این جنگنده‌ها می‌شود. 🔸کمبود جهانی قطعات یدکی نیز تعمیر این هواپیماها را دشوارتر کرده است. فرانکن پیشنهاد داده است که کشورهای اروپایی عضو ناتو، موتورهایی را از ایالات متحده آمریکا را خریداری کنند؛ به‌ویژه موتورهایی که از جنگنده‌های از رده خارج‌شده برداشته</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106508.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106508.jpg" medium="image" />
+    </item>
+    <item>
+      <title>یک ترانسفورماتور برق در ایستگاه انتقال نیرو در جده هدف حمله هوایی قرار گرفت</title>
+      <link>https://sputnikiran.github.io/news/106507-یک-ترانسفورماتور-برق-در-ا.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106507-یک-ترانسفورماتور-برق-در-ا.html</guid>
+      <pubDate>Sun, 27 Dec 2026 20:47:00 GMT</pubDate>
+      <description>🔸ائتلاف حمایت از مشروعیت در یمن این خبر را منتشر نمود. 🔸این ائتلاف، گروه «انصارالله» را عامل این حمله دانست و تأکید کرد که به چنین حملاتی پاسخی قاطع خواهد داد. 🛰 Sputnik Iran…</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106507.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106507.jpg" medium="image" />
+    </item>
     <item>
       <title>یک سیاستمدار آلمانی: آلمان باید به دوران استفاده از منابع انرژی روسیه بازگردد</title>
       <link>https://sputnikiran.github.io/news/106506-یک-سیاستمدار-آلمانی-آلمان.html</link>
@@ -434,33 +461,6 @@
       <description>🔶این حمله به منطقه «دوحة الحص» اصابت کرد. بر اساس اطلاعات اولیه، هدف، آپارتمانی در یک ساختمان مسکونی بوده است. 🔶ارتش اسرائیل ضمن تأیید این حمله، اعلام کرد که یکی از اعضای ارشد حزب‌الله را هدف قرار داده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106450.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106450.jpg" medium="image" />
-    </item>
-    <item>
-      <title>هواداران حزب‌الله اعتراضات خود را از سر گرفته و جاده منتهی به فرودگاه بیروت را با آتش زدن لاستیک‌ها و ایجاد موانع خاکی مسدود کردند</title>
-      <link>https://sputnikiran.github.io/news/106449-هواداران-حزبالله-اعتراضات.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106449-هواداران-حزبالله-اعتراضات.html</guid>
-      <pubDate>Sat, 26 Dec 2026 20:17:00 GMT</pubDate>
-      <description>🔶معترضان در واکنش به تصمیم هیئت دولت لبنان — که در اول دسامبر اتخاذ شد — مبنی بر ارجاع پرونده مواد منفجره «ظهر البیدر» به «شورای…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106449.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106449.jpg" medium="image" />
-    </item>
-    <item>
-      <title>آمریکا می‌گوید «در دفاع از مردم کوبا»</title>
-      <link>https://sputnikiran.github.io/news/106448-آمریکا-میگوید-در-دفاع-از.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106448-آمریکا-میگوید-در-دفاع-از.html</guid>
-      <pubDate>Sat, 26 Dec 2026 19:47:00 GMT</pubDate>
-      <description>🔶عبدالحسین شهرابی، بنیانگذار خانه آمریکای لاتین، در گفت‌وگو با اسپوتنیک گفت: اختلاف کوبا و آمریکا فقط به استقلال سیاسی کوبا محدود نمی‌شود؛ کوبا در تحولات بین‌المللی نیز نقش فعالی داشت، از جمله اعزام نیرو به آنگولا و کشورهای آفریقایی برای مقابله با آپارتاید و مواضع مشخص در قبال فلسطین و الجزایر. 🔶به گفته او، مشکل اصلی آمریکا با کوبا فقط استقلال سیاسی نیست، بلکه نوع حکومت و الگویی است که می‌تواند برای سایر ملت‌ها ایجاد کند؛ حکومت کوبا بر پایه مشارکت مردم و کارگران شکل گرفته است. 🔶شهرابی تأکید ک</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106448.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106448.jpg" medium="image" />
-    </item>
-    <item>
-      <title>رویدادهای مهم جهان تا عصر</title>
-      <link>https://sputnikiran.github.io/news/106447-رویدادهای-مهم-جهان-تا-عصر.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106447-رویدادهای-مهم-جهان-تا-عصر.html</guid>
-      <pubDate>Sat, 26 Dec 2026 19:47:00 GMT</pubDate>
-      <description>دسامبر 🔹هواداران حزب‌الله لبنان اعتراضات خود را ادامه دادند و جاده منتهی به فرودگاه بیروت را مسدود کردند. 🔹الکساندر پانکین، معاون وزیر امور خارجه روسیه: روسیه ایده ایجاد قالب «CISکشورهای مستقل مشترک‌المنافع + ایران» را بررسی می‌کند. 🔹وزارت دفاع روسیه: نیروهای مسلح روسیه به یک شرکت نظامی و بخش انرژی اوکراین حمله کردند. 🔹عراق در پی تهدیدهای گروه «کتائب حزب‌الله» علیه سفارت آمریکا، سطح امنیتی را افزایش داد. 🔹وزارت امور خارجه روسیه: روسیه به دنبال تبادل بین‌المللی تجربه در زمینه مدل‌های ملی هوش</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106447.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106447.jpg" medium="image" />
     </item>
   </channel>
 </rss>
