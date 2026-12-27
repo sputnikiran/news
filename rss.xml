@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 27 Dec 2026 15:49:02 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 16:18:28 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>روسیه به زیرساخت‌های انرژی و تدارکات نظامی ا‌وکراین را مورد هدف قرار داد</title>
+      <link>https://sputnikiran.github.io/news/106495-روسیه-به-زیرساختهای-انرژی.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106495-روسیه-به-زیرساختهای-انرژی.html</guid>
+      <pubDate>Sun, 27 Dec 2026 16:17:00 GMT</pubDate>
+      <description>🔸به گزارش وزارت دفاع روسیه، اهداف مورد اصابت: یک پست برق که وظیفه تأمین نیروی تأسیسات مجتمع نظامی-صنعتی اوکراین در منطقه «وولین» را بر عهده داشت 🔸 یک کشتی باری حامل محموله‌های مرتبط با امور نظامی به مقصد اوکراین، در دریای سیاه و در جنوب غربی اودسا 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106495.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106495.jpg" medium="image" />
+    </item>
     <item>
       <title>دو کودک در غزه با استفاده از آوار و بقایای ساختمان‌ها، راهی برای سرگرمی پیدا کرده‌اند</title>
       <link>https://sputnikiran.github.io/news/106494-دو-کودک-در-غزه-با-استفاده.html</link>
@@ -448,15 +457,6 @@
       <description>⚔️شرکت صنایع نظامی «مهمات هوشمند» در چرکاسی هدف قرار گرفت. ⚔️پست برق 330 کیلوولت در لوتسک که تأمین‌کننده برق صنایع دفاعی اوکراین بود، منهدم شد. ⚔️یک کشتی باری در دریای سیاه، شمال‌شرق اودسا، که محموله‌های نظامی حمل می‌کرد، هدف قرار گرفت. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106436.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106436.jpg" medium="image" />
-    </item>
-    <item>
-      <title>نمایشی با استفاده از</title>
-      <link>https://sputnikiran.github.io/news/106433-نمایشی-با-استفاده-از.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106433-نمایشی-با-استفاده-از.html</guid>
-      <pubDate>Sat, 26 Dec 2026 14:48:00 GMT</pubDate>
-      <description>پهپاد و با الهام از مجموعه «هری پاتر» در مالزی برگزار شد 🤩در شب کریسمس، آسمانِ بر فراز دریاچه‌ای در کوالالامپور به صحنه‌ای از دنیای «هری پاتر» تبدیل شد؛ پهپادها تصاویری از یک جغدِ نامه‌رسان، قطار «هاگوارتز اکسپرس»، «گوی طلایی»، نشان‌های گروه‌های هاگوارتز و «کلاه گروه‌بندی» را در آسمان به نمایش درآوردند. 🤩هم‌زمان در ساحل دریاچه، دنیایی کاملاً جادویی با چیدمان‌های موضوعی، برف مصنوعی و تزییناتی شبیه به قصه‌های پریان خلق شد. این رویدادِ جشن‌گونه تا سوم ژانویه ادامه خواهد داشت. 🛰 Sputnik Iran | Ru</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106433.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106433.jpg" medium="image" />
     </item>
   </channel>
 </rss>
