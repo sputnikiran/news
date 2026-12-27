@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 27 Dec 2026 14:48:33 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:18:49 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>بانک‌های اروپایی باید ضررها را جبران کنند</title>
+      <link>https://sputnikiran.github.io/news/106493-بانکهای-اروپایی-باید-ضرره.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106493-بانکهای-اروپایی-باید-ضرره.html</guid>
+      <pubDate>Sun, 27 Dec 2026 15:17:00 GMT</pubDate>
+      <description>🔹بانک مرکزی روسیه ضرر و زیان ناشی از مسدود شدن دارایی‌ها را از بانک‌های اروپایی جبران خواهد کرد. اتحادیه اروپا پیش از این موضوع مصادره دارایی‌های روسیه را از دستور کار خود خارج کرده بود، اما بانک مرکزی روسیه طرح خود…</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106493.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106493.jpg" medium="image" />
+    </item>
     <item>
       <title>در پی اختلال در برخی پروازهای فرودگاه بیروت، مسافران به روش های جایگزین پناه برده اند</title>
       <link>https://sputnikiran.github.io/news/106492-در-پی-اختلال-در-برخی-پروا.html</link>
@@ -448,15 +457,6 @@
       <description>پرواز در این کشور لغو شده است ⛄️بر اساس پیش‌بینی‌های هواشناسی، بارش برف در شمال ژاپن و در امتداد سواحل دریای ژاپن تا روز یکشنبه ادامه خواهد داشت؛ از این رو، احتمال لغو پروازهای بیشتر وجود دارد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106430.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106430.jpg" medium="image" />
-    </item>
-    <item>
-      <title>روسیه ایده ایجاد قالب «کشورهای مستقل مشترک‌المنافع + ایران» را بررسی می‌کند</title>
-      <link>https://sputnikiran.github.io/news/106429-روسیه-ایده-ایجاد-قالب-کشو.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106429-روسیه-ایده-ایجاد-قالب-کشو.html</guid>
-      <pubDate>Sat, 26 Dec 2026 13:48:00 GMT</pubDate>
-      <description>🔶الکساندر پانکین، معاون وزیر امور خارجه روسیه، به خبرگزاری اسپوتنیک گفت: «در چارچوب &amp;quot;کشورهای مستقل مشترک‌المنافع&amp;quot; (CIS)، بررسی ایده‌ای برای ایجاد قالب &amp;quot;کشورهای مستقل مشترک‌المنافع + ایران&amp;quot; آغاز شده است؛ پیشنهادی که توسط مسعود پزشکیان، رئیس‌جمهور ایران، در نشست سران این سازمان در ترکمنستان در تاریخ 9 اکتبر 2026 مطرح شد.» 🔶وی افزود که طرف روسی برای این ابتکارِ مطرح‌شده از سوی رهبر ایران، ارزش زیادی قائل است. 🔶این دیپلمات خاطرنشان کرد: «ما در این طرح، پتانسیل قابل‌توجهی برای </description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106429.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106429.jpg" medium="image" />
     </item>
   </channel>
 </rss>
