@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 27 Dec 2026 19:48:46 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 20:18:19 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>یک سیاستمدار آلمانی: آلمان باید به دوران استفاده از منابع انرژی روسیه بازگردد</title>
+      <link>https://sputnikiran.github.io/news/106506-یک-سیاستمدار-آلمانی-آلمان.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106506-یک-سیاستمدار-آلمانی-آلمان.html</guid>
+      <pubDate>Sun, 27 Dec 2026 20:17:00 GMT</pubDate>
+      <description>🔸 میشائیل کرچمر، نخست‌وزیر ایالت زاکسن، اظهار داشت که کشورهای اروپایی باید پیامدهای اقتصادی تحریم‌هایی را که خودشان وضع کرده‌اند، در نظر بگیرند: «ما تحریم‌هایی را اعمال کرده‌ایم که آسیب‌های سنگینی به خودمان وارد می‌کند... چرا نباید دوباره از روسیه گاز و نفت بخریم؟» 🔸 او به عنوان نمونه به همسایگان آلمان اشاره کرد که به دلیل نیاز مداوم به سوخت هسته‌ای، توانسته‌اند برای همکاری در بخش انرژی هسته‌ای، معافیت‌هایی دریافت کنند. 🔸 روسیه بارها تأکید کرده است که کشورهای غربی با کنار گذاشتن منابع انرژی ر</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106506.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106506.jpg" medium="image" />
+    </item>
     <item>
       <title>سقوط یک هلیکوپتر در ننپال جان</title>
       <link>https://sputnikiran.github.io/news/106504-سقوط-یک-هلیکوپتر-در-ننپال.html</link>
@@ -452,15 +461,6 @@
       <description>دسامبر 🔹هواداران حزب‌الله لبنان اعتراضات خود را ادامه دادند و جاده منتهی به فرودگاه بیروت را مسدود کردند. 🔹الکساندر پانکین، معاون وزیر امور خارجه روسیه: روسیه ایده ایجاد قالب «CISکشورهای مستقل مشترک‌المنافع + ایران» را بررسی می‌کند. 🔹وزارت دفاع روسیه: نیروهای مسلح روسیه به یک شرکت نظامی و بخش انرژی اوکراین حمله کردند. 🔹عراق در پی تهدیدهای گروه «کتائب حزب‌الله» علیه سفارت آمریکا، سطح امنیتی را افزایش داد. 🔹وزارت امور خارجه روسیه: روسیه به دنبال تبادل بین‌المللی تجربه در زمینه مدل‌های ملی هوش</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106447.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106447.jpg" medium="image" />
-    </item>
-    <item>
-      <title>اعتراضات ضد دولت آیزنکوت در تل‌آویو آغاز شد</title>
-      <link>https://sputnikiran.github.io/news/106446-اعتراضات-ضد-دولت-آیزنکوت.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106446-اعتراضات-ضد-دولت-آیزنکوت.html</guid>
-      <pubDate>Sat, 26 Dec 2026 19:17:00 GMT</pubDate>
-      <description>🔶رسانه‌های اسرائیلی گزارش دادند که اعتراضات شامگاه شنبه آغاز شد و پلیس نیروهای زیادی را به محل اعتراض اعزام کرد. 🔶بنیامین نتانیاهو، نخست‌وزیر سابق، از زمان کناره‌گیری از قدرت، حامیان خود را به طور مکرر به اعتراض علیه دولت گادی آیزنکوت، نخست‌وزیر فعلی، تشویق کرده است. آیزنکوت در 10 دسامبر جانشین نتانیاهو شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106446.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106446.jpg" medium="image" />
     </item>
   </channel>
 </rss>
