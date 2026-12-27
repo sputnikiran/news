@@ -5,7 +5,7 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 27 Dec 2026 12:48:36 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:18:47 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss8.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
@@ -13,10 +13,28 @@
       <link>https://sputnikiran.github.io/news/</link>
     </image>
     <item>
+      <title>نخست‌وزیر اسلواکی: درگیری در اوکراین تا زمانی که سیاستمداران از آن سود می‌برند، ادامه خواهد یافت</title>
+      <link>https://sputnikiran.github.io/news/106487-نخستوزیر-اسلواکی-درگیری-د.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106487-نخستوزیر-اسلواکی-درگیری-د.html</guid>
+      <pubDate>Sun, 27 Dec 2026 13:18:47 GMT</pubDate>
+      <description>🔸رابرت فیکو اظهار داشت که مناقشه تا زمانی که فرآیند تصمیم‌گیری تحت سلطه سیاستمداران و فعالان اقتصادی باشد که از آن کسب منافع و سود مالی می‌کنند، تداوم خواهد داشت. 🔸فیکو همچنین تأیید کرد که دولت او در طرح اتحادیه اروپا برای اعطای وام به اوکراین مشارکت نخواهد کرد. به گفته او، پرداخت چنین وجوهی «در واقع، هدیه‌ای بلاعوض به آن کشور محسوب می‌شوند.» 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106487.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106487.jpg" medium="image" />
+    </item>
+    <item>
+      <title>نجات یک سگ: آتش‌نشانان عملیات ویژه‌ای را در کریسمس در جنوب برزیل انجام دادند</title>
+      <link>https://sputnikiran.github.io/news/106486-نجات-یک-سگ-آتشنشانان-عملی.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106486-نجات-یک-سگ-آتشنشانان-عملی.html</guid>
+      <pubDate>Sun, 27 Dec 2026 10:18:47 GMT</pubDate>
+      <description>🐶در روز جمعه (25دسامبر)، آتش‌نشانان ایالت ریو گرانده دو سول، سگی را که در فضای باریکی بین دیوار یک خانه و حصار در شهر ارشین گیر افتاده بود، نجات دادند. 🐶با کمک آتش‌نشانان، این دوست چهارپای، هدیه ویژه‌ای در کریسمس (آزادی) دریافت کرد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106486.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106486.jpg" medium="image" />
+    </item>
+    <item>
       <title>داروسازی ایران با فناوری هسته ای</title>
       <link>https://sputnikiran.github.io/news/106485-داروسازی-ایران-با-فناوری.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106485-داروسازی-ایران-با-فناوری.html</guid>
-      <pubDate>Sun, 27 Dec 2026 12:48:36 GMT</pubDate>
+      <pubDate>Sun, 27 Dec 2026 07:18:47 GMT</pubDate>
       <description>🗣به گزارش خبرنگار اسپوتنیک در تهران، امروز با حضور محمد اسلامی، معاون رئیس‌جمهور و رئیس سازمان انرژی اتمی ایران از آخرین دستاوردهای پژوهشگاه علوم و فنون هسته‌ای همزمان با هفته پژوهش در نمایشگاه فن بازار رونمایی شد. 🗣سه دستاورد دارویی و کشاورزی سازامان انرژی اتمی، در نمایشگاه فن بازار رونمایی شد، دارویی برای درمان سرطان، پیش داروی تولید رادیو دارو و روشی نوین برای تولید برنج با آب کمتر که برای ایران با اقلیم خشک مهم است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106485.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106485.jpg" medium="image" />
@@ -25,7 +43,7 @@
       <title>بزرگترین چیدمان درخت کریسمس جهان در گوبیو، ایتالیا روشن شد</title>
       <link>https://sputnikiran.github.io/news/106484-بزرگترین-چیدمان-درخت-کریس.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106484-بزرگترین-چیدمان-درخت-کریس.html</guid>
-      <pubDate>Sun, 27 Dec 2026 09:48:36 GMT</pubDate>
+      <pubDate>Sun, 27 Dec 2026 04:18:47 GMT</pubDate>
       <description>🎄یک چیدمان نوری غول‌پیکر بار دیگر در دامنه‌های مونته اینجینو می‌درخشد. این اثر هنری 750 متر ارتفاع و 450 متر عرض در پایه دارد و با ستاره‌ای به مساحت تقریبی 1000 متر مربع تاج‌گذاری شده است. طرح کلی درخت با تقریباً 300 فانوس سبز ترسیم شده و فضای داخلی آن با 400 چراغ رنگارنگ پر شده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106484.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106484.jpg" medium="image" />
@@ -34,7 +52,7 @@
       <title>رسانه: آتش‌سوزی در ساعات اولیه صبح، عملیات نجات در مرکز ایالت ریودوژانیرو را به دنبال داشت</title>
       <link>https://sputnikiran.github.io/news/106482-رسانه-آتشسوزی-در-ساعات-او.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106482-رسانه-آتشسوزی-در-ساعات-او.html</guid>
-      <pubDate>Sun, 27 Dec 2026 06:48:36 GMT</pubDate>
+      <pubDate>Sun, 27 Dec 2026 01:18:47 GMT</pubDate>
       <description>🔸آتش‌نشانان، 22 نفر را در جریان آتش‌سوزی در یک ساختمان واقع در مرکز شهر ریودوژانیرو، در ساعات اولیه صبح روز یکشنبه (27 دسامبر نجات دادند. هفت نفر از ساکنان به بیمارستان منتقل شدند. 🔸تصاویری که در شبکه‌های اجتماعی منتشر شده است، لحظات نجات ساکنان را نشان می‌دهد. به گفته منابع اولیه، احتمالاً یک اتصال کوتاه در یک دستگاه تهویه مطبوع، باعث بروز این آتش‌سوزی شده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106482.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106482.jpg" medium="image" />
@@ -43,7 +61,7 @@
       <title>وزارت انرژی سوریه: پس از گلوله‌باران توپخانه‌ای اسرائیل به ایستگاه پمپاژ اسبه در استان قنیطره، چندین روستا در جنوب سوریه بدون برق ماندند</title>
       <link>https://sputnikiran.github.io/news/106480-وزارت-انرژی-سوریه-پس-از-گ.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106480-وزارت-انرژی-سوریه-پس-از-گ.html</guid>
-      <pubDate>Sun, 27 Dec 2026 03:48:36 GMT</pubDate>
+      <pubDate>Sat, 26 Dec 2026 22:18:47 GMT</pubDate>
       <description>🔸به گفته وزارت انرژی سوریه، این ایستگاه آسیب دیده و موقتاً از کار افتاده است. شبکه برق نیز آسیب دیده است. 🔸به دلیل آتشباری ارتش اسرائیل در مجاورت ایستگاه، تیم‌های تعمیراتی نتوانستند به آن برسند. 🔸پیش از این، ارتش اسرائیل از حمله هوایی به مردی که به سمت یک موضع نظامی در جنوب سوریه آتش گشوده بود، خبر داده بود. به گفته ارتش، پس از این حمله، نیروها به جستجوی منطقه برای یافتن تهدیدات احتمالی ادامه دادند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106480.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106480.jpg" medium="image" />
@@ -52,7 +70,7 @@
       <title>کریسمس به دنیای حیوانات آمد: لمورها و اورانگوتان‌ها در یک پارک زیستی در شیلی، هدایای غیرمنتظره‌ای دریافت کردند</title>
       <link>https://sputnikiran.github.io/news/106479-کریسمس-به-دنیای-حیوانات-آ.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106479-کریسمس-به-دنیای-حیوانات-آ.html</guid>
-      <pubDate>Sun, 27 Dec 2026 00:48:36 GMT</pubDate>
+      <pubDate>Sat, 26 Dec 2026 19:18:47 GMT</pubDate>
       <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106479.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106479.jpg" medium="image" />
@@ -61,28 +79,10 @@
       <title>محمد اسلامی به اسپوتنیک: آژانس اولاً باید مشخص بکند که طبق چه پروتکلی تأسیسات هسته‌ای که تحت نظارت آژانس حمله‌ی نظامی شده، بایست بازرسی انجام بدهد</title>
       <link>https://sputnikiran.github.io/news/106478-محمد-اسلامی-به-اسپوتنیک-آ.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106478-محمد-اسلامی-به-اسپوتنیک-آ.html</guid>
-      <pubDate>Sat, 26 Dec 2026 21:48:36 GMT</pubDate>
+      <pubDate>Sat, 26 Dec 2026 16:18:47 GMT</pubDate>
       <description>🗣محمد اسلامی، رییس سازمان انرژی اتمی ایران به سوال اختصاصی خبرنگار اسپوتنیک در تهران اظهار داشت:آن چیزی که الان برای ما این را ممکن کرده قانون مجلس است. قانون مجلس را نمی‌شود اجرا کرد مادامی که امنیت سایت‌های هسته‌ای تضمین نشود و اطلاعات صنعت هسته‌ای ایران محافظت نشود. 🗣وی در ادامه افزود: بازرسی از سایت‌های هسته‌ای در این وضعیت موقت و جدی باشد. این قانون است. مجلس ما هم قائم‌به این قانون هست. هیچ‌کدام از این دو آیتم هم شرایط فراهم نشده است. هم آژانس محکوم نکرده، هم پروتکلی برای بازرسی از سایت‌</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106478.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106478.jpg" medium="image" />
-    </item>
-    <item>
-      <title>پوتین: امیدوارم صلح در اوکراین محقق شود، و هر چه زودتر، بهتر</title>
-      <link>https://sputnikiran.github.io/news/106477-پوتین-امیدوارم-صلح-در-اوک.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106477-پوتین-امیدوارم-صلح-در-اوک.html</guid>
-      <pubDate>Sat, 26 Dec 2026 18:48:36 GMT</pubDate>
-      <description>ولادیمیر پوتین، رئیس جمهور روسیه، در مصاحبه‌ای با رسانه‌های روسی گفت: «با این وجود، سال نو را به همه تبریک می‌گوییم و برای آنها صلح و رفاه آرزو می‌کنیم. امیدوارم صلح در اوکراین نیز محقق شود، و هر چه زودتر، بهتر.» سایر اظهارات رئیس جمهور روسیه: 💬پوتین آمادگی روسیه را برای از سرگیری روابط با اروپا در هر زمان که بخواهد اعلام کرد. 💬او همچنین گفت که روابط او با ترامپ &amp;quot;یک نوع هماهنگی&amp;quot; دارد و خاطرنشان کرد که به رهبر آمریکایی اعتماد دارد. 💬او ابراز امیدواری کرد که همکاری با ترامپ و ایالات م</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106477.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106477.jpg" medium="image" />
-    </item>
-    <item>
-      <title>جنبش دانشجویی صربستان با آغاز انتخابات ریاست جمهوری، چشم به تصاحب کامل سیاسی دارد</title>
-      <link>https://sputnikiran.github.io/news/106476-جنبش-دانشجویی-صربستان-با.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106476-جنبش-دانشجویی-صربستان-با.html</guid>
-      <pubDate>Sat, 26 Dec 2026 15:48:36 GMT</pubDate>
-      <description>🔸صربستان پس از پیروزی جنبش دانشجویی در انتخابات پارلمانی اکتبر، انتخابات زودهنگام ریاست جمهوری برگزار می‌کند. سه نامزد برای ریاست جمهوری رقابت می‌کنند: 🔸رادومیر سایچیچ - استاد شیمی دانشگاه بلگراد و نامزد مورد حمایت فهرست دانشجویی. او پیشتاز آشکار است و نظرسنجی ماه دسامبر، حمایت از او را تقریباً 77 درصد نشان می‌دهد. 🔸بوگولیوب کاریچ - تاجر میلیونر و رهبر جنبش «قدرت صربستان» 🔸ایویتسا داچیچ - وزیر کشور، نخست وزیر سابق و رئیس حزب سوسیالیست صربستان 🔸حزب مترقی ووچیچ پس از کناره‌گیری زودهنگام او از</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106476.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106476.jpg" medium="image" />
     </item>
   </channel>
 </rss>
