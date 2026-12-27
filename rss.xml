@@ -5,13 +5,31 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 27 Dec 2026 13:18:47 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:48:38 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>رسانه: کشتی دوزیست آمریکایی «هرشل “وودی” ویلیامز» که حامل بالگردهای «بلک هاوک» است، به سواحل کوبا رسیده است</title>
+      <link>https://sputnikiran.github.io/news/106490-رسانه-کشتی-دوزیست-آمریکای.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106490-رسانه-کشتی-دوزیست-آمریکای.html</guid>
+      <pubDate>Sun, 27 Dec 2026 13:47:00 GMT</pubDate>
+      <description>🔸هم‌زمان، نیروی هوایی ایالات متحده آمریکا در حال اعزام هواپیماهای سوخت‌رسان به یک پایگاه نظامی در فلوریدا است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106490.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106490.jpg" medium="image" />
+    </item>
+    <item>
+      <title>شهر «تکنس» در لیبی، در پی بارش‌های سیل‌آسا، دچار سیلاب‌هایی به رنگ قهوه‌ای مایل به قرمز شد</title>
+      <link>https://sputnikiran.github.io/news/106488-شهر-تکنس-در-لیبی،-در-پی-ب.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106488-شهر-تکنس-در-لیبی،-در-پی-ب.html</guid>
+      <pubDate>Sun, 27 Dec 2026 13:47:00 GMT</pubDate>
+      <description>🔸این سیلاب‌ها خیابان‌ها و محله‌های مسکونی را فرا گرفتند و فرسایش خاکِ سرخ‌رنگ، رنگی غیرمعمول به آب و‌سیلال بخشید. این صحنه‌ها، سیل ویرانگر سال 2023 در شهر «درنه» را برای مردم لیبی تداعی کرد؛ هرچند ابعاد فاجعه کنونی به‌مراتب کوچک‌تر است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106488.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106488.jpg" medium="image" />
+    </item>
     <item>
       <title>نخست‌وزیر اسلواکی: درگیری در اوکراین تا زمانی که سیاستمداران از آن سود می‌برند، ادامه خواهد یافت</title>
       <link>https://sputnikiran.github.io/news/106487-نخستوزیر-اسلواکی-درگیری-د.html</link>
@@ -439,24 +457,6 @@
       <description>نفر در تله‌سیژِ یک تفرجگاه در ترکیه گرفتار شدند 🔸تیم‌های امداد و نجات در تلاشند تا این افراد را از تله‌سیژ پایین بیاورند. مصطفی چیفتچی، از مقامات وزارت کشور ترکیه، در شبکه اجتماعی «ایکس» نوشت: «تاکنون 48 نفر نجات یافته‌اند و تحت معاینات پزشکی قرار دارند.» 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106427.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106427.jpg" medium="image" />
-    </item>
-    <item>
-      <title>معاون وزیر خارجه روسیه: اروپا در حال تضعیف تلاش‌های آمریکا برای پیشبرد روند صلح اوکراین است</title>
-      <link>https://sputnikiran.github.io/news/106426-معاون-وزیر-خارجه-روسیه-ار.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106426-معاون-وزیر-خارجه-روسیه-ار.html</guid>
-      <pubDate>Sat, 26 Dec 2026 12:47:00 GMT</pubDate>
-      <description>🔸 سرگئی ریابکوف، معاون وزیر امور خارجه روسیه، در گفتگو با رسانه‌ها گفت: «اروپایی‌ها عامدانه تلاش می‌کنند تا روند مذاکرات را از مسیر خود منحرف کرده و گفتگوها را طولانی کنند. واقعاً هیچ توضیح منطقی دیگری برای این رفتار وجود ندارد. در عین حال، ما در حال توسعه روابط خود با ایالات متحده آمریکا تا حد امکان هستیم.» 🔸وی افزود که ایالات متحده آمریکا در تلاش است تا دستور کاری سازنده تدوین کند، اما توافق‌های حاصل‌شده در «انکوریج» تحت تأثیر اروپا، دستخوش تغییرات قابل‌توجهی شده‌اند. 🛰 Sputnik Iran | Rubik</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106426.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106426.jpg" medium="image" />
-    </item>
-    <item>
-      <title>جوانان فلسطینی در جشن‌ کریسمس با لباس بابانوئل در خرابه‌ها نوار غزه حرکات آکروباتیک انجام می‌دهند</title>
-      <link>https://sputnikiran.github.io/news/106425-جوانان-فلسطینی-در-جشن-کری.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106425-جوانان-فلسطینی-در-جشن-کری.html</guid>
-      <pubDate>Sat, 26 Dec 2026 12:47:00 GMT</pubDate>
-      <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106425.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106425.jpg" medium="image" />
     </item>
   </channel>
 </rss>
