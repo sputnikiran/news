@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 28 Dec 2026 19:18:28 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 19:48:45 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>سفير كوبا در ايران: کوبا هیچ‌گونه همکاری در صنایع نظامی با ایران ندارد</title>
+      <link>https://sputnikiran.github.io/news/106572-سفير-كوبا-در-ايران-کوبا-ه.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106572-سفير-كوبا-در-ايران-کوبا-ه.html</guid>
+      <pubDate>Mon, 28 Dec 2026 19:47:00 GMT</pubDate>
+      <description>▫️خورخه فرناندو لفبره نیکلاس، سفیر کوبا در ایران به اسپوتنيک گفت كه هيچ گونه تجهیزات نظامی‌ توسط کوبا با همکاری ایران ساخته نمی‌شود، اين یک دروغ محض است. 🛰 Sputnik Iran | Rubika…</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106572.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106572.jpg" medium="image" />
+    </item>
     <item>
       <title>رویدادهای مهم خبری جهان تا شامگاه</title>
       <link>https://sputnikiran.github.io/news/106571-رویدادهای-مهم-خبری-جهان-ت.html</link>
@@ -444,15 +453,6 @@
       <description>🛰وزارت امور خارجه روسیه اعلام کرد که ناتو دفعات برگزاری رزمایش‌های نظامی خود در عرض‌های جغرافیایی شمالی را افزایش داده و در حال تمرین عملیات‌های تهاجمی است که مشخصاً روسیه را هدف قرار می‌دهند. 🛰ولادیسلاو ماسلنیکوف، مدیر دپارتمان همکاری‌های اروپایی در وزارت امور خارجه روسیه، به خبرگزاری اسپوتنیک گفت: «این آموزش‌ها نه تنها شامل سناریوهای دفاعی، بلکه شامل تمرین سناریوهای تهاجمی نیز می‌شود که عمدتاً در چارچوب ضد روسی طراحی شده‌اند.» 🛰در همین حال، ناتو با استناد به احتمال وجود تهدید نظامی از سوی ر</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106520.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106520.jpg" medium="image" />
-    </item>
-    <item>
-      <title>مقامات لبنانی وقوع حملات هوایی یا تلفات در حومه بیروت را تکذیب کردند</title>
-      <link>https://sputnikiran.github.io/news/106519-مقامات-لبنانی-وقوع-حملات.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106519-مقامات-لبنانی-وقوع-حملات.html</guid>
-      <pubDate>Mon, 28 Dec 2026 05:18:00 GMT</pubDate>
-      <description>🔸ابراهیم الموسوی، نماینده پارلمان، به ساکنان اطمینان داد که این حادثه ناشی از یک واکنش شیمیایی در داخل یک کارخانه کفش‌سازی بوده است. 🔸بر اساس گزارش‌های محلی، آتش‌سوزی حدود 10 دقیقه پیش از وقوع انفجارها آغاز شده و هیچ‌گونه جراحت یا تلفاتی گزارش نشده است. 🔸این اظهارات در حالی بیان می‌شود که منابع نظامی به نقل از رسانه‌های اسرائیلی نیز انجام هرگونه حمله به بیروت در طول شب گذشته را تکذیب کرده‌اند. 🔸پیش‌تر، برخی رسانه‌ها گزارش داده بودند که اسرائیل سه حمله به حومه جنوبی بیروت انجام داده است. 🛰 S</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106519.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106519.jpg" medium="image" />
     </item>
   </channel>
 </rss>
