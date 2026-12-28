@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:18:38 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:48:51 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>سرگئی چمزوف، مدیرعامل شرکت دولتی روس‌تک: سفارشات این شرکت افزایش قابل توجهی داشته است</title>
+      <link>https://sputnikiran.github.io/news/106521-سرگئی-چمزوف،-مدیرعامل-شرک.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106521-سرگئی-چمزوف،-مدیرعامل-شرک.html</guid>
+      <pubDate>Mon, 28 Dec 2026 05:47:00 GMT</pubDate>
+      <description>🛰وی اعلام کرد که ارزش سفارشات شرکت روسوبورون‌اکسپورت از 65 میلیارد دلار فراتر رفته است که شامل بیش از 800 قرارداد در حال اجراست. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106521.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106521.jpg" medium="image" />
+    </item>
     <item>
       <title>مسکو: رزمایش‌های ناتو در قطب شمال اکنون شامل تمرین سناریوهای تهاجمی علیه روسیه است</title>
       <link>https://sputnikiran.github.io/news/106520-مسکو-رزمایشهای-ناتو-در-قط.html</link>
@@ -452,15 +461,6 @@
       <description>پهپاد اوکراینی بر فراز خاک روسیه ▫️وزارت دفاع روسیه اعلام کرد که سامانه های پدافند هوایی این کشور طی شب گذشته 153 پهپاد اوکراینی را بر فراز مناطق مختلف روسیه سرنگون کرده‌اند. ▫️اسپوتنیک تاریخچهٔ درگیری اوکراین را در اینجا برای شما گردآوری کرده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106462.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106462.jpg" medium="image" />
-    </item>
-    <item>
-      <title>در اکوادور، به دلیل باران‌های ناشی از پدیده ال نینو، متاسفانه</title>
-      <link>https://sputnikiran.github.io/news/106459-در-اکوادور،-به-دلیل-باران.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106459-در-اکوادور،-به-دلیل-باران.html</guid>
-      <pubDate>Sun, 27 Dec 2026 05:47:00 GMT</pubDate>
-      <description>نفر جان خود را از دست داده‌اند 💦علاوه بر این، تا کنون 90 نفر مجروح شده‌اند و همچنین 3 نفر مفقود شده‌اند، این در حالی است که باران‌های شدید باعث آسیب به اکوادور به دلیل این پدیده جوی شده است. تعداد افرادی که تحت تاثیر قرار گرفته‌اند، بیش از 186000 نفر است. 💦این باران‌ها همچنین باعث تخریب یک پل در شمال کشور شده است، که در نتیجه، ارتباط حداقل با 17 منطقه قطع شد. 💦بر اساس آخرین گزارش سازمان ملی مدیریت بحران اکوادور، تا کنون 3582 مورد از حوادث نامطلوب به دلیل باران‌ها ثبت شده است که 24 استان را تح</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106459.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106459.jpg" medium="image" />
     </item>
   </channel>
 </rss>
