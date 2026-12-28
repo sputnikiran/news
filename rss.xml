@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 28 Dec 2026 17:18:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 17:48:34 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>حوثی‌ها یک فرمانده کلیدی دولت یمن را کشتند</title>
+      <link>https://sputnikiran.github.io/news/106567-حوثیها-یک-فرمانده-کلیدی-د.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106567-حوثیها-یک-فرمانده-کلیدی-د.html</guid>
+      <pubDate>Mon, 28 Dec 2026 17:47:00 GMT</pubDate>
+      <description>▫️دولت ریاست جمهوری یمن از مرگ سرلشکر حمدی شکری، فرمانده منطقه چهارم نظامی و تیپ دوم امالیک، که رهبری عملیات لغو محاصره تعز را بر عهده داشت، خبر داد. ▫️شکری الصبیحی بر اثر جراحات ناشی از حمله موشکی ضد تانک حوثی‌ها در جریان عملیات نظامی درگذشت. ▫️این رهبر نظامی در سال 1977 در روستای الغول در استان لحج متولد شد. او پس از تأسیس نیروهای مقاومت جنوب در سال 2015 به شهرت رسید. ▫️شکری پیش از این از چندین سوء قصد، از جمله حمله موشکی ضد تانک در سال 2018 و حمله با بمب خودرو در ژانویه امسال، جان سالم به در </description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106567.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106567.jpg" medium="image" />
+    </item>
     <item>
       <title>گفتگوی پوتین و‌ رییس جمهور فنلاند درباره حادثه نقض حریم هوایی این کشور</title>
       <link>https://sputnikiran.github.io/news/106566-گفتگوی-پوتین-و-رییس-جمهور.html</link>
@@ -444,15 +453,6 @@
       <description>🔸 در حالی که شیخ حسینه، نخست وزیر برکنار شده، آماده بازگشت از تبعید در هند در 28 دسامبر می‌شود، خشونت‌ها در سراسر بنگلادش آغاز شده است. 🔸 در پی تیراندازی و پرتاب بمب‌های دست‌ساز توسط فعالان ناشناس به سمت پلیس در جاشور، نزدیک مرز بناپول، یک افسر پلیس کشته و حداقل 5 نفر دیگر زخمی شدند. 🔸 پلیس صدها نفر را در عملیات‌های جداگانه بازداشت کرده است، در حالی که معترضان رقیب خودروها را به آتش کشیده و علیه بازگشت او شعار داده‌اند. 🔸 حسینه در سال 2024 در یک قیام دانشجویی برکنار شد و به دلیل صدور دستور س</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106509.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106509.jpg" medium="image" />
-    </item>
-    <item>
-      <title>وزیر دفاع بلژیک: جنگنده‌های اف-</title>
-      <link>https://sputnikiran.github.io/news/106508-وزیر-دفاع-بلژیک-جنگندههای.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106508-وزیر-دفاع-بلژیک-جنگندههای.html</guid>
-      <pubDate>Sun, 27 Dec 2026 20:47:00 GMT</pubDate>
-      <description>اوکراین هنگام رهگیری پهپادهای روسی، مکرراً دچار نقص فنی می‌شوند 🔸تئو فرانکن اظهار داشت که به دلیل کمبود موشک، خلبانان اوکراینی ناچارند از توپ‌های نصب‌شده روی جنگنده‌ها استفاده کنند؛ و برخورد با بقایای پهپادهای سرنگون‌شده، موجب آسیب دیدن موتور این جنگنده‌ها می‌شود. 🔸کمبود جهانی قطعات یدکی نیز تعمیر این هواپیماها را دشوارتر کرده است. فرانکن پیشنهاد داده است که کشورهای اروپایی عضو ناتو، موتورهایی را از ایالات متحده آمریکا را خریداری کنند؛ به‌ویژه موتورهایی که از جنگنده‌های از رده خارج‌شده برداشته</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106508.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106508.jpg" medium="image" />
     </item>
   </channel>
 </rss>

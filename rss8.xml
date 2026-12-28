@@ -5,7 +5,7 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 28 Dec 2026 17:18:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 17:48:34 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss8.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
@@ -13,17 +13,26 @@
       <link>https://sputnikiran.github.io/news/</link>
     </image>
     <item>
+      <title>حوثی‌ها یک فرمانده کلیدی دولت یمن را کشتند</title>
+      <link>https://sputnikiran.github.io/news/106567-حوثیها-یک-فرمانده-کلیدی-د.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106567-حوثیها-یک-فرمانده-کلیدی-د.html</guid>
+      <pubDate>Mon, 28 Dec 2026 17:48:34 GMT</pubDate>
+      <description>▫️دولت ریاست جمهوری یمن از مرگ سرلشکر حمدی شکری، فرمانده منطقه چهارم نظامی و تیپ دوم امالیک، که رهبری عملیات لغو محاصره تعز را بر عهده داشت، خبر داد. ▫️شکری الصبیحی بر اثر جراحات ناشی از حمله موشکی ضد تانک حوثی‌ها در جریان عملیات نظامی درگذشت. ▫️این رهبر نظامی در سال 1977 در روستای الغول در استان لحج متولد شد. او پس از تأسیس نیروهای مقاومت جنوب در سال 2015 به شهرت رسید. ▫️شکری پیش از این از چندین سوء قصد، از جمله حمله موشکی ضد تانک در سال 2018 و حمله با بمب خودرو در ژانویه امسال، جان سالم به در </description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106567.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106567.jpg" medium="image" />
+    </item>
+    <item>
       <title>گفتگوی پوتین و‌ رییس جمهور فنلاند درباره حادثه نقض حریم هوایی این کشور</title>
       <link>https://sputnikiran.github.io/news/106566-گفتگوی-پوتین-و-رییس-جمهور.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106566-گفتگوی-پوتین-و-رییس-جمهور.html</guid>
-      <pubDate>Mon, 28 Dec 2026 17:18:35 GMT</pubDate>
+      <pubDate>Mon, 28 Dec 2026 14:48:34 GMT</pubDate>
       <description>▫️این حادثه غیرعمدی بود؛ رئیس جمهور روسیه تأکید کرد که نقص فنی باعث انحراف موشک کروز از مسیر مورد نظر و اثابت به خاک فنلاند شده است. ▫️روسیه در مورد این حادثه تحقیق خواهد کرد. ▫️روسیه تمام تلاش خود را خواهد کرد تا اطمینان حاصل کند که حوادث مشابه سقوط موشک در فنلاند تکرار نشود. ▫️پوتین تأیید کرد که این حادثه مربوط به یک موشک کروز Kh-101 بوده است. ▫️ادعای ورشو مبنی بر اینکه یک پهپاد روسی حریم هوایی لهستان را نقض کرده است، نادرست است. ▫️پهپاد Geran-5 که در 26 دسامبر پرتاب شد، نمی‌توانست وارد خاک له</description>
     </item>
     <item>
       <title>حمله به کوبا برای فرار از شکست ایران</title>
       <link>https://sputnikiran.github.io/news/106565-حمله-به-کوبا-برای-فرار-از.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106565-حمله-به-کوبا-برای-فرار-از.html</guid>
-      <pubDate>Mon, 28 Dec 2026 14:18:35 GMT</pubDate>
+      <pubDate>Mon, 28 Dec 2026 11:48:34 GMT</pubDate>
       <description>عماد آبشناس کارشناس مسائل بین المللی برای اسپوتنیک‌: ▫️حمله آمریکا بر علیه کوبا بیشتر به خاطر آن است که دولت آمریکا به دنبال فرار از شکست جنگ با ایران است و می خواهد قبل از اینکه کنگره جدید سر کار بیاید دست آوردی برای خرج کردن داخل آمریکا داشته باشد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106565.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106565.jpg" medium="image" />
@@ -32,7 +41,7 @@
       <title>اعلام همبستگی عراقچی با دولت و ملت کوبا پس از حمله امریکا</title>
       <link>https://sputnikiran.github.io/news/106564-اعلام-همبستگی-عراقچی-با-د.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106564-اعلام-همبستگی-عراقچی-با-د.html</guid>
-      <pubDate>Mon, 28 Dec 2026 11:18:35 GMT</pubDate>
+      <pubDate>Mon, 28 Dec 2026 08:48:34 GMT</pubDate>
       <description>عباس عراقچی، وزیر خارجه ایران در شبکه ایکس: ▫️حمایت و همبستگی قاطع جمهوری اسلامی ایران را با دولت و ملت کوبا در برابر تجاوز نظامی ایالات متحده آمریکا اعلام می‌کنیم. استقلال، عزت و اراده ملت کوبا شایسته احترام بین المللی است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106564.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106564.jpg" medium="image" />
@@ -41,7 +50,7 @@
       <title>ترامپ مدعی کنترل کامل ایالات متحده آمریکا بر تنگه هرمز است</title>
       <link>https://sputnikiran.github.io/news/106563-ترامپ-مدعی-کنترل-کامل-ایا.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106563-ترامپ-مدعی-کنترل-کامل-ایا.html</guid>
-      <pubDate>Mon, 28 Dec 2026 08:18:35 GMT</pubDate>
+      <pubDate>Mon, 28 Dec 2026 05:48:34 GMT</pubDate>
       <description>🔸 رئیس‌جمهور آمریکا در خصوص ایران گفت: حجم محموله‌های نفتی عبوری از تنگه هرمز اکنون از سطوح پیش از جنگ فراتر رفته است؛ 🔸 ایران به سایه‌ای از گذشته خود تبدیل شده است؛ 🔸 واشنگتن چندین ماه است که هیچ‌گونه عملیات رزمی علیه ایران انجام نداده است؛ 🔸 تهران خواهان مذاکره با واشنگتن است، اما بارها به وعده‌های خود عمل نکرده است؛ 🔸 اگر رهبری ایران حاضر به دادن امتیاز نشود، ایالات متحده آمریکل می‌تواند به سرعت به این رویارویی پایان دهد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106563.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106563.jpg" medium="image" />
@@ -50,7 +59,7 @@
       <title>دبیرکل سازمان ملل حمله ایالات متحده آمریکا به کوبا را محکوم کرد؛ اقدامی که به گفته‌ی گوترش، ناقض حقوق بین‌الملل است</title>
       <link>https://sputnikiran.github.io/news/106562-دبیرکل-سازمان-ملل-حمله-ای.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106562-دبیرکل-سازمان-ملل-حمله-ای.html</guid>
-      <pubDate>Mon, 28 Dec 2026 05:18:35 GMT</pubDate>
+      <pubDate>Mon, 28 Dec 2026 02:48:34 GMT</pubDate>
       <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106562.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106562.jpg" medium="image" />
@@ -59,7 +68,7 @@
       <title>ترامپ از موفقیت کامل عملیات نظامی ایالات متحده آمریکا علیه کوبا خبر داد</title>
       <link>https://sputnikiran.github.io/news/106561-ترامپ-از-موفقیت-کامل-عملی.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106561-ترامپ-از-موفقیت-کامل-عملی.html</guid>
-      <pubDate>Mon, 28 Dec 2026 02:18:35 GMT</pubDate>
+      <pubDate>Sun, 27 Dec 2026 23:48:34 GMT</pubDate>
       <description>🔸به گفته رئیس‌جمهور آمریکا، هدف از این حملات، نابودی پهپادهای رزمی و موشک‌ها بوده است. 🔸ترامپ می‌گوید کوبا سلاح بسیار پیشرفته و تسلیحات دیگری در اختیار داشته است که گفته می‌شود خاک ایالات متحده و مسیرهای کشتیرانی این کشور را تهدید می‌کردند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106561.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106561.jpg" medium="image" />
@@ -68,19 +77,10 @@
       <title>دانشمندان: اگر میدان‌های مغناطیسی خورشید را با استفاده از فیلترها مشاهده کنید، شکلی شبیه به یک دانه برف پیدا می‌کنید</title>
       <link>https://sputnikiran.github.io/news/106560-دانشمندان-اگر-میدانهای-مغ.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106560-دانشمندان-اگر-میدانهای-مغ.html</guid>
-      <pubDate>Sun, 27 Dec 2026 23:18:35 GMT</pubDate>
+      <pubDate>Sun, 27 Dec 2026 20:48:34 GMT</pubDate>
       <description>🔸این ویدیو توسط کارکنان «آزمایشگاه اخترشناسی خورشیدی» در «موسسه تحقیقات فضایی» وابسته به آکادمی علوم روسیه منتشر شده است. 🔸این «پرتوها» در واقع خطوط میدان مغناطیسی خورشید هستند که جریان‌های پلاسما در امتداد آن‌ها، صدها میلیون کیلومتر را طی می‌کنند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106560.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106560.jpg" medium="image" />
-    </item>
-    <item>
-      <title>پوتین نسبت به پیروزی روسیه ابراز اطمینان کرد</title>
-      <link>https://sputnikiran.github.io/news/106559-پوتین-نسبت-به-پیروزی-روسی.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106559-پوتین-نسبت-به-پیروزی-روسی.html</guid>
-      <pubDate>Sun, 27 Dec 2026 20:18:35 GMT</pubDate>
-      <description>🔸ولادیمیر پوتین ارزیابی‌های واقع‌بینانه و اجرای برنامه‌ها — که با منابع لازم پشتیبانی می‌شوند — را «مسیر حقیقی به سوی پیروزی» دانست. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106559.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106559.jpg" medium="image" />
     </item>
   </channel>
 </rss>
