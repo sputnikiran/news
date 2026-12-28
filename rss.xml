@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 28 Dec 2026 18:48:30 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 19:18:28 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>رویدادهای مهم خبری جهان تا شامگاه</title>
+      <link>https://sputnikiran.github.io/news/106571-رویدادهای-مهم-خبری-جهان-ت.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106571-رویدادهای-مهم-خبری-جهان-ت.html</guid>
+      <pubDate>Mon, 28 Dec 2026 19:17:00 GMT</pubDate>
+      <description>دسامبر ▫️ایالات متحده به کوبا حمله کرد و کوبا قطع روابط دیپلماتیک با ایالات متحده را اعلام کرد. ▫️رئیس جمهور کوبا اعلام کرد که ارتش کوبا در آماده‌باش کامل است؛ این کشور به هرگونه تجاوزی پاسخ خواهد داد. ▫️روسیه و چین در واکنش به حمله آمریکا به کوبا، درخواست تشکیل جلسه اضطراری شورای امنیت سازمان ملل را کردند. ▫️وزارت امور خارجه ايران تجاوز نظامی آمریکا عليه كوبا را نقض فاحش اصول و اهداف بنیادین منشور ملل متحد نامید. ▫️پوتین آخرین جلسه خود را با اعضای دائم شورای امنیت روسیه در سال گذشته برگزار کرد.</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106571.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106571.jpg" medium="image" />
+    </item>
     <item>
       <title>پاسخ سخنگوی وزارت خارجه ایران به پرسش اسپوتنیک درباره سفر‌ همتی به روسیه</title>
       <link>https://sputnikiran.github.io/news/106570-پاسخ-سخنگوی-وزارت-خارجه-ا.html</link>
@@ -444,15 +453,6 @@
       <description>🔸ابراهیم الموسوی، نماینده پارلمان، به ساکنان اطمینان داد که این حادثه ناشی از یک واکنش شیمیایی در داخل یک کارخانه کفش‌سازی بوده است. 🔸بر اساس گزارش‌های محلی، آتش‌سوزی حدود 10 دقیقه پیش از وقوع انفجارها آغاز شده و هیچ‌گونه جراحت یا تلفاتی گزارش نشده است. 🔸این اظهارات در حالی بیان می‌شود که منابع نظامی به نقل از رسانه‌های اسرائیلی نیز انجام هرگونه حمله به بیروت در طول شب گذشته را تکذیب کرده‌اند. 🔸پیش‌تر، برخی رسانه‌ها گزارش داده بودند که اسرائیل سه حمله به حومه جنوبی بیروت انجام داده است. 🛰 S</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106519.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106519.jpg" medium="image" />
-    </item>
-    <item>
-      <title>لاوروف: حملات تلافی‌جویانه علیه مجتمع نظامی-صنعتی اوکراین مؤثر است</title>
-      <link>https://sputnikiran.github.io/news/106518-لاوروف-حملات-تلافیجویانه.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106518-لاوروف-حملات-تلافیجویانه.html</guid>
-      <pubDate>Mon, 28 Dec 2026 05:18:00 GMT</pubDate>
-      <description>🛰سایر اظهارات وزیر امور خارجه روسیه در مصاحبه با رسانه‌های روسی: 💬دست‌اندرکاران غربی رژیم کی‌یف تمام تلاش خود را برای ایجاد اختلال در مذاکرات انجام می‌دهند. 💬رژیم کی‌یف و حامیان آن باید واقعیت‌های نظامی، ارضی و سیاسی را بپذیرند. 💬پوتین به دنبال ایجاد صلح پایدار و دائمی در اوکراین است. 💬مذاکرات در مورد حل و فصل اوکراین یکی از راه‌های دستیابی به اهداف عملیات ویژه نظامی است. 💬منشور تنوع و چندقطبی بودن اوراسیا در قرن بیست و یکم، اصول اساسی معماری امنیتی اوراسیا را تعیین خواهد کرد. 🛰 Sputnik I</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106518.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106518.jpg" medium="image" />
     </item>
   </channel>
 </rss>
