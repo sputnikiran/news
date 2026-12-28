@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 28 Dec 2026 14:49:28 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:18:42 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>دانشمندان: اگر میدان‌های مغناطیسی خورشید را با استفاده از فیلترها مشاهده کنید، شکلی شبیه به یک دانه برف پیدا می‌کنید</title>
+      <link>https://sputnikiran.github.io/news/106560-دانشمندان-اگر-میدانهای-مغ.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106560-دانشمندان-اگر-میدانهای-مغ.html</guid>
+      <pubDate>Mon, 28 Dec 2026 15:17:00 GMT</pubDate>
+      <description>🔸این ویدیو توسط کارکنان «آزمایشگاه اخترشناسی خورشیدی» در «موسسه تحقیقات فضایی» وابسته به آکادمی علوم روسیه منتشر شده است. 🔸این «پرتوها» در واقع خطوط میدان مغناطیسی خورشید هستند که جریان‌های پلاسما در امتداد آن‌ها، صدها میلیون کیلومتر را طی می‌کنند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106560.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106560.jpg" medium="image" />
+    </item>
     <item>
       <title>پوتین نسبت به پیروزی روسیه ابراز اطمینان کرد</title>
       <link>https://sputnikiran.github.io/news/106559-پوتین-نسبت-به-پیروزی-روسی.html</link>
@@ -446,15 +455,6 @@
       <description>🔸با پایان یافتن آتش‌بس، هویتزرهای خودکششی روسیه مواضع و پرسنل دشمن را در منطقه زاپوروژیه در هم کوبیدند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106501.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106501.jpg" medium="image" />
-    </item>
-    <item>
-      <title>فاش شدن دروغ های سنتکام</title>
-      <link>https://sputnikiran.github.io/news/106500-فاش-شدن-دروغ-های-سنتکام.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106500-فاش-شدن-دروغ-های-سنتکام.html</guid>
-      <pubDate>Sun, 27 Dec 2026 18:17:00 GMT</pubDate>
-      <description>🔸دکتر عماد آبشناس در سخنانی تصریح کرد که رسانه های آمریکایی از اینکه سنتکام برای پوشش ناکامی های خود فیلم و تصاویر آرشیوی قدیمی در اختیار مقامات و رسانه ها قرار داده صحبت می کنند. با توجه با اینکه وزیر جنگ آمریکا در نوبت اول استیضاح کنگره جدید قرار دارد به نظر می رسد با انتشار این اخبار و همچنین استعفای صدها نظامی و افسر آمریکایی به خاطر جنگ با ایران با چالش ای جدی مواجه باشد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106500.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106500.jpg" medium="image" />
     </item>
   </channel>
 </rss>
