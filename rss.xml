@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 28 Dec 2026 19:48:45 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:18:52 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>روسیه و چین خواستار برگزاری نشست اضطراری شورای امنیت سازمان ملل در پی حمله آمریکا به کوبا شدند</title>
+      <link>https://sputnikiran.github.io/news/106573-روسیه-و-چین-خواستار-برگزا.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106573-روسیه-و-چین-خواستار-برگزا.html</guid>
+      <pubDate>Mon, 28 Dec 2026 20:17:00 GMT</pubDate>
+      <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106573.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106573.jpg" medium="image" />
+    </item>
     <item>
       <title>سفير كوبا در ايران: کوبا هیچ‌گونه همکاری در صنایع نظامی با ایران ندارد</title>
       <link>https://sputnikiran.github.io/news/106572-سفير-كوبا-در-ايران-کوبا-ه.html</link>
@@ -444,15 +453,6 @@
       <description>🛰وی اعلام کرد که ارزش سفارشات شرکت روسوبورون‌اکسپورت از 65 میلیارد دلار فراتر رفته است که شامل بیش از 800 قرارداد در حال اجراست. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106521.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106521.jpg" medium="image" />
-    </item>
-    <item>
-      <title>مسکو: رزمایش‌های ناتو در قطب شمال اکنون شامل تمرین سناریوهای تهاجمی علیه روسیه است</title>
-      <link>https://sputnikiran.github.io/news/106520-مسکو-رزمایشهای-ناتو-در-قط.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106520-مسکو-رزمایشهای-ناتو-در-قط.html</guid>
-      <pubDate>Mon, 28 Dec 2026 05:18:00 GMT</pubDate>
-      <description>🛰وزارت امور خارجه روسیه اعلام کرد که ناتو دفعات برگزاری رزمایش‌های نظامی خود در عرض‌های جغرافیایی شمالی را افزایش داده و در حال تمرین عملیات‌های تهاجمی است که مشخصاً روسیه را هدف قرار می‌دهند. 🛰ولادیسلاو ماسلنیکوف، مدیر دپارتمان همکاری‌های اروپایی در وزارت امور خارجه روسیه، به خبرگزاری اسپوتنیک گفت: «این آموزش‌ها نه تنها شامل سناریوهای دفاعی، بلکه شامل تمرین سناریوهای تهاجمی نیز می‌شود که عمدتاً در چارچوب ضد روسی طراحی شده‌اند.» 🛰در همین حال، ناتو با استناد به احتمال وجود تهدید نظامی از سوی ر</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106520.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106520.jpg" medium="image" />
     </item>
   </channel>
 </rss>
