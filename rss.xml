@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 28 Dec 2026 12:48:45 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:18:30 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>شتر بابانوئلی در نزدیکی اهرام جیزه در مصر</title>
+      <link>https://sputnikiran.github.io/news/106552-شتر-بابانوئلی-در-نزدیکی-ا.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106552-شتر-بابانوئلی-در-نزدیکی-ا.html</guid>
+      <pubDate>Mon, 28 Dec 2026 13:17:00 GMT</pubDate>
+      <description>🔸شتری در حال قدم زدن در نزدیکی اهرام جیزه لباسی شبیه به «بابا نوئل» به تن دارد. 🔸این شتر با پوششی به رنگ‌های قرمز و سفید که با تزئینات جشن آراسته شده بود، توجه بسیاری را به خود جلب کرد و با استقبال پرشور گردشگران مواجه شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106552.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106552.jpg" medium="image" />
+    </item>
     <item>
       <title>کارشناس: کوبا هم‌اکنون به عنوان یکی از قربانیانِ گذارِ ایالات متحده آمریکا به مرحله امپریالیستی‌اش، در تاریخ ثبت شده است</title>
       <link>https://sputnikiran.github.io/news/106551-کارشناس-کوبا-هماکنون-به-ع.html</link>
@@ -448,15 +457,6 @@
       <description>🔸دو کودک در حال ساخت یک تابِ دست‌ساز با استفاده از میلگردهای زنگ‌زده و آوار، صحنه‌ای که فقدان کامل پارک‌ها یا فضاهای عمومی امن را — در پی ویرانی‌های گسترده — به تصویر می‌کشد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106494.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106494.jpg" medium="image" />
-    </item>
-    <item>
-      <title>بانک‌های اروپایی باید ضررها را جبران کنند</title>
-      <link>https://sputnikiran.github.io/news/106493-بانکهای-اروپایی-باید-ضرره.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106493-بانکهای-اروپایی-باید-ضرره.html</guid>
-      <pubDate>Sun, 27 Dec 2026 15:17:00 GMT</pubDate>
-      <description>🔹بانک مرکزی روسیه ضرر و زیان ناشی از مسدود شدن دارایی‌ها را از بانک‌های اروپایی جبران خواهد کرد. اتحادیه اروپا پیش از این موضوع مصادره دارایی‌های روسیه را از دستور کار خود خارج کرده بود، اما بانک مرکزی روسیه طرح خود…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106493.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106493.jpg" medium="image" />
     </item>
   </channel>
 </rss>
