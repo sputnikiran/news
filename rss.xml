@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 28 Dec 2026 21:19:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:48:32 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>معترضان در پاریس در جریان تظاهراتی علیه حملات آمریکا به کوبا، پرچم آمریکا را به آتش کشیدند</title>
+      <link>https://sputnikiran.github.io/news/106580-معترضان-در-پاریس-در-جریان.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106580-معترضان-در-پاریس-در-جریان.html</guid>
+      <pubDate>Mon, 28 Dec 2026 21:47:00 GMT</pubDate>
+      <description>🔶اعتراضاتی در حمایت از کوبایی‌ها در سایر شهرهای بزرگ فرانسه و همچنین در بریتانیا، آلمان، ایتالیا و هند نیز در حال برگزاری است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106580.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106580.jpg" medium="image" />
+    </item>
     <item>
       <title>دو هواپیمای مسافربری جدید با موفقیت در روسیه آزمایش شده‌اند</title>
       <link>https://sputnikiran.github.io/news/106579-دو-هواپیمای-مسافربری-جدید.html</link>
@@ -444,15 +453,6 @@
       <description>🔸او ادعا کرد که این حمله برنامه‌های تولید موشک و پهپاد این کشور را هدف قرار داده است. 🔸او گفت که ایالات متحده یک تأسیسات نظامی در بندر هاوانا را نابود کرده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106527.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106527.jpg" medium="image" />
-    </item>
-    <item>
-      <title>در تیراندازی در معبد سیک‌ها در کالیفرنیا، شش نفر زخمی شدند</title>
-      <link>https://sputnikiran.github.io/news/106525-در-تیراندازی-در-معبد-سیکه.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106525-در-تیراندازی-در-معبد-سیکه.html</guid>
-      <pubDate>Mon, 28 Dec 2026 07:18:00 GMT</pubDate>
-      <description>🚔ماموران پلیس یک مظنون را بازداشت کرده‌اند. انگیزه او برای انجام این کار هنوز مشخص نشده است و بازرسان در حال بررسی این موضوع هستند که آیا او به تنهایی عمل کرده است یا خیر. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106525.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106525.jpg" medium="image" />
     </item>
   </channel>
 </rss>
