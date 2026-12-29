@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 29 Dec 2026 08:48:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:18:41 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>رویدادهای مهم جهان تا ظهر سه‌شنبه،</title>
+      <link>https://sputnikiran.github.io/news/106597-رویدادهای-مهم-جهان-تا-ظهر.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106597-رویدادهای-مهم-جهان-تا-ظهر.html</guid>
+      <pubDate>Tue, 29 Dec 2026 09:17:00 GMT</pubDate>
+      <description>دسامبر 🛰رسانه‌ها: به دیپلمات‌های آمریکایی تا 96 ساعت فرصت داده شده تا کوبا را ترک کنند. 🛰لاوروف: روسیه علاقه‌ای به گسترش منطقه درگیری در اوکراین ندارد. 🛰مدیرعامل یک شرکت فناوری اطلاعات مظنون به همکاری با سرویس اطلاعاتی اوکراین در مسکو دستگیر شد. 🛰چهار نفر در سقوط هواپیمای نیجریه‌ای کشته شدند. 🛰انفجار سه نفتکش در غرب تنگه هرمز و شمال بندر خصب. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106597.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106597.jpg" medium="image" />
+    </item>
     <item>
       <title>فوران قدرتمندی در آتشفشان کیلاویا در هاوایی رخ داد</title>
       <link>https://sputnikiran.github.io/news/106594-فوران-قدرتمندی-در-آتشفشان.html</link>
@@ -444,15 +453,6 @@
       <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106540.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106540.jpg" medium="image" />
-    </item>
-    <item>
-      <title>آمریکا به کوبا حمله کرد/ اطلاعات کلیدی تا این لحظه</title>
-      <link>https://sputnikiran.github.io/news/106539-آمریکا-به-کوبا-حمله-کرد-ا.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106539-آمریکا-به-کوبا-حمله-کرد-ا.html</guid>
-      <pubDate>Mon, 28 Dec 2026 09:47:00 GMT</pubDate>
-      <description>🔺ترامپ ادعا کرد که آمریکا اهداف نظامی در هاوانا را نابود کرده است که در حال مونتاژ و آزمایش سلاح‌هایی بودند که می‌توانستند تهدیدی برای آمریکا باشند. 🔺رئیس جمهور عکسی از این سلاح‌ها - به ویژه پهپادها - منتشر کرد. رسانه‌ها ادعا می‌کنند که این حملات به چهار انبار تجهیزات نظامی اصابت کرده است. 🔺ترامپ گفت اگر کوبا تلافی کند، آمریکا با قدرت بیشتری حمله خواهد کرد. 🔺رئیس جمهور ادعا می‌کند که ایالات متحده آماده حملات بیشتر است، اما هیچ برنامه‌ای برای انجام این کار ندارد. در حملاتی که آنها قبلاً انجام</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106539.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106539.jpg" medium="image" />
     </item>
   </channel>
 </rss>
