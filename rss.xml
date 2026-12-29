@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:48:34 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 10:18:30 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>مراسم تاجگذاری بوگد گگین دهم،</title>
+      <link>https://sputnikiran.github.io/news/106600-مراسم-تاجگذاری-بوگد-گگین.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106600-مراسم-تاجگذاری-بوگد-گگین.html</guid>
+      <pubDate>Tue, 29 Dec 2026 10:17:00 GMT</pubDate>
+      <description>ساله، در مغولستان برگزار شد 🔶این مراسم 29 دسامبر در صومعه گاندان (گاندانتگچنلینگ) در اولان‌باتور، بزرگترین صومعه فعال بودایی کشور و مرکز اصلی زندگی معنوی بوداییان مغولستان، برگزار شد. 🔶در سنت بودایی، تخت شیر نماد قدرت معنوی آموزه‌ها است که می‌تواند بر جهل و توهم غلبه کند و موجودات ذی‌شعور را به سوی روشن‌بینی هدایت کند. 🔶بوگد گگین رهبر معنوی عالی بوداییان مغولستان و سرسلسله تاریخی جبتسوندامبا خوتوختو است که برای مکتب گلوگ بودیسم تبتی از اهمیت ویژه‌ای برخوردار است. او به همراه دالایی لاما و پان</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106600.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106600.jpg" medium="image" />
+    </item>
     <item>
       <title>پسکوف: ترامپ، پوتین را در مورد حمله آمریکا به کوبا مطلع نکرده بود</title>
       <link>https://sputnikiran.github.io/news/106599-پسکوف-ترامپ،-پوتین-را-در.html</link>
@@ -444,15 +453,6 @@
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106543-وزارت-امور-خارجه-کوبا-کوب.html</guid>
       <pubDate>Mon, 28 Dec 2026 10:47:00 GMT</pubDate>
       <description>🔸آنها همچنین تأکید کردند که حمله آمریکا یک اقدام تجاوزکارانه غیرقابل توجیه و نقض آشکار قوانین بین‌المللی و منشور سازمان ملل است. 🔸حداقل 30 هواپیمای نیروی هوایی ایالات متحده طی…</description>
-    </item>
-    <item>
-      <title>آمریکا به کوبا حمله کرد/ اطلاعات کلیدی تا این لحظه</title>
-      <link>https://sputnikiran.github.io/news/106542-آمریکا-به-کوبا-حمله-کرد-ا.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106542-آمریکا-به-کوبا-حمله-کرد-ا.html</guid>
-      <pubDate>Mon, 28 Dec 2026 10:47:00 GMT</pubDate>
-      <description>🔺ترامپ ادعا کرد که آمریکا اهداف نظامی در هاوانا را نابود کرده است که در حال مونتاژ و آزمایش سلاح‌هایی بودند که می‌توانستند تهدیدی برای آمریکا باشند. 🔺رئیس جمهور عکسی از این سلاح‌ها - به ویژه پهپادها - منتشر…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106542.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106542.jpg" medium="image" />
     </item>
   </channel>
 </rss>
