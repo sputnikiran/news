@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 29 Dec 2026 19:48:32 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 20:19:42 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>سخنگوی سابق زلنسکی: زلنسکی از وضعیت انرژی در کی یف آگاه بوده اما مقامات برای زمستان آماده نشدند</title>
+      <link>https://sputnikiran.github.io/news/106647-سخنگوی-سابق-زلنسکی-زلنسکی.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106647-سخنگوی-سابق-زلنسکی-زلنسکی.html</guid>
+      <pubDate>Tue, 29 Dec 2026 20:18:00 GMT</pubDate>
+      <description>یولیا مندل نوشت: «نزدیک به پنج میلیون نفر در کی یف و منطقه اطراف آن یکی از بدترین قطعی‌های برق این پنجمین زمستان را تجربه می‌کنند... برق فقط یک تا دو ساعت در روز تأمین می‌شود و حمل و نقل عمومی تقریباً به طور کامل متوقف شده است.» ▫️به گفته او، میلیاردها دلار کمک خارجی هدر رفته است و مردم مجبورند «خودشان به تنهایی خود را نجات دهند». 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106647.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106647.jpg" medium="image" />
+    </item>
     <item>
       <title>جادوی سال نو در پشت پنجره‌های بیمارستان: «بابا سرما» و «اسنگوروچکا» برای کودکان بیمار شادی به ارمغان آوردند</title>
       <link>https://sputnikiran.github.io/news/106646-جادوی-سال-نو-در-پشت-پنجره.html</link>
@@ -448,15 +457,6 @@
       <description>▫️دکتر وینیسیوس ویرا، دانشیار اقتصاد و روابط بین‌الملل در دانشگاه «FAAP» برزیل، معتقد است که حمله به هاوانا احتمالاً آغازگر کارزاری گسترده‌تر برای بی‌ثبات کردن دولت کوبا و پیشبرد منافع اقتصادی ایالات متحده است. 🗣 او به اسپوتنیک می‌گوید: «هدف این است که کوبا، درست مانند دوران پیش از انقلاب، به بهشتی برای سرمایه‌گذاری تبدیل شود؛ آن هم به قیمتِ فدا کردن رفاه و آسایش مردم کوبا.» ▫️تشدید فشارها علیه کوبا همچنین می‌تواند شانس مارکو روبیو (وزیر امور خارجه) را برای تبدیل شدن به یکی از نامزدهای ریاست‌جم</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106578.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106578.jpg" medium="image" />
-    </item>
-    <item>
-      <title>ایتالیایی‌ها در همبستگی با کوبا به خیابان‌ها آمدند</title>
-      <link>https://sputnikiran.github.io/news/106575-ایتالیاییها-در-همبستگی-با.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106575-ایتالیاییها-در-همبستگی-با.html</guid>
-      <pubDate>Mon, 28 Dec 2026 20:47:00 GMT</pubDate>
-      <description>▫️«دست‌ها از کوبا کوتاه&amp;#33;» شعاری است که با آن اعتراضات علیه اقدام نظامی آمریکا در شهرهای مختلف ایتالیا در حال برگزاری است. تظاهرکنندگان از واشنگتن می‌خواهند که حملات را متوقف کند و محاصره اقتصادی این جزیره را لغو کند و از دولت ایتالیا می‌خواهند که اقدامات آمریکا را به شدت محکوم کند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106575.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106575.jpg" medium="image" />
     </item>
   </channel>
 </rss>
