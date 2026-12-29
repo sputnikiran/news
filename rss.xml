@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 29 Dec 2026 16:18:22 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:49:23 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>نماینده روسیه در سازمان ملل: تجاوز علیه کوبا هیچ توجیهی ندارد</title>
+      <link>https://sputnikiran.github.io/news/106634-نماینده-روسیه-در-سازمان-م.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106634-نماینده-روسیه-در-سازمان-م.html</guid>
+      <pubDate>Tue, 29 Dec 2026 16:48:00 GMT</pubDate>
+      <description>▫️واسیلی نبنزیا، سفیر روسیه در سازمان ملل، در نشست اضطراری شورای امنیت که به درخواست روسیه و چین برگزار شد، اظهار داشت که حمله واشنگتن به کوبا هیچ‌گونه توجیهی ندارد. نکات کلیدی مطرح‌شده توسط این دیپلمات روس: 🔶 کوبا هرگز سلاح‌های تهاجمی برای حمله به ایالات متحده آمریکا تولید یا تهیه نکرده است و کاخ سفید نیز نتوانسته خلاف این موضوع را ثابت کند. 🔶 «جزیره آزادی» هرگز تهدیدی برای همسایه شمالی خود نبوده است. 🔶 هاوانا همواره خواستار گفتگوی سازنده مبتنی بر احترام متقابل بوده است؛ در حالی که واشنگتن آ</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106634.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106634.jpg" medium="image" />
+    </item>
     <item>
       <title>امروز یک توریست با چتر نجات از برج کج &amp;quot;پیزا&amp;quot; پایین پرید</title>
       <link>https://sputnikiran.github.io/news/106633-امروز-یک-توریست-با-چتر-نج.html</link>
@@ -446,15 +455,6 @@
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106566-گفتگوی-پوتین-و-رییس-جمهور.html</guid>
       <pubDate>Mon, 28 Dec 2026 17:17:00 GMT</pubDate>
       <description>▫️این حادثه غیرعمدی بود؛ رئیس جمهور روسیه تأکید کرد که نقص فنی باعث انحراف موشک کروز از مسیر مورد نظر و اثابت به خاک فنلاند شده است. ▫️روسیه در مورد این حادثه تحقیق خواهد کرد. ▫️روسیه تمام تلاش خود را خواهد کرد تا اطمینان حاصل کند که حوادث مشابه سقوط موشک در فنلاند تکرار نشود. ▫️پوتین تأیید کرد که این حادثه مربوط به یک موشک کروز Kh-101 بوده است. ▫️ادعای ورشو مبنی بر اینکه یک پهپاد روسی حریم هوایی لهستان را نقض کرده است، نادرست است. ▫️پهپاد Geran-5 که در 26 دسامبر پرتاب شد، نمی‌توانست وارد خاک له</description>
-    </item>
-    <item>
-      <title>حمله به کوبا برای فرار از شکست ایران</title>
-      <link>https://sputnikiran.github.io/news/106565-حمله-به-کوبا-برای-فرار-از.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106565-حمله-به-کوبا-برای-فرار-از.html</guid>
-      <pubDate>Mon, 28 Dec 2026 16:47:00 GMT</pubDate>
-      <description>عماد آبشناس کارشناس مسائل بین المللی برای اسپوتنیک‌: ▫️حمله آمریکا بر علیه کوبا بیشتر به خاطر آن است که دولت آمریکا به دنبال فرار از شکست جنگ با ایران است و می خواهد قبل از اینکه کنگره جدید سر کار بیاید دست آوردی برای خرج کردن داخل آمریکا داشته باشد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106565.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106565.jpg" medium="image" />
     </item>
   </channel>
 </rss>
