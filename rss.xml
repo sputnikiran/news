@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:49:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:18:32 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>«دست‌ها از کوبا کوتاه»: معترضان ضد جنگ به کاخ سفید هجوم آوردند</title>
+      <link>https://sputnikiran.github.io/news/106585-دستها-از-کوبا-کوتاه-معترض.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106585-دستها-از-کوبا-کوتاه-معترض.html</guid>
+      <pubDate>Tue, 29 Dec 2026 06:17:00 GMT</pubDate>
+      <description>🔸بیش از 100 معترض در مقابل کاخ سفید در واشنگتن دی سی تجمع کردند و حملات نظامی آمریکا به کوبا را محکوم کردند. 🔸این تجمع که توسط گروه ضد جنگ «کد پینک» با شعار «دست‌ها از کوبا کوتاه» سازماندهی شده بود، کمتر از 24 ساعت پس از دستور دونالد ترامپ برای حمله به اهدافی در هاوانا برگزار شد. 🔸تظاهرکنندگان پرچم‌های کوبا را تکان می‌دادند و خواستار پایان دادن به محاصره چند دهه‌ای این جزیره توسط واشنگتن شدند و شعار می‌دادند: «نه به تحریم بیشتر، نه به جنگ بیشتر» و «از هاوانا تا فلسطین». 🔸تظاهرات مشابهی در آس</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106585.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106585.jpg" medium="image" />
+    </item>
     <item>
       <title>رهگیری و انهدام</title>
       <link>https://sputnikiran.github.io/news/106584-رهگیری-و-انهدام.html</link>
@@ -444,15 +453,6 @@
       <description>🗣سخنگوی وزارت امور خارجه ایران در نشست خبری: شکل و محتوای پیام آمریکا نشان می‌دهد که این اقدام صرفاً جنبه تبلیغاتی دارد و با هدف متهم‌سازی ایران و تطهیر عملکرد واشنگتن در عرصه دیپلماسی انجام شده است. 🗣تیم مذاکره‌کننده، رویکردها، خطوط قرمز و مطالبات ایران تغییری نکرده است؛ این طرف آمریکایی است که باید تکلیف خود را روشن کند. 🗣آمریکا با نقض عهد خود، معاون رئیس‌جمهور این کشور را که در مذاکرات اسلام‌آباد حضور داشت، بی‌اعتبار کرد. وزیر خزانه‌داری آمریکا نیز به‌عنوان فرمانده جنگ اقتصادی علیه ایران، </description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106532.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106532.jpg" medium="image" />
-    </item>
-    <item>
-      <title>ترامپ: ایالات متحده یک حمله هدفمند به کوبا انجام داده است</title>
-      <link>https://sputnikiran.github.io/news/106531-ترامپ-ایالات-متحده-یک-حمل.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106531-ترامپ-ایالات-متحده-یک-حمل.html</guid>
-      <pubDate>Mon, 28 Dec 2026 07:48:00 GMT</pubDate>
-      <description>🔸او ادعا کرد که این حمله برنامه‌های تولید موشک و پهپاد این کشور را هدف قرار داده است. او گفت که ایالات متحده یک تأسیسات نظامی در بندر هاوانا را نابود کرده است. 🔸حداقل 30 هواپیمای نیروی هوایی ایالات…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106531.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106531.jpg" medium="image" />
     </item>
   </channel>
 </rss>
