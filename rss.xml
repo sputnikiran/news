@@ -5,13 +5,40 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:48:34 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:19:06 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>ادامه حملات هوایی شدید اسرائیل به جنوب لبنان</title>
+      <link>https://sputnikiran.github.io/news/106623-ادامه-حملات-هوایی-شدید-اس.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106623-ادامه-حملات-هوایی-شدید-اس.html</guid>
+      <pubDate>Tue, 29 Dec 2026 14:17:00 GMT</pubDate>
+      <description>▫️نیروی هوایی اسرائیل حداقل هفت حمله هوایی به حومه شهر میس الجبل در جنوب لبنان انجام داد (شبکه های اجتماعی). ▫️در روزهای اخیر، ارتش اسرائیل شدت بمباران‌های خود را در منطقه جنوبی لبنان و همچنین در دره بقاع شرقی به طور قابل توجهی افزایش داده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106623.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106623.jpg" medium="image" />
+    </item>
+    <item>
+      <title>خارج شدن یک هواپیما از باند فرودگاه در شهر آرخانگلسک، واقع در شمال روسیه</title>
+      <link>https://sputnikiran.github.io/news/106622-خارج-شدن-یک-هواپیما-از-با.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106622-خارج-شدن-یک-هواپیما-از-با.html</guid>
+      <pubDate>Tue, 29 Dec 2026 14:17:00 GMT</pubDate>
+      <description>▫️شعبه وزارت موقعیت‌های اضطراری روسیه در منطقه‌ این خبر را منتشر کرد. ▫️ساعت 2 و 30 دقیقه بعد از ظهر امروز به وقت مسکو، گزارشی مبنی بر وقوع حادثه اضطراری برای هواپیمای بوئینگ 737 دریافت شد. هیچ کس آسیب ندید و علت حادثه در دست بررسی است. ▫️ویدئو: شبکه های اجتماعی 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106622.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106622.jpg" medium="image" />
+    </item>
+    <item>
+      <title>حرص و طمع باعث ازدحام جمعیت و آسیب دیدن تعدادی از مردم در شهر باتومی گرجستان شد</title>
+      <link>https://sputnikiran.github.io/news/106617-حرص-و-طمع-باعث-ازدحام-جمع.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106617-حرص-و-طمع-باعث-ازدحام-جمع.html</guid>
+      <pubDate>Tue, 29 Dec 2026 14:17:00 GMT</pubDate>
+      <description>▫️هزاران نفر در اطراف ون‌های کوکاکولا که نوشابه رایگان توزیع می‌کردند، جمع شدند. برخی از شرکت‌کنندگان برای نزدیک شدن هرچه بیشتر به این باصطلاح &amp;quot;معدن طلا&amp;quot; از پشت بام ساختمان‌ها بالا رفتند. ▫️به نوشته نشریه &amp;quot;مدلوبا باتومی&amp;quot;، والدین به شدت سعی کردند از فرزندان خود در برابر جمعیت محافظت کنند. برخی از آنها هوشیاری خود را از دست دادند، در حالی که برخی دیگر کیف، کوله پشتی و کلاه خود را گم کردند. 🛰پلیس در حال بررسی جزئیات حادثه و تعداد مجروحان است. 🛰 Sputnik Iran | Rubika | Bale | W</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106617.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106617.jpg" medium="image" />
+    </item>
     <item>
       <title>طوفانی قدرتمند ساحل شرقی آمریکا را درنوردید و حداقل سه نفر را کشت</title>
       <link>https://sputnikiran.github.io/news/106610-طوفانی-قدرتمند-ساحل-شرقی.html</link>
@@ -428,33 +455,6 @@
       <description>» را به نمایش گذاشت 🔸ربات X2 نه تنها می‌تواند هنگام ایستادن روی یک توپ تعادل خود را حفظ کند، بلکه قادر است در همان حالت روی توپ مانور دهد؛ سپس به‌نرمی از روی آن پایین می‌پرد و توپ را به جای اولش بازمی‌گرداند.</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106557.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106557.jpg" medium="image" />
-    </item>
-    <item>
-      <title>آمریکا به کوبا حمله کرد/ اطلاعات کلیدی تا این لحظه</title>
-      <link>https://sputnikiran.github.io/news/106556-آمریکا-به-کوبا-حمله-کرد-ا.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106556-آمریکا-به-کوبا-حمله-کرد-ا.html</guid>
-      <pubDate>Mon, 28 Dec 2026 14:18:00 GMT</pubDate>
-      <description>🔺ترامپ ادعا کرد که آمریکا اهداف نظامی در هاوانا را نابود کرده است که در حال مونتاژ و آزمایش سلاح‌هایی بودند که می‌توانستند تهدیدی برای آمریکا باشند. 🔺رئیس جمهور عکسی از این سلاح‌ها - به ویژه پهپادها - منتشر…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106556.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106556.jpg" medium="image" />
-    </item>
-    <item>
-      <title>تحلیل اسپوتنیک: چرا تهران برنامه هسته‌ای خود را رها نخواهد کرد</title>
-      <link>https://sputnikiran.github.io/news/106554-تحلیل-اسپوتنیک-چرا-تهران.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106554-تحلیل-اسپوتنیک-چرا-تهران.html</guid>
-      <pubDate>Mon, 28 Dec 2026 13:47:00 GMT</pubDate>
-      <description>🔸تهران پیامی صریح به واشنگتن فرستاده است: ایران نه تنها در برابر فشار نظامی عقب‌نشینی نمی‌کند، بلکه تلاش‌های خود را شتاب می‌بخشد. 🔸در این راستا، اسلامی، رئیس سازمان انرژی اتمی ایران، اظهار داشت که فعالیت‌های هسته‌ای نه کند شده و نه کاهش یافته‌اند، بلکه برعکس، «با شدتی بیشتر از گذشته» ادامه خواهند یافت. در همین حال، رئیس‌جمهور پزشکیان بودجه‌ای را ارائه کرده که 12,9 درصد از کل مخارج را به بخش دفاعی اختصاص می‌دهد—رقمی بیش از دو برابرِ حداقلِ 5 درصدیِ مقرر در قانون—و متعهد به تولید «شب‌انروزی» موش</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106554.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106554.jpg" medium="image" />
-    </item>
-    <item>
-      <title>ساختمانی در استانبول روی جاده فرو ریخت</title>
-      <link>https://sputnikiran.github.io/news/106553-ساختمانی-در-استانبول-روی.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106553-ساختمانی-در-استانبول-روی.html</guid>
-      <pubDate>Mon, 28 Dec 2026 13:47:00 GMT</pubDate>
-      <description>🔸بر اساس گزارش‌های رسانه‌ای، این حادثه تلفاتی در پی نداشت؛ ساختمان خالی بود و در حال تخریب قرار داشت. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106553.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106553.jpg" medium="image" />
     </item>
   </channel>
 </rss>
