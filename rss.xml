@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:48:45 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:19:42 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>سناتور مکزیکی: تجاوز آمریکا به کوبا به منزله اعلام جنگ است</title>
+      <link>https://sputnikiran.github.io/news/106692-سناتور-مکزیکی-تجاوز-آمریک.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106692-سناتور-مکزیکی-تجاوز-آمریک.html</guid>
+      <pubDate>Wed, 30 Dec 2026 15:18:00 GMT</pubDate>
+      <description>▫️گوادالوپه چاویرا، سناتور مکزیکی، در گفتگو با اسپوتنیک اظهار داشت که حمله ایالات متحده به کوبا، ثبات منطقه‌ای را تهدید می‌کند و رویه‌ای خطرناک برای نقض حاکمیت کشورهای آمریکای لاتین ایجاد می‌نماید. ▫️چاویرا این تجاوز را به مثابه اعلام جنگ و تلاشی برای کودتا توصیف کرد و تأکید نمود که تنها مردم کوبا حق دارند درباره نحوه اداره کشورشان تصمیم بگیرند. ▫️او همچنین نسبت به استفاده از آنچه «کمک‌های بشردوستانه» خوانده می‌شود به عنوان بهانه‌ای برای مداخله خارجی هشدار داد و تأکید کرد که مکزیک همچنان آماده ه</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106692.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106692.jpg" medium="image" />
+    </item>
     <item>
       <title>حمله پهپادی به یک اتوبوس در شهر طرابلس واقع در شمال لبنان</title>
       <link>https://sputnikiran.github.io/news/106686-حمله-پهپادی-به-یک-اتوبوس.html</link>
@@ -442,15 +451,6 @@
       <description>▫️این مرد یک بلیط ورودی استاندارد خریده بود، اما تصمیم گرفت به شیوه‌ای نسبتاً غیرمعمول از برج پایین بیاید. این مرد جسور با رسیدن به عرشه مشاهده در ارتفاع تقریباً 56 متری، از روی نرده‌های ایمنی پرید و به پایین پرید. او چتر نجات خود را باز کرد، روی چمن فرود آمد و به سرعت فرار کرد. پلیس در حال بررسی هویت این مرد است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106633.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106633.jpg" medium="image" />
-    </item>
-    <item>
-      <title>سرلشکر رضایی: حمله به کوبا، درماندگی آمریکا برای فرار از باتلاق ایران را برملا کرد</title>
-      <link>https://sputnikiran.github.io/news/106632-سرلشکر-رضایی-حمله-به-کوبا.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106632-سرلشکر-رضایی-حمله-به-کوبا.html</guid>
-      <pubDate>Tue, 29 Dec 2026 16:17:00 GMT</pubDate>
-      <description>دبیر شورای عالی امنیت ملی ایران در شبکه ایکس: ▫️حمله غیرقانونی و نمایشی دولت تروریستی آمریکا به کوبا با بهانه‌های بی‌اساس را محکوم می‌کنیم. ▫️این حمله بیش از هر چیز درماندگی واشنگتن برای خروج از باتلاق جنگ با ایران را آشکار کرد. ▫️دولت تروریستی آمریکا برای بازگرداندن اعتبار از دست رفته خود به کوبا حمله کرد، اما تنها اعتبار خود را بیش از پیش خدشه‌دار کرد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106632.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106632.jpg" medium="image" />
     </item>
   </channel>
 </rss>
