@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 30 Dec 2026 18:48:52 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:18:43 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>اخبار مهم جهان تا شبانگاه</title>
+      <link>https://sputnikiran.github.io/news/106708-اخبار-مهم-جهان-تا-شبانگاه.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106708-اخبار-مهم-جهان-تا-شبانگاه.html</guid>
+      <pubDate>Wed, 30 Dec 2026 19:17:00 GMT</pubDate>
+      <description>دسامبر ▫️پوتین و ترامپ توافق کردند که در ماه ژانویه دور جدیدی از مذاکرات در مورد اوکراین برگزار شود. ▫️پوتین ارزیابی روسیه از حملات آمریکا به بندر هاوانا را به ترامپ گزارش داد. ▫️وزارت دفاع روسیه اعلام کرد که روسیه و اوکراین اسرای نظامی را طبق فورمول 350 به 350 مبادله کرده‌اند. ▫️بلوئوسوف، وزیر دفاع روسیه اظهار داشت که نیروهای روسیه منطقه دونباس را تقریباً به طور کامل آزاد کرده‌اند. ▫️اسماعیل بقائی به اظهارات &amp;quot;مداخله‌جویانه&amp;quot; یکی از نمایندگان پارلمان انگلیس پاسخ داد. ▫️نیروهای مسلح اوکر</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106708.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106708.jpg" medium="image" />
+    </item>
     <item>
       <title>یکی از کابین‌های یک چرخ و فلک</title>
       <link>https://sputnikiran.github.io/news/106707-یکی-از-کابینهای-یک-چرخ-و.html</link>
@@ -442,15 +451,6 @@
       <description>🔶رسانه آمریکایی گزارش می‌دهد: «در سطح دیپلماتیک، واشنگتن بیش از پیش منزوی شده است؛ به‌طوری که حتی برخی از نزدیک‌ترین متحدانش نیز در مورد توجیه این حملات تردید دارند.» 🔶کشورهایی نظیر بریتانیا، کانادا، استرالیا و نیوزیلند یا نسبت به این حملات ابراز نگرانی کرده‌اند و یا استدلال‌های ارائه‌شده از سوی آمریکا برای ضرورت این حمله را زیر سؤال برده‌اند. 🔶«فرانسه، مکزیک و برزیل نیز هم‌صدا با چین و روسیه، این حملات را محکوم کرده و آن را نقض حقوق بین‌الملل دانسته‌اند.» 🔶شورای امنیت سازمان ملل متحد با حما</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106651.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106651.jpg" medium="image" />
-    </item>
-    <item>
-      <title>سپاه: انفجار دو نفتکش متخلف در شرق و غرب تنگه هرمز</title>
-      <link>https://sputnikiran.github.io/news/106650-سپاه-انفجار-دو-نفتکش-متخل.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106650-سپاه-انفجار-دو-نفتکش-متخل.html</guid>
-      <pubDate>Wed, 30 Dec 2026 05:17:00 GMT</pubDate>
-      <description>🔶روابط عمومی نیروی دریایی سپاه اعلام کرد: از بامداد امروز، دو نفتکش متخلف که در حال قاچاق نفت از مسیرهای جعلی در جنوب تنگه هرمز بودند، دچار انفجار و آتش‌سوزی شدند؛ یکی در شرق تنگه هرمز نزدیک شبه‌جزیره مسندم (عمان) و دیگری در غرب تنگه هرمز. 🔶سپاه هشدار داد پیامدهای همکاری با ارتش آمریکا در قاچاق نفت صرفاً به محل وقوع تخلف محدود نخواهد بود و ناوگان قاچاق نفت آمریکا حتی یک مایل دریایی نیز نمی‌تواند به تنگه هرمز نزدیک شود. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106650.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106650.jpg" medium="image" />
     </item>
   </channel>
 </rss>
