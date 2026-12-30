@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:18:50 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:49:24 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>هزینه درگیری‌های نظامی: ثبت ارقام بی‌سابقه در صورت‌حساب‌های سوخت</title>
+      <link>https://sputnikiran.github.io/news/106675-هزینه-درگیریهای-نظامی-ثبت.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106675-هزینه-درگیریهای-نظامی-ثبت.html</guid>
+      <pubDate>Wed, 30 Dec 2026 11:48:00 GMT</pubDate>
+      <description>🛢در سال 2026، کشورهای واردکننده انرژی 680 میلیارد دلار هزینه اضافی بابت سوخت پرداخت کردند. 🛢جزئیات این هزینه‌های اضافی خالص را به تفکیک کشورها در این داده نمایی اسپوتنیک مشاهده کنید. #داده_نمایی 🛰Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106675.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106675.jpg" medium="image" />
+    </item>
     <item>
       <title>طوفان برف در آمریکا جان</title>
       <link>https://sputnikiran.github.io/news/106673-طوفان-برف-در-آمریکا-جان.html</link>
@@ -444,15 +453,6 @@
       <description>▫️وی در منطقه لاداخ، واقع در دورترین نقطه شمالی هند، نجات یافت. ▫️تیم‌های امدادی موفق شدند او را در منطقه «مینامارگ» — پس از وقوع بهمن‌هایی که بزرگراه سرینگر-له را درنوردید — به سلامت بیرون بکشند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106609.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106609.jpg" medium="image" />
-    </item>
-    <item>
-      <title>ابرهای نادر استراتوسفر قطبی، در آسمان جزایر لوفوتن نروژ نمایان شدند</title>
-      <link>https://sputnikiran.github.io/news/106608-ابرهای-نادر-استراتوسفر-قط.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106608-ابرهای-نادر-استراتوسفر-قط.html</guid>
-      <pubDate>Tue, 29 Dec 2026 13:17:00 GMT</pubDate>
-      <description>🔶این پدیده نادر در زمستان سرد قطبی در ارتفاعات بالای استراتوسفر رخ می‌دهد: نور خورشید با کریستال‌های ریزیخ‌ها آسمان را با رنگ‌های خیره‌کننده رنگین‌کمانی نقاشی می‌کند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106608.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106608.jpg" medium="image" />
     </item>
   </channel>
 </rss>
