@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 30 Dec 2026 19:18:43 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:48:48 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>یک مسابقه فوتبال در سومالی با حمله مسلحانه متوقف و یک بازیکن به ضرب گلوله کشته شد</title>
+      <link>https://sputnikiran.github.io/news/106709-یک-مسابقه-فوتبال-در-سومال.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106709-یک-مسابقه-فوتبال-در-سومال.html</guid>
+      <pubDate>Wed, 30 Dec 2026 19:47:00 GMT</pubDate>
+      <description>▫️زکریا احمد سهال، فوتبالیست، در زمان استراحت در مسابقه جوانان بین تیم های کاران و دارالسلام به ضرب گلوله کشته شد. ▫️ظاهراً هواداران دارالسلام به سمت زمین سنگ پرتاب کردند؛ پلیس از گاز اشک‌آور استفاده کرد. ▫️سپس مردان مسلح وارد زمین شدند (همانطور که در ویدیو دیده می‌شود)؛ هویت آنها و همچنین اینکه آیا هوادار بوده‌اند یا خیر، هنوز مشخص نشده است. 📍واکنش مقامات: ▫️طبق تصمیم کمیته مسابقات فوتبال منطقه‌ای بنادیر (که متن آن در اینترنت منتشر شده است)، تیم دارالسلام به مدت یک سال از شرکت در هرگونه تورنمن</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106709.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106709.jpg" medium="image" />
+    </item>
     <item>
       <title>اخبار مهم جهان تا شبانگاه</title>
       <link>https://sputnikiran.github.io/news/106708-اخبار-مهم-جهان-تا-شبانگاه.html</link>
@@ -442,15 +451,6 @@
       <description>🔶دمیتری پسکوف، سخنگوی کرملین، گفت: «از جانب روسیه هرگز چنین تلاش‌هایی صورت نگرفته است. ماسک بارها تأکید کرده که استارلینک یک پروژه غیرنظامی است.» 🔶ماسک پیش‌تر اوکراین را به نقض توافق‌نامه‌های مربوط به استارلینک متهم کرده بود. او اظهار داشت که سامانه‌های غیرنظامی برای عملیات نظامی تهاجمی در نظر گرفته نشده‌اند و کی‌یف عمداً از این شرایط تخطی کرده است. 🔶در همین حال، ارتش اوکراین اعلام کرده است که اختلال در خدمات ارتباطات ماهواره‌ای، تأثیر شدیدی بر عملکرد پهپادها (وسایل پرنده بدون سرنشین) گذاشته </description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106652.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106652.jpg" medium="image" />
-    </item>
-    <item>
-      <title>رسانه: حملات آمریکا به کوبا، انزوای واشنگتن را عمیق‌تر می‌کند</title>
-      <link>https://sputnikiran.github.io/news/106651-رسانه-حملات-آمریکا-به-کوب.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106651-رسانه-حملات-آمریکا-به-کوب.html</guid>
-      <pubDate>Wed, 30 Dec 2026 05:47:00 GMT</pubDate>
-      <description>🔶رسانه آمریکایی گزارش می‌دهد: «در سطح دیپلماتیک، واشنگتن بیش از پیش منزوی شده است؛ به‌طوری که حتی برخی از نزدیک‌ترین متحدانش نیز در مورد توجیه این حملات تردید دارند.» 🔶کشورهایی نظیر بریتانیا، کانادا، استرالیا و نیوزیلند یا نسبت به این حملات ابراز نگرانی کرده‌اند و یا استدلال‌های ارائه‌شده از سوی آمریکا برای ضرورت این حمله را زیر سؤال برده‌اند. 🔶«فرانسه، مکزیک و برزیل نیز هم‌صدا با چین و روسیه، این حملات را محکوم کرده و آن را نقض حقوق بین‌الملل دانسته‌اند.» 🔶شورای امنیت سازمان ملل متحد با حما</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106651.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106651.jpg" medium="image" />
     </item>
   </channel>
 </rss>
