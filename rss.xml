@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:48:54 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:18:56 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>یک رباتِ اسکیت‌بازِ در پیست اسکیت مسکو پرش زیبایی انجام داد ولی لحظاتی بعد تعادل خود را از دست داد و نقش بر زمین شد</title>
+      <link>https://sputnikiran.github.io/news/106680-یک-رباتِ-اسکیتبازِ-در-پیس.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106680-یک-رباتِ-اسکیتبازِ-در-پیس.html</guid>
+      <pubDate>Wed, 30 Dec 2026 13:17:00 GMT</pubDate>
+      <description>🔶فردی که این ویدیو را در شبکه‌های اجتماعی منتشر کرده بود، در بخش نظرات به شوخی نوشت: «این ربات از من بهتر اسکیت می‌کند.» 🛰Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106680.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106680.jpg" medium="image" />
+    </item>
     <item>
       <title>اتوبوس هایی با اسرای جنگی روسی و اوکراینی برای تبادل آتی به ایست بازرسی نوایا گوتا رسیدند</title>
       <link>https://sputnikiran.github.io/news/106679-اتوبوس-هایی-با-اسرای-جنگی.html</link>
@@ -442,15 +451,6 @@
       <description>▫️به گزارش رسانه ها، شرکت آنتروپیک، صاحب این چت بات از برنامه‌ای به نام آمبر فینچ استفاده می‌کند که به کاربران اجازه می‌دهد تنظیمات امنیتی رایانه، زمان استفاده و تعداد دفعات فشردن کلید را از راه دور کنترل کنند. ▫️آنتروپیک این موضوع را تأیید کرده است. این شرکت اعلام کرد که نرم‌افزار ردیابی اکنون غیرفعال شده است و تمام داده‌های جمع‌آوری‌شده توسط آن حذف خواهد شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106626.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106626.jpg" medium="image" />
-    </item>
-    <item>
-      <title>ادامه حملات هوایی شدید اسرائیل به جنوب لبنان</title>
-      <link>https://sputnikiran.github.io/news/106623-ادامه-حملات-هوایی-شدید-اس.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106623-ادامه-حملات-هوایی-شدید-اس.html</guid>
-      <pubDate>Tue, 29 Dec 2026 14:17:00 GMT</pubDate>
-      <description>▫️نیروی هوایی اسرائیل حداقل هفت حمله هوایی به حومه شهر میس الجبل در جنوب لبنان انجام داد (شبکه های اجتماعی). ▫️در روزهای اخیر، ارتش اسرائیل شدت بمباران‌های خود را در منطقه جنوبی لبنان و همچنین در دره بقاع شرقی به طور قابل توجهی افزایش داده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106623.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106623.jpg" medium="image" />
     </item>
   </channel>
 </rss>
