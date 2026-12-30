@@ -5,7 +5,7 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:20:22 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:48:45 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss8.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
@@ -13,10 +13,19 @@
       <link>https://sputnikiran.github.io/news/</link>
     </image>
     <item>
+      <title>حمله پهپادی به یک اتوبوس در شهر طرابلس واقع در شمال لبنان</title>
+      <link>https://sputnikiran.github.io/news/106686-حمله-پهپادی-به-یک-اتوبوس.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106686-حمله-پهپادی-به-یک-اتوبوس.html</guid>
+      <pubDate>Wed, 30 Dec 2026 14:48:45 GMT</pubDate>
+      <description>▫️به گزارش رسانه‌های لبنانی، این وسیله نقلیه در بزرگراهی در حال حرکت به سمت بندر شهر مورد حمله قرار گرفت و پس از آن آتش گرفت. هنوز گزارشی از تلفات جانی منتشر نشده است (عکس‌ها و ویدیوها در رسانه‌های اجتماعی منتشر شده است). 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106686.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106686.jpg" medium="image" />
+    </item>
+    <item>
       <title>ترامپ پس از آخرین گفتگوی تلفنی: پوتین می‌خواهد به درگیری در اوکراین پایان دهد</title>
       <link>https://sputnikiran.github.io/news/106685-ترامپ-پس-از-آخرین-گفتگوی.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106685-ترامپ-پس-از-آخرین-گفتگوی.html</guid>
-      <pubDate>Wed, 30 Dec 2026 14:20:22 GMT</pubDate>
+      <pubDate>Wed, 30 Dec 2026 11:48:45 GMT</pubDate>
       <description>▫️دونالد ترامپ، رئیس جمهور آمریکا، پس از گفتگو با ولادیمیر پوتین، رئیس جمهور روسیه اعلام کرد روسیه 1000 اسیر را آزاد کرده و قبل از سال نو تبادل زندانی دیگری با اوکراین انجام خواهد داد - 702 اسیر از هر طرف. ▫️رهبر آمریکا همچنین خاطرنشان کرد که رهبران اروپایی نیز به دنبال صلح هستند و این تمایل مشترک برای پایان دادن به درگیری را &amp;quot;عامل قدرتمندی&amp;quot; خواند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106685.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106685.jpg" medium="image" />
@@ -25,7 +34,7 @@
       <title>پنج رویداد مهم سال که ایران با آنها در یادها ماند</title>
       <link>https://sputnikiran.github.io/news/106684-پنج-رویداد-مهم-سال-که-ایر.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106684-پنج-رویداد-مهم-سال-که-ایر.html</guid>
-      <pubDate>Wed, 30 Dec 2026 11:20:22 GMT</pubDate>
+      <pubDate>Wed, 30 Dec 2026 08:48:45 GMT</pubDate>
       <description>▫️سال 2026 که رو به پایان است، برای ایران دوران آزمون‌های بسیار دشوار، تحولات تاریخی و تغییرات مهم فناورانه و اجتماعی بود. از تغییر در رأس قدرت و رویارویی نظامی با ایالات متحده گرفته تا پرتاب‌های فضایی و حقوق جدید برای زنان — همه این موارد در فهرست 5 نقطه عطف برتر امسال برای ایران از نگاه اسپوتنیک ایران گردآوری شده است. 1️⃣ جنگ مستقیم با آمریکا و اسرائیل ▫️در اواخر فوریه 2026، آمریکا و اسرائیل تجاوز نظامی گسترده‌ای را علیه ایران آغاز کردند و به زیرساخت‌های نظامی، هسته‌ای و انرژی این کشور حمله کر</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106684.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106684.jpg" medium="image" />
@@ -34,7 +43,7 @@
       <title>وزارت دفاع روسیه اولین تصاویر از تبادل اسیران بین روسیه و اوکراین را منتشر کرد</title>
       <link>https://sputnikiran.github.io/news/106683-وزارت-دفاع-روسیه-اولین-تص.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106683-وزارت-دفاع-روسیه-اولین-تص.html</guid>
-      <pubDate>Wed, 30 Dec 2026 08:20:22 GMT</pubDate>
+      <pubDate>Wed, 30 Dec 2026 05:48:45 GMT</pubDate>
       <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106683.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106683.jpg" medium="image" />
@@ -43,7 +52,7 @@
       <title>سخنگوی وزارت خارجه روسیه: سفرهای خارجی زلنسکی صرفاً نمایش های تبلیغاتی با کارگردانی غربی بوده اند</title>
       <link>https://sputnikiran.github.io/news/106682-سخنگوی-وزارت-خارجه-روسیه.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106682-سخنگوی-وزارت-خارجه-روسیه.html</guid>
-      <pubDate>Wed, 30 Dec 2026 05:20:22 GMT</pubDate>
+      <pubDate>Wed, 30 Dec 2026 02:48:45 GMT</pubDate>
       <description>▫️ماریا زاخارووا، سخنگوی وزارت امور خارجه روسیه، به خبرگزاری اسپوتنیک گفت که سیاستمداران غربی مدت‌هاست به جای خدمت به شهروندان خود، به آژانس‌های بزرگ تبلیغاتی متکی هستند تا نمایش‌های سیاسی ترتیب دهند. ▫️زاخارووا به حضورهای بین‌المللی و سفرهای خارجی زلنسکی با هدف جلب حمایت، به عنوان نمونه‌های بارز و کلاسیک چنین کارزارهایی اشاره کرد. ▫️در ماه نوامبر، آرتیوم دمیتروک، نماینده پارلمان اوکراین که از کشور خارج شده است، مدعی شد که زلنسکی از سال 2022 تاکنون بیش از دو سال را در خارج از کشور سپری کرده و تن</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106682.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106682.jpg" medium="image" />
@@ -52,14 +61,14 @@
       <title>تبادل اسرا بین فدراسیون روسیه و اوکراین در مرز بلاروس و اوکراین آغاز شد</title>
       <link>https://sputnikiran.github.io/news/106681-تبادل-اسرا-بین-فدراسیون-ر.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106681-تبادل-اسرا-بین-فدراسیون-ر.html</guid>
-      <pubDate>Wed, 30 Dec 2026 02:20:22 GMT</pubDate>
+      <pubDate>Tue, 29 Dec 2026 23:48:45 GMT</pubDate>
       <description>🔹پیش از این، یک هیئت روسی به ریاست یانا لانتراتووا، کمیسر حقوق بشر در فدراسیون روسیه وارد مرز بلاروس و اوکراین شده بود. 🛰Sputnik Iran | Rubika | Bale | Web</description>
     </item>
     <item>
       <title>یک رباتِ اسکیت‌بازِ در پیست اسکیت مسکو پرش زیبایی انجام داد ولی لحظاتی بعد تعادل خود را از دست داد و نقش بر زمین شد</title>
       <link>https://sputnikiran.github.io/news/106680-یک-رباتِ-اسکیتبازِ-در-پیس.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106680-یک-رباتِ-اسکیتبازِ-در-پیس.html</guid>
-      <pubDate>Tue, 29 Dec 2026 23:20:22 GMT</pubDate>
+      <pubDate>Tue, 29 Dec 2026 20:48:45 GMT</pubDate>
       <description>🔶فردی که این ویدیو را در شبکه‌های اجتماعی منتشر کرده بود، در بخش نظرات به شوخی نوشت: «این ربات از من بهتر اسکیت می‌کند.» 🛰Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106680.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106680.jpg" medium="image" />
@@ -68,17 +77,8 @@
       <title>اتوبوس هایی با اسرای جنگی روسی و اوکراینی برای تبادل آتی به ایست بازرسی نوایا گوتا رسیدند</title>
       <link>https://sputnikiran.github.io/news/106679-اتوبوس-هایی-با-اسرای-جنگی.html</link>
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106679-اتوبوس-هایی-با-اسرای-جنگی.html</guid>
-      <pubDate>Tue, 29 Dec 2026 20:20:22 GMT</pubDate>
+      <pubDate>Tue, 29 Dec 2026 17:48:45 GMT</pubDate>
       <description>🔹هیئت های روسیه و اوکراین نشست خود را در این ایست بازرسی به پایان رساندند. 🛰Sputnik Iran | Rubika | Bale | Web</description>
-    </item>
-    <item>
-      <title>نخستین هواپیمای ترابری نظامی «ایلیوشین-</title>
-      <link>https://sputnikiran.github.io/news/106678-نخستین-هواپیمای-ترابری-نظ.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106678-نخستین-هواپیمای-ترابری-نظ.html</guid>
-      <pubDate>Tue, 29 Dec 2026 17:20:22 GMT</pubDate>
-      <description>» متعلق به نیروهای هوافضای روسیه، که حامل اسرای جنگی اوکراینی است، وارد شهر گومل شد 🔶روسیه و اوکراین در روزهای 30 و 31 دسامبر، در حال انجام یک تبادل جدید و گسترده اسرا بر اساس فرمول «700 در برابر 700» هستند. 🛰Sputnik…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106678.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106678.jpg" medium="image" />
     </item>
   </channel>
 </rss>
