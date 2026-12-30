@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 30 Dec 2026 17:48:57 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:19:59 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>پاسخ اسماعیل بقائی به اظهارات &amp;quot;مداخله‌جویانه&amp;quot; یکی از نمایندگان پارلمان انگلیس</title>
+      <link>https://sputnikiran.github.io/news/106705-پاسخ-اسماعیل-بقائی-به-اظه.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106705-پاسخ-اسماعیل-بقائی-به-اظه.html</guid>
+      <pubDate>Wed, 30 Dec 2026 18:18:00 GMT</pubDate>
+      <description>اسماعیل بقائی سخنگوی وزارت امور خارجه ایران در شبکه ایکس نوشت: موریس گلاسمن، نماینده تندروی مجلس اعیان انگلیس، خواستار خشونت و تروریسم در ایران شده است. این لفاظی‌های جنگ‌طلبانه ادامه همان سیاست مداخله‌جویانه‌ای است که انگلیس پیش‌تر با اشغال ایران در سال ۱۹۴۱ و مشارکت در کودتای ۱۹۵۳ علیه دولت ملی دکتر مصدق دنبال کرد و تلفات انسانی بی‌شمار و صدمات مادی فراوان بر ایران تحمیل نمود. آن روز با اشغال و کودتا به دنبال تعیین سرنوشت ایران بودند و امروز یک عضو مجلس اعیان آشکارا تحریک به خشونت و تروریسم می</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106705.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106705.jpg" medium="image" />
+    </item>
     <item>
       <title>روسیه آتش‌بس سال نو را در منطقه عملیات ویژه نظامی آغاز می‌کند</title>
       <link>https://sputnikiran.github.io/news/106704-روسیه-آتشبس-سال-نو-را-در.html</link>
@@ -442,15 +451,6 @@
       <description>برق فقط یک تا دو ساعت در روز…</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106648.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106648.jpg" medium="image" />
-    </item>
-    <item>
-      <title>سخنگوی سابق زلنسکی: زلنسکی از وضعیت انرژی در کی یف آگاه بوده اما مقامات برای زمستان آماده نشدند</title>
-      <link>https://sputnikiran.github.io/news/106647-سخنگوی-سابق-زلنسکی-زلنسکی.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106647-سخنگوی-سابق-زلنسکی-زلنسکی.html</guid>
-      <pubDate>Tue, 29 Dec 2026 20:18:00 GMT</pubDate>
-      <description>یولیا مندل نوشت: «نزدیک به پنج میلیون نفر در کی یف و منطقه اطراف آن یکی از بدترین قطعی‌های برق این پنجمین زمستان را تجربه می‌کنند... برق فقط یک تا دو ساعت در روز تأمین می‌شود و حمل و نقل عمومی تقریباً به طور کامل متوقف شده است.» ▫️به گفته او، میلیاردها دلار کمک خارجی هدر رفته است و مردم مجبورند «خودشان به تنهایی خود را نجات دهند». 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106647.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106647.jpg" medium="image" />
     </item>
   </channel>
 </rss>
