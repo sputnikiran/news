@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 29 Dec 2026 20:49:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:18:32 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>سپاه: انفجار دو نفتکش متخلف در شرق و غرب تنگه هرمز</title>
+      <link>https://sputnikiran.github.io/news/106650-سپاه-انفجار-دو-نفتکش-متخل.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106650-سپاه-انفجار-دو-نفتکش-متخل.html</guid>
+      <pubDate>Wed, 30 Dec 2026 05:17:00 GMT</pubDate>
+      <description>🔶روابط عمومی نیروی دریایی سپاه اعلام کرد: از بامداد امروز، دو نفتکش متخلف که در حال قاچاق نفت از مسیرهای جعلی در جنوب تنگه هرمز بودند، دچار انفجار و آتش‌سوزی شدند؛ یکی در شرق تنگه هرمز نزدیک شبه‌جزیره مسندم (عمان) و دیگری در غرب تنگه هرمز. 🔶سپاه هشدار داد پیامدهای همکاری با ارتش آمریکا در قاچاق نفت صرفاً به محل وقوع تخلف محدود نخواهد بود و ناوگان قاچاق نفت آمریکا حتی یک مایل دریایی نیز نمی‌تواند به تنگه هرمز نزدیک شود. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106650.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106650.jpg" medium="image" />
+    </item>
     <item>
       <title>سخنگوی وزارت خارجه ایران: کره‌جنوبی منتظر پیامدهای رفتارش در تنگۀ هرمز باشد</title>
       <link>https://sputnikiran.github.io/news/106649-سخنگوی-وزارت-خارجه-ایران.html</link>
@@ -448,15 +457,6 @@
       <description>ساعت فرصت داده شده تا کوبا را ترک کنند 🔸در این گزارش آمده است: «آنها 72 تا 96 ساعت فرصت دارند تا سفارت خود در هاوانا را ببندند و پس از تعلیق روابط دیپلماتیک کوبا با ایالات متحده پس از بمباران ها، آنجا را ترک کنند.» 🔸خروج می‌تواند پیچیده باشد، زیرا حریم هوایی کوبا به روی پروازهای مسافربری بسته است. در این مقاله آمده است که با توجه به این شرایط، پرسنل نظامی آمریکا آمادگی خود را برای تخلیه دیپلمات‌ها در صورت دریافت دستور تخلیه آنها اعلام کرده‌اند. 🔸دوشنبه شب، نیروهای آمریکایی به خاک کوبا حمله کر</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106581.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106581.jpg" medium="image" />
-    </item>
-    <item>
-      <title>معترضان در پاریس در جریان تظاهراتی علیه حملات آمریکا به کوبا، پرچم آمریکا را به آتش کشیدند</title>
-      <link>https://sputnikiran.github.io/news/106580-معترضان-در-پاریس-در-جریان.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106580-معترضان-در-پاریس-در-جریان.html</guid>
-      <pubDate>Mon, 28 Dec 2026 21:47:00 GMT</pubDate>
-      <description>🔶اعتراضاتی در حمایت از کوبایی‌ها در سایر شهرهای بزرگ فرانسه و همچنین در بریتانیا، آلمان، ایتالیا و هند نیز در حال برگزاری است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106580.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106580.jpg" medium="image" />
     </item>
   </channel>
 </rss>
