@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 30 Dec 2026 19:48:48 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:19:07 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>سخنرانی سنتی ولادیمیر پوتین به مناسبت سال نو میلادی را تماشا کنید&amp;</title>
+      <link>https://sputnikiran.github.io/news/106710-سخنرانی-سنتی-ولادیمیر-پوت.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106710-سخنرانی-سنتی-ولادیمیر-پوت.html</guid>
+      <pubDate>Wed, 30 Dec 2026 20:17:00 GMT</pubDate>
+      <description>; &amp;nbsp; ▫️ساعت 00:00 اول ژانویه 2027 به وقت تهران در وبسایت و کانال تلگرامی اسپوتنیک وب‌سایت: https://spnfa.ir &amp;nbsp; تلگرام: https://t.me/ir_sputnik &amp;nbsp; 👉 سخنرانی رئیس جمهور روسیه&amp;nbsp; خطاب به ملت را از دست ندهید. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106710.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106710.jpg" medium="image" />
+    </item>
     <item>
       <title>یک مسابقه فوتبال در سومالی با حمله مسلحانه متوقف و یک بازیکن به ضرب گلوله کشته شد</title>
       <link>https://sputnikiran.github.io/news/106709-یک-مسابقه-فوتبال-در-سومال.html</link>
@@ -442,15 +451,6 @@
       <description>نفر زیر بهمن 🔶شبکه تلویزیونی هند گزارش داد در نتیجه شدیدترین بارش‌های برف در شمال هند، چندین نفر جان باختند و صدها نفر نیز ناچار شدند از مناطق مسدودشده تخلیه شوند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106653.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106653.jpg" medium="image" />
-    </item>
-    <item>
-      <title>کرملین: روسیه تلاشی برای تأثیرگذاری بر تصمیم ماسک در خصوص «استارلینک» برای اوکراین انجام نداده است</title>
-      <link>https://sputnikiran.github.io/news/106652-کرملین-روسیه-تلاشی-برای-ت.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106652-کرملین-روسیه-تلاشی-برای-ت.html</guid>
-      <pubDate>Wed, 30 Dec 2026 05:47:00 GMT</pubDate>
-      <description>🔶دمیتری پسکوف، سخنگوی کرملین، گفت: «از جانب روسیه هرگز چنین تلاش‌هایی صورت نگرفته است. ماسک بارها تأکید کرده که استارلینک یک پروژه غیرنظامی است.» 🔶ماسک پیش‌تر اوکراین را به نقض توافق‌نامه‌های مربوط به استارلینک متهم کرده بود. او اظهار داشت که سامانه‌های غیرنظامی برای عملیات نظامی تهاجمی در نظر گرفته نشده‌اند و کی‌یف عمداً از این شرایط تخطی کرده است. 🔶در همین حال، ارتش اوکراین اعلام کرده است که اختلال در خدمات ارتباطات ماهواره‌ای، تأثیر شدیدی بر عملکرد پهپادها (وسایل پرنده بدون سرنشین) گذاشته </description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106652.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106652.jpg" medium="image" />
     </item>
   </channel>
 </rss>
