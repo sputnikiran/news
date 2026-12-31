@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 31 Dec 2026 13:48:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:18:44 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>تجمع ونزوئلایی‌ها در همبستگی با کوبا در پی حملات هوایی ایالات متحده</title>
+      <link>https://sputnikiran.github.io/news/106746-تجمع-ونزوئلاییها-در-همبست.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106746-تجمع-ونزوئلاییها-در-همبست.html</guid>
+      <pubDate>Thu, 31 Dec 2026 14:18:00 GMT</pubDate>
+      <description>▫️احزاب سیاسی، جنبش‌های اجتماعی و شهروندان ونزوئلایی در برابر سفارت کوبا در کاراکاس گرد هم آمدند تا تجاوز نظامی ایالات متحده علیه این کشور جزیره‌ای را محکوم کنند. ▫️معترضان با در دست داشتن پرچم‌های کوبا و ونزوئلا، خواستار اتحاد و احترام به حاکمیت کوبا شدند. ▫️این تجمع در پی حمله ایالات متحده به کوبا در 28 دسامبر صورت می‌گیرد؛ رویدادی که تقریباً یک سال پس از بازداشت نیکلاس مادورو، رئیس‌جمهور ونزوئلا، توسط نیروهای آمریکایی رخ می‌دهد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106746.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106746.jpg" medium="image" />
+    </item>
     <item>
       <title>آغاز جشن‌های سال نو</title>
       <link>https://sputnikiran.github.io/news/106744-آغاز-جشنهای-سال-نو.html</link>
@@ -452,15 +461,6 @@
       <description>▫️سال 2026 که رو به پایان است، برای ایران دوران آزمون‌های بسیار دشوار، تحولات تاریخی و تغییرات مهم فناورانه و اجتماعی بود. از تغییر در رأس قدرت و رویارویی نظامی با ایالات متحده گرفته تا پرتاب‌های فضایی و حقوق جدید برای زنان — همه این موارد در فهرست 5 نقطه عطف برتر امسال برای ایران از نگاه اسپوتنیک ایران گردآوری شده است. 1️⃣ جنگ مستقیم با آمریکا و اسرائیل ▫️در اواخر فوریه 2026، آمریکا و اسرائیل تجاوز نظامی گسترده‌ای را علیه ایران آغاز کردند و به زیرساخت‌های نظامی، هسته‌ای و انرژی این کشور حمله کر</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106684.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106684.jpg" medium="image" />
-    </item>
-    <item>
-      <title>وزارت دفاع روسیه اولین تصاویر از تبادل اسیران بین روسیه و اوکراین را منتشر کرد</title>
-      <link>https://sputnikiran.github.io/news/106683-وزارت-دفاع-روسیه-اولین-تص.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106683-وزارت-دفاع-روسیه-اولین-تص.html</guid>
-      <pubDate>Wed, 30 Dec 2026 13:48:00 GMT</pubDate>
-      <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106683.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106683.jpg" medium="image" />
     </item>
   </channel>
 </rss>
