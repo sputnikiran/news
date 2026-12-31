@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:18:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 20:48:48 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>پوتین با ایمان به روسیه و مردمش به استقبال سال</title>
+      <link>https://sputnikiran.github.io/news/106769-پوتین-با-ایمان-به-روسیه-و.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106769-پوتین-با-ایمان-به-روسیه-و.html</guid>
+      <pubDate>Thu, 31 Dec 2026 20:47:00 GMT</pubDate>
+      <description>می‌رود 💬رئیس‌جمهور روسیه در پیام سال نو خود، از شهروندان به خاطر اتحاد، میهن‌دوستی و تعهد تزلزل‌ناپذیرشان به میهن قدردانی کرد و نسبت به توانایی ملت برای دستیابی مشترک به اهدافشان ابراز اطمینان نمود. ▫️پوتین گفت: «پیش از هر چیز، ما به خودمان، به نیروی خود و به میهن مان ایمان داریم.» 🟠رئیس‌جمهور همچنین با ادای احترام ویژه به نظامیان روس، از شجاعت و فداکاری آنان در دفاع از کشور تشکر کرد. ▫️پوتین اظهار داشت: «ما به شما افتخار می‌کنیم و اقدامات قهرمانانه‌تان را ارج می‌نهیم. می‌دانیم که با هم پیروز </description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106769.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106769.jpg" medium="image" />
+    </item>
     <item>
       <title>جنگل مسحورکننده استان هیلونگ‌جیانگ چین</title>
       <link>https://sputnikiran.github.io/news/106768-جنگل-مسحورکننده-استان-هیل.html</link>
@@ -452,15 +461,6 @@
       <description>اسماعیل بقائی سخنگوی وزارت امور خارجه ایران در شبکه ایکس نوشت: موریس گلاسمن، نماینده تندروی مجلس اعیان انگلیس، خواستار خشونت و تروریسم در ایران شده است. این لفاظی‌های جنگ‌طلبانه ادامه همان سیاست مداخله‌جویانه‌ای است که انگلیس پیش‌تر با اشغال ایران در سال ۱۹۴۱ و مشارکت در کودتای ۱۹۵۳ علیه دولت ملی دکتر مصدق دنبال کرد و تلفات انسانی بی‌شمار و صدمات مادی فراوان بر ایران تحمیل نمود. آن روز با اشغال و کودتا به دنبال تعیین سرنوشت ایران بودند و امروز یک عضو مجلس اعیان آشکارا تحریک به خشونت و تروریسم می</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106705.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106705.jpg" medium="image" />
-    </item>
-    <item>
-      <title>روسیه آتش‌بس سال نو را در منطقه عملیات ویژه نظامی آغاز می‌کند</title>
-      <link>https://sputnikiran.github.io/news/106704-روسیه-آتشبس-سال-نو-را-در.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106704-روسیه-آتشبس-سال-نو-را-در.html</guid>
-      <pubDate>Wed, 30 Dec 2026 17:48:00 GMT</pubDate>
-      <description>▫️دومین آتش‌بس از سه آتش‌بس تعطیلات که به دستور ولادیمیر پوتین، رئیس‌جمهور روسیه اعلام شده است، امروز رأس ساعت 9:01 شب به وقت گرینویچ (GMT) اجرایی می‌شود و به مدت 48 ساعت ادامه خواهد داشت. ▫️در مرحله اول — از ساعت 9:01 شب به وقت گرینویچ در تاریخ 23 دسامبر تا ساعت 9:01 شب به وقت گرینویچ در تاریخ 25 دسامبر — وزارت دفاع روسیه 5,924 مورد نقض آتش‌بس از سوی اوکراین را ثبت کرد و اعلام نمود که نیروهای روسیه ضمن پاسخ دادن به حملات، به آتش‌بس پایبند بوده‌اند. ▫️مرحله سوم، که هم‌زمان با عید کریسمس ارتدکس ا</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106704.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106704.jpg" medium="image" />
     </item>
   </channel>
 </rss>
