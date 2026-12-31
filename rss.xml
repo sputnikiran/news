@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:48:58 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:18:39 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>شانس یا مهارت؟ راننده‌ای در مکزیک از یک حادثه فاجعه‌بار جان سالم به در برد</title>
+      <link>https://sputnikiran.github.io/news/106756-شانس-یا-مهارت؟-رانندهای-د.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106756-شانس-یا-مهارت؟-رانندهای-د.html</guid>
+      <pubDate>Thu, 31 Dec 2026 16:17:00 GMT</pubDate>
+      <description>▫️در ایالت پوئبلا، واقع در مرکز مکزیک، راننده‌ای هنگام تلاش برای عبور از روی ریل‌های راه‌آهن، در یک قدمی برخورد با قطار قرار گرفت. قطار تنها تماس مختصری با خودرو پیدا کرد و خوشبختانه آسیب جدی‌ به بار نیامد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106756.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106756.jpg" medium="image" />
+    </item>
     <item>
       <title>کشف و خنثی سازی</title>
       <link>https://sputnikiran.github.io/news/106755-کشف-و-خنثی-سازی.html</link>
@@ -452,15 +461,6 @@
       <description>▫️اوشاکوف، دستیار پوتین ضمن اعلام این مطلب افزود این مذاکرات با مشارکت مذاکره‌کنندگان آمریکایی انجام خواهد شد. ▫️دستیار ریاست جمهوری درباره تماس تلفنی بین رهبران روسیه و آمریکا همچنین چنین گفت: ▫️اولین آتش‌بس تحت توافق روسیه و آمریکا موفقیت‌آمیز بود، اگرچه بدون نقض از سوی اوکراین نبود. ▫️پوتین و ترامپ به طور مثبت درباره توافقات بین روسیه و اوکراین در مورد تبادل گسترده اسیران نظامی بحث کردند. ▫️پوتین از تلاش‌های دولت ترامپ برای یافتن راه‌حل‌هایی برای مناقشه اوکراین تمجید کرد. ▫️در طول مکالمه آنها</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106694.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106694.jpg" medium="image" />
-    </item>
-    <item>
-      <title>حمله پهپادی به یک اتوبوس در شهر طرابلس واقع در شمال لبنان</title>
-      <link>https://sputnikiran.github.io/news/106693-حمله-پهپادی-به-یک-اتوبوس.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106693-حمله-پهپادی-به-یک-اتوبوس.html</guid>
-      <pubDate>Wed, 30 Dec 2026 15:47:00 GMT</pubDate>
-      <description>▫️به گزارش رسانه‌های لبنانی، این وسیله نقلیه در بزرگراهی در حال حرکت به سمت بندر شهر مورد حمله قرار گرفت و پس از آن آتش گرفت. هنوز گزارشی از تلفات جانی منتشر نشده است (عکس‌ها و ویدیوها در رسانه‌های…</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106693.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106693.jpg" medium="image" />
     </item>
   </channel>
 </rss>
