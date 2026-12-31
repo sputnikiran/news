@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:48:48 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:18:55 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>سال</title>
+      <link>https://sputnikiran.github.io/news/106770-سال.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106770-سال.html</guid>
+      <pubDate>Thu, 31 Dec 2026 21:18:00 GMT</pubDate>
+      <description>از نگاه هوش مصنوعی &amp;nbsp; ▫️از تحولات ژئوپلیتیک و درگیری‌های نظامی گرفته تا پیشرفت‌های فناورانه و رویدادهای ورزشی جهانی؛ این‌گونه است که هوش مصنوعی سال 2026 را به یاد می‌آورد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106770.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106770.jpg" medium="image" />
+    </item>
     <item>
       <title>پوتین با ایمان به روسیه و مردمش به استقبال سال</title>
       <link>https://sputnikiran.github.io/news/106769-پوتین-با-ایمان-به-روسیه-و.html</link>
@@ -452,15 +461,6 @@
       <description>▫️دکتر عماد آبشناس، تحلیلگر سیاسی می گوید: بسیاری سوال می کنند ایران تا کی می تواند در مقابل محاصره دریایی و تحریم های آمریکا دوام بیاورد؟ اما شاید سوال صحیح این باشد که آمریکا تا کی می تواند ادامه دهد. ▫️طبق برآوردها محاصره دریایی ایران چیزی حدود روزی 100 میلیون دلار برای آمریکا هزینه دارد، آیا با روی کار آمدن کنگره جدید باز هم نمایندگان کنگره موافق خواهند بود روزی صد میلیون دلار از جیب مالیات دهندگان آمریکایی خرج شود؟ 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106706.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106706.jpg" medium="image" />
-    </item>
-    <item>
-      <title>پاسخ اسماعیل بقائی به اظهارات &amp;quot;مداخله‌جویانه&amp;quot; یکی از نمایندگان پارلمان انگلیس</title>
-      <link>https://sputnikiran.github.io/news/106705-پاسخ-اسماعیل-بقائی-به-اظه.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106705-پاسخ-اسماعیل-بقائی-به-اظه.html</guid>
-      <pubDate>Wed, 30 Dec 2026 18:18:00 GMT</pubDate>
-      <description>اسماعیل بقائی سخنگوی وزارت امور خارجه ایران در شبکه ایکس نوشت: موریس گلاسمن، نماینده تندروی مجلس اعیان انگلیس، خواستار خشونت و تروریسم در ایران شده است. این لفاظی‌های جنگ‌طلبانه ادامه همان سیاست مداخله‌جویانه‌ای است که انگلیس پیش‌تر با اشغال ایران در سال ۱۹۴۱ و مشارکت در کودتای ۱۹۵۳ علیه دولت ملی دکتر مصدق دنبال کرد و تلفات انسانی بی‌شمار و صدمات مادی فراوان بر ایران تحمیل نمود. آن روز با اشغال و کودتا به دنبال تعیین سرنوشت ایران بودند و امروز یک عضو مجلس اعیان آشکارا تحریک به خشونت و تروریسم می</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106705.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106705.jpg" medium="image" />
     </item>
   </channel>
 </rss>
