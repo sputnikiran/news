@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 31 Dec 2026 16:18:39 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:48:42 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>بهمن مرگبار در هند؛ نابودی یک روستای دورافتاده،</title>
+      <link>https://sputnikiran.github.io/news/106757-بهمن-مرگبار-در-هند؛-نابود.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106757-بهمن-مرگبار-در-هند؛-نابود.html</guid>
+      <pubDate>Thu, 31 Dec 2026 16:47:00 GMT</pubDate>
+      <description>کشته و صدها مفقودی ▫️چند روز پیش، بهمنی در دره‌ای در منطقه «گورز» واقع در کشمیر تحت کنترل هند، یک روستا را درنوردید. از آنجا که این منطقه به دلیل بارش‌های بی‌سابقه برف کاملاً منزوی شده بود، سایر نقاط کشور از وقوع این فاجعه بی‌خبر ماندند؛ تا اینکه سرانجام در روز پنج‌شنبه، 31 دسامبر بازماندگان موفق شدند خود را به روستایی در آن نزدیکی برسانند. ▫️ تاکنون مرگ 65 نفر تأیید شده و صدها تن از ساکنان نیز در شمار «مفقودشدگان» قرار دارند. پس از آنکه نیروهای امدادی اجساد قربانیان را پیدا کنند یا آن‌ها را در </description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106757.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106757.jpg" medium="image" />
+    </item>
     <item>
       <title>شانس یا مهارت؟ راننده‌ای در مکزیک از یک حادثه فاجعه‌بار جان سالم به در برد</title>
       <link>https://sputnikiran.github.io/news/106756-شانس-یا-مهارت؟-رانندهای-د.html</link>
@@ -452,15 +461,6 @@
       <description>▫️اوشاکوف، دستیار پوتین ضمن اعلام این مطلب افزود این مذاکرات با مشارکت مذاکره‌کنندگان آمریکایی انجام خواهد شد. ▫️دستیار ریاست جمهوری درباره تماس…</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106695.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106695.jpg" medium="image" />
-    </item>
-    <item>
-      <title>توافق پوتین و ترامپ در مورد دور جدیدی از مذاکرات در خصوص حل و فصل بحران اوکراین در ماه ژانویه در امارات</title>
-      <link>https://sputnikiran.github.io/news/106694-توافق-پوتین-و-ترامپ-در-مو.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106694-توافق-پوتین-و-ترامپ-در-مو.html</guid>
-      <pubDate>Wed, 30 Dec 2026 15:47:00 GMT</pubDate>
-      <description>▫️اوشاکوف، دستیار پوتین ضمن اعلام این مطلب افزود این مذاکرات با مشارکت مذاکره‌کنندگان آمریکایی انجام خواهد شد. ▫️دستیار ریاست جمهوری درباره تماس تلفنی بین رهبران روسیه و آمریکا همچنین چنین گفت: ▫️اولین آتش‌بس تحت توافق روسیه و آمریکا موفقیت‌آمیز بود، اگرچه بدون نقض از سوی اوکراین نبود. ▫️پوتین و ترامپ به طور مثبت درباره توافقات بین روسیه و اوکراین در مورد تبادل گسترده اسیران نظامی بحث کردند. ▫️پوتین از تلاش‌های دولت ترامپ برای یافتن راه‌حل‌هایی برای مناقشه اوکراین تمجید کرد. ▫️در طول مکالمه آنها</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106694.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106694.jpg" medium="image" />
     </item>
   </channel>
 </rss>
