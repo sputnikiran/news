@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:18:23 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:48:43 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>عراقچی: دشمنان ما را تهدید نکنند/ برای جنگ آماده‌ایم، آماده‌تر از هر زمان دیگر و با توانمندی‌هایی که شما را شگفت‌زده خواهد کرد</title>
+      <link>https://sputnikiran.github.io/news/106727-عراقچی-دشمنان-ما-را-تهدید.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106727-عراقچی-دشمنان-ما-را-تهدید.html</guid>
+      <pubDate>Thu, 31 Dec 2026 08:48:00 GMT</pubDate>
+      <description>💬وزیر امور خارجه ایران: دشمنان سال گذشته در همین مکان صدای کودکان بی‌گناه میناب را خاموش کردند، اما به اهداف خود نرسیدند. حمله به مدرسه میناب نتوانست میل به آموختن را از ایران بگیرد و ترور دانشمندان نیز دانش را از میان نبرد. 💬ایران با تکیه بر ریشه‌های تمدنی و اراده ملت خود، از تهدیدها و توطئه‌ها عبور خواهد کرد. 💬ایران پیش از تهدیدهای شما بوده و پس از شما نیز با همان نام و هویت باقی خواهد ماند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106727.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106727.jpg" medium="image" />
+    </item>
     <item>
       <title>مشاور دولت آلمان: برنامه مالی آلمان تا سال</title>
       <link>https://sputnikiran.github.io/news/106726-مشاور-دولت-آلمان-برنامه-م.html</link>
@@ -448,15 +457,6 @@
       <description>خودروی نظامی اوکراین از آغاز عملیات ویژه ⚔️وزارت دفاع روسیه از پیشرفت‌های ارضی جدید و تلفات سنگین اوکراین خبر داد: ⚔️کنترل بر شهرک «رِوُلیوتسیونویه» در منطقه «چوگویف»، برای گروه رزمی «سِوِر» (شمال) روسیه یک سرپل تاکتیکی در کرانه چپ مخزن آبی «پچِنِژسکویه» ایجاد کرده و دسترسی به مسیرهای لجستیکی مجاور را فراهم می‌آورد. ⚔️ پدافند هوایی: سامانه‌های پدافند هوایی روسیه دو فروند موشک دوربرد «نپتون» اوکراین را سرنگون کردند. ⚔️ تلفات اوکراین: حدود 1030 نفر از نیروهای اوکراینی در تمامی مناطق تحت مسئولیت گر</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106669.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106669.jpg" medium="image" />
-    </item>
-    <item>
-      <title>کارشناس: نیاز جهان به یک ساختار جدید جهانی</title>
-      <link>https://sputnikiran.github.io/news/106668-کارشناس-نیاز-جهان-به-یک-س.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106668-کارشناس-نیاز-جهان-به-یک-س.html</guid>
-      <pubDate>Wed, 30 Dec 2026 10:17:00 GMT</pubDate>
-      <description>🗣دکتر عماد آبشناس ، تحلیلگر مسائل سیاسی به اسپوتنیک: یک بار دیگر شورای امنیت سازمان ملل ثابت کرد فلج شده و علیرغم اینکه همه اعضای دائم غیر از آمریکا حمله واشنگتن به کوبا را محکوم کرده بودند و تقریبا کل جهان آن را غیر قانونی و توجیه ناپذیر دانسته اما شورای امنیت نتوانست در مقابل اقدام غیر قانونی آمریکا کاری از پیش ببرد. 🔶این ماجرا همه را بر این می دارد که به فکر بیافتند نظم قبلی دیگر نمی تواند صلح و امنیت جهانی را برقرار کند و نیاز است که ساختار جدید جهانی مبتنی بر چند قطبی ایجاد شود. 🛰Sputnik</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106668.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106668.jpg" medium="image" />
     </item>
   </channel>
 </rss>
