@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:18:35 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:48:30 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>چگونه روسیه در سال</title>
+      <link>https://sputnikiran.github.io/news/106742-چگونه-روسیه-در-سال.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106742-چگونه-روسیه-در-سال.html</guid>
+      <pubDate>Thu, 31 Dec 2026 12:47:00 GMT</pubDate>
+      <description>نقشه میدان نبرد را تغییر داد ▫️نیروهای مسلح روسیه با تصرف بیش از 8300 کیلومتر مربع از اراضی و آزادسازی افزون بر 300 سکونتگاه، ضمن حفظ ابتکار عمل راهبردی، تقریباً تمام منطقه دونباس را تحت کنترل خود درآوردند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106742.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106742.jpg" medium="image" />
+    </item>
     <item>
       <title>گزارش: نخست‌وزیر پیشین بنگلادش در آستانه بازگشت به بنگلادش/ تنش‌های سیاسی افزایش یافته است</title>
       <link>https://sputnikiran.github.io/news/106741-گزارش-نخستوزیر-پیشین-بنگل.html</link>
@@ -450,15 +459,6 @@
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106681-تبادل-اسرا-بین-فدراسیون-ر.html</guid>
       <pubDate>Wed, 30 Dec 2026 13:48:00 GMT</pubDate>
       <description>🔹پیش از این، یک هیئت روسی به ریاست یانا لانتراتووا، کمیسر حقوق بشر در فدراسیون روسیه وارد مرز بلاروس و اوکراین شده بود. 🛰Sputnik Iran | Rubika | Bale | Web</description>
-    </item>
-    <item>
-      <title>یک رباتِ اسکیت‌بازِ در پیست اسکیت مسکو پرش زیبایی انجام داد ولی لحظاتی بعد تعادل خود را از دست داد و نقش بر زمین شد</title>
-      <link>https://sputnikiran.github.io/news/106680-یک-رباتِ-اسکیتبازِ-در-پیس.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106680-یک-رباتِ-اسکیتبازِ-در-پیس.html</guid>
-      <pubDate>Wed, 30 Dec 2026 13:17:00 GMT</pubDate>
-      <description>🔶فردی که این ویدیو را در شبکه‌های اجتماعی منتشر کرده بود، در بخش نظرات به شوخی نوشت: «این ربات از من بهتر اسکیت می‌کند.» 🛰Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106680.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106680.jpg" medium="image" />
     </item>
   </channel>
 </rss>
