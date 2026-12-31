@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 31 Dec 2026 07:48:24 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:18:23 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>مشاور دولت آلمان: برنامه مالی آلمان تا سال</title>
+      <link>https://sputnikiran.github.io/news/106726-مشاور-دولت-آلمان-برنامه-م.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106726-مشاور-دولت-آلمان-برنامه-م.html</guid>
+      <pubDate>Thu, 31 Dec 2026 08:17:00 GMT</pubDate>
+      <description>با کسری بیش از 100 میلیارد یورویی مواجه است 🔸آخیم تروگر، عضو شورای کارشناسان اقتصادی (&amp;quot;شورای خردمندان&amp;quot;) در دولت آلمان، اظهار داشت که آلمان در سال‌های آینده به دلیل کسری بودجه چند میلیارد یورویی فدرال، با افزایش اجتناب‌ناپذیر بار مالیاتی بر مردم روبرو خواهد شد. 🔸پیش از این، لارس کلینگبیل، وزیر دارایی آلمان، ادر مورد پیامدهای کسری بودجه این کشور صحبت کرد. 🔸وی خاطرنشان کرد که هنگام تهیه بودجه فدرال 2027، مقامات آلمانی در بستن کسری 30 میلیارد یورویی با مشکل بزرگی روبرو بودند. با این حال</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106726.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106726.jpg" medium="image" />
+    </item>
     <item>
       <title>زاخارووا: روسیه پیشنهاد می‌کند که ایالات متحده و دیگر کشورهای فضایی از استقرار سلاح در فضا خودداری کنند</title>
       <link>https://sputnikiran.github.io/news/106725-زاخارووا-روسیه-پیشنهاد-می.html</link>
@@ -448,13 +457,6 @@
       <description>🗣دکتر عماد آبشناس ، تحلیلگر مسائل سیاسی به اسپوتنیک: یک بار دیگر شورای امنیت سازمان ملل ثابت کرد فلج شده و علیرغم اینکه همه اعضای دائم غیر از آمریکا حمله واشنگتن به کوبا را محکوم کرده بودند و تقریبا کل جهان آن را غیر قانونی و توجیه ناپذیر دانسته اما شورای امنیت نتوانست در مقابل اقدام غیر قانونی آمریکا کاری از پیش ببرد. 🔶این ماجرا همه را بر این می دارد که به فکر بیافتند نظم قبلی دیگر نمی تواند صلح و امنیت جهانی را برقرار کند و نیاز است که ساختار جدید جهانی مبتنی بر چند قطبی ایجاد شود. 🛰Sputnik</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106668.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106668.jpg" medium="image" />
-    </item>
-    <item>
-      <title>هیئت روسی به سرپرستی لانتراتووا برای تبادل اسرا با اوکراین وارد فرودگاه گومل شد</title>
-      <link>https://sputnikiran.github.io/news/106667-هیئت-روسی-به-سرپرستی-لانت.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106667-هیئت-روسی-به-سرپرستی-لانت.html</guid>
-      <pubDate>Wed, 30 Dec 2026 09:47:00 GMT</pubDate>
-      <description>▫️ روز 15 دسامبر، تبادل اسرا در گومل، بلاروس انجام شد. 500 نفر ازاسرای روسیه و اوکراین به کشورهای خود بازگشتند. یک هیئت آمریکایی، شامل استیو ویتکاف، جارد کوشنر و جان کول، فرستادگان…</description>
     </item>
   </channel>
 </rss>
