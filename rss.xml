@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 31 Dec 2026 10:48:50 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:18:33 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>گروشکو: غرب روی فرسودگی روسیه شرط‌بندی می‌کند</title>
+      <link>https://sputnikiran.github.io/news/106736-گروشکو-غرب-روی-فرسودگی-رو.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106736-گروشکو-غرب-روی-فرسودگی-رو.html</guid>
+      <pubDate>Thu, 31 Dec 2026 11:17:00 GMT</pubDate>
+      <description>🛰الکساندر گروشکو، معاون وزیر امور خارجه روسیه، در مصاحبه با ریانووستی اظهار داشت که غرب خطر تبدیل شدن درگیری اوکراین به یک رویارویی نظامی مستقیم با روسیه را نادیده می‌گیرد. 🛰وی تأکید کرد که این دقیقاً همان چیزی است که در متن مکالمه تلفنی بین امانوئل مکرون، رئیس جمهور فرانسه، و آنتونی برنهام، نخست وزیر بریتانیا، مورد بحث قرار گرفته است. الکساندر گروشکو خاطرنشان کرد: &amp;quot;این مسیری بسیار خطرناک است که مملو از عواقب فاجعه‌بار برای امنیت قاره اروپا است.&amp;quot; 🛰پیش از این، متن مکالمه بین مکرون و </description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106736.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106736.jpg" medium="image" />
+    </item>
     <item>
       <title>رسانه‌های لبنان: هواداران حزب‌الله جاده‌های میدان ریاض الصلح و همچنین خیابان‌های حمرا و مساریف در مرکز بیروت را مسدود کردند</title>
       <link>https://sputnikiran.github.io/news/106733-رسانههای-لبنان-هواداران-ح.html</link>
@@ -448,15 +457,6 @@
       <description>🔹مؤسسه تحقیقات فضایی آکادمی علوم روسیه گزارش داد: ظاهراً این انفجار بر اثر شراره‌ها ایجاد نشده بود. یک زبانه بزرگ خورشیدی آن را راه انداخت که تعادل خود را از دست داد، به فضا رفت و توده‌های بزرگی از ماده را با خود برد. 🔹طبق محاسبات، این پرتاب پلاسما بر روی زمین تأثیر نمی گذارد. طوفان های مغناطیسی برای سال جدید پیش بینی نشده است. 🛰Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106677.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106677.jpg" medium="image" />
-    </item>
-    <item>
-      <title>نظرسنجی: آمریکایی‌ها مخالف اعزام نیروی زمینی آمریکا به کوبا هستند</title>
-      <link>https://sputnikiran.github.io/news/106676-نظرسنجی-آمریکاییها-مخالف.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106676-نظرسنجی-آمریکاییها-مخالف.html</guid>
-      <pubDate>Wed, 30 Dec 2026 12:17:00 GMT</pubDate>
-      <description></description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106676.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106676.jpg" medium="image" />
     </item>
   </channel>
 </rss>
