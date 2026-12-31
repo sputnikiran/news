@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:48:47 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:18:33 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>رسانه بلاروسی: دو فروند هواپیمای ایل-</title>
+      <link>https://sputnikiran.github.io/news/106732-رسانه-بلاروسی-دو-فروند-هو.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106732-رسانه-بلاروسی-دو-فروند-هو.html</guid>
+      <pubDate>Thu, 31 Dec 2026 10:17:00 GMT</pubDate>
+      <description>روسی حامل اسیران اوکراینی در گومل فرود آمدند ▫️مرحله دوم تبادل اسیران پیش از سال نو بین روسیه و اوکراین، بر اساس فرمول «350 در برابر 350»، امروز در بلاروس برگزار خواهد شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106732.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106732.jpg" medium="image" />
+    </item>
     <item>
       <title>بهدار، کارشناس سیاسی ایران به اسپوتنیک: نهم دی ماه یکی از تاریخ‌های تاثیرگذار در سرگذشت کشور ما است</title>
       <link>https://sputnikiran.github.io/news/106731-بهدار،-کارشناس-سیاسی-ایرا.html</link>
@@ -448,15 +457,6 @@
       <description>🛢در سال 2026، کشورهای واردکننده انرژی 680 میلیارد دلار هزینه اضافی بابت سوخت پرداخت کردند. 🛢جزئیات این هزینه‌های اضافی خالص را به تفکیک کشورها در این داده نمایی اسپوتنیک مشاهده کنید. #داده_نمایی 🛰Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106675.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106675.jpg" medium="image" />
-    </item>
-    <item>
-      <title>طوفان برف در آمریکا جان</title>
-      <link>https://sputnikiran.github.io/news/106673-طوفان-برف-در-آمریکا-جان.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106673-طوفان-برف-در-آمریکا-جان.html</guid>
-      <pubDate>Wed, 30 Dec 2026 11:17:00 GMT</pubDate>
-      <description>نفر را گرفت 🌩در ویرجینیا، 4 نفر قربانی این پدیده شدند: 2 نفر در تصادف رانندگی جان باختند و 2 نفر دیگر بر اثر سقوط درختان کشته شدند. ❄️در نیویورک و ویرجینیای غربی نیز سقوط درختان به مرگ 2 نفر منجر شد. ❄️طوفان با بارش‌های سنگین برف و وزش باد تا 120 کیلومتر بر ساعت همراه بود. ارتفاع پوشش برف در ویرجینیا و ویرجینیای غربی از 60 سانتی‌متر فراتر رفت. 😊بیش از 350 هزار مصرف‌کننده از ویرجینیا تا ایالت مِین برق خود را از دست دادند. 🛰Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106673.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106673.jpg" medium="image" />
     </item>
   </channel>
 </rss>
