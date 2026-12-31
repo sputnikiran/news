@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 31 Dec 2026 18:48:50 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:18:47 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>اخبار مهم جهان تا شبانگاه</title>
+      <link>https://sputnikiran.github.io/news/106766-اخبار-مهم-جهان-تا-شبانگاه.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106766-اخبار-مهم-جهان-تا-شبانگاه.html</guid>
+      <pubDate>Thu, 31 Dec 2026 19:17:00 GMT</pubDate>
+      <description>دسامبر ▫️پوتین سال 2027 را سال کارگر در روسیه اعلام کرد ▫️وزارت دفاع روسیه: در 31 دسامبر، 350 سرباز روسی از سرزمین‌های تحت کنترل رژیم کی یف بازگردانده شدند ▫️گروشکو: غرب روی فرسودگی روسیه شرط‌بندی می‌کند ▫️رسانه‌های لبنان: هواداران حزب‌الله جاده‌هایی را در غرب، شرق و جنوب بیروت مسدود کردند ▫️تجمع ونزوئلایی‌ها در همبستگی با کوبا در پی حملات هوایی ایالات متحده ▫️واکنش عراقچی به تهدیدات اخیر : هرگونه تهدید از سوی ایالات متحده، بی‌تردید متوجه کل منطقه می‌شود 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106766.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106766.jpg" medium="image" />
+    </item>
     <item>
       <title>سال دیپلماسی پوتین در عرصه جهانی</title>
       <link>https://sputnikiran.github.io/news/106765-سال-دیپلماسی-پوتین-در-عرص.html</link>
@@ -452,15 +461,6 @@
       <description>▫️نماینده ایران در سازمان ملل در نیویورک در دیدار با آنتونیو گوترش در آخرین روزهای کاری وی به عنوان دبیرکل سازمان ملل فرش دستباف ایرانی با تصویر دبیرکل را به وی تقدیم کرد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106702.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106702.jpg" medium="image" />
-    </item>
-    <item>
-      <title>یحیی سریع: ما چهار عملیات نظامی با کیفیت بالا در عمق خاک عربستان انجام دادیم</title>
-      <link>https://sputnikiran.github.io/news/106701-یحیی-سریع-ما-چهار-عملیات.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106701-یحیی-سریع-ما-چهار-عملیات.html</guid>
-      <pubDate>Wed, 30 Dec 2026 16:47:00 GMT</pubDate>
-      <description>سخنگوی نیروهای مسلح وابسته به جنبش انصارالله یمن افزود: ▫️اولین عملیات، نیروگاهی را که تأسیسات مهمی را در ریاض تأمین می‌کرد، هدف قرار داد؛ هدف عملیات با موفقیت محقق شد. ▫️عملیات دوم، بندر جده را هدف قرار داد که از طریق آن سلاح‌های مورد استفاده علیه مردم ما تأمین می‌شود؛ این حمله دقیق بود و به تأسیسات مربوطه خسارت وارد کرد. ▫️عملیات سوم، بندر اقتصادی جیزان را هدف قرار داد که «دشمن سعودی» از آن برای اهداف نظامی علیه مردم ما استفاده می‌کند؛ یک نفتکش واقع در آنجا نیز مورد حمله قرار گرفت. ▫️عملیات چه</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106701.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106701.jpg" medium="image" />
     </item>
   </channel>
 </rss>
