@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 01 Jan 2027 14:48:44 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:19:13 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>دانشمندان روسیه، آزمایش مقاومت آنتی‌بیوتیکی را از چند روز به</title>
+      <link>https://sputnikiran.github.io/news/106806-دانشمندان-روسیه،-آزمایش-م.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106806-دانشمندان-روسیه،-آزمایش-م.html</guid>
+      <pubDate>Fri, 01 Jan 2027 15:17:00 GMT</pubDate>
+      <description>دقیقه کاهش می‌دهد 🔸 محققان روسی در دانشگاه ایالتی لومونوسوف مسکو و موسسات همکار، یک آزمایش تشخیصی سریع توسعه داده‌اند که می‌تواند به پزشکان کمک کند تا آنتی‌بیوتیک‌های مؤثر را بدون انتظار چند روزه برای نتایج آزمایشگاهی انتخاب کنند. 🔸 غشایی پوشیده از نانوذرات نقره، سیگنال‌های نوری را تقویت می‌کند، بنابراین این آزمایش می‌تواند تنها 500 سلول باکتریایی در هر میلی‌لیتر را تشخیص دهد - غلظت‌هایی 20 تا 200 برابر کمتر از غلظت‌های مورد نیاز سایر روش‌های تشخیصی. 🔸 باکتری‌ها در معرض یک آنتی‌بیوتیک و یک رن</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106806.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106806.jpg" medium="image" />
+    </item>
     <item>
       <title>اعتراضات ضد دولتی در شب سال نو در آلبانی</title>
       <link>https://sputnikiran.github.io/news/106801-اعتراضات-ضد-دولتی-در-شب-س.html</link>
@@ -452,15 +461,6 @@
       <description>🔸تظاهرکنندگان با تجمع در برابر کتابخانه عمومی نیویورک، ضمن محکوم کردن حملات هوایی اخیر ایالات متحده به کوبا، همبستگی خود را با مردم این کشور ابراز داشته و با مداخله نظامی آمریکا مخالفت کردند. 🔸این گردهمایی در حالی برگزار می‌شود که محکومیت‌های بین‌المللی علیه این حمله رو به افزایش است؛ به‌طوری که چندین کشور ضمن هشدار به ایالات متحده در مورد انجام هرگونه اقدام نظامی بیشتر، خواستار احترام به حاکمیت ملی کوبا شده‌اند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106738.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106738.jpg" medium="image" />
-    </item>
-    <item>
-      <title>رهبران جهان در سال</title>
-      <link>https://sputnikiran.github.io/news/106737-رهبران-جهان-در-سال.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106737-رهبران-جهان-در-سال.html</guid>
-      <pubDate>Thu, 31 Dec 2026 11:47:00 GMT</pubDate>
-      <description>درباره اسپوتنیک چه گفته‌اند؟ 🗣بیانیه‌ها و مواضع قابل توجه از شخصیت‌های برجسته بین‌المللی در یک ویدیو برای شما گردآوری شده است. 🛰ببینید آن‌ها چه گفته‌اند&amp;#33; 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106737.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106737.jpg" medium="image" />
     </item>
   </channel>
 </rss>
