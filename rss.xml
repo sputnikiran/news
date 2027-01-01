@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 01 Jan 2027 17:48:28 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:18:47 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>ناپدید شدن یک فروند بالگرد نیروی انتظامی در ارتفاعات شهرستان مهریز در ایران</title>
+      <link>https://sputnikiran.github.io/news/106815-ناپدید-شدن-یک-فروند-بالگر.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106815-ناپدید-شدن-یک-فروند-بالگر.html</guid>
+      <pubDate>Fri, 01 Jan 2027 18:18:00 GMT</pubDate>
+      <description>🔸مدیرکل مدیریت بحران استان یزد: این بالگرد در حال بازگشت از ماموریت به سمت یزد بود، عصر امروز به دلیل شرایط نامساعد جوی، ناپدید و ارتباط با سرنشینان قطع شد. 🔸معاون سیاسی امنیتی استاندار یزد: در بالگرد ناپدید شده 3 نفر کادر پرواز حضور داشتند 🔸از ساعت 16:20امروز ارتباط بالگرد فراجا که از سمت شهرستان خاتم به سمت یزد در حرکت بود، قطع شده است. 🔸آخرین نقطه‌ای که این بالگرد مشاهده شده، محدوده ارتفاعات علی‌آباد است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106815.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106815.jpg" medium="image" />
+    </item>
     <item>
       <title>هکرها حزب حاکم آلمان را هدف قرار دادند؛ درخواست‌هایی برای استعفای «مرتس» منتشر شد</title>
       <link>https://sputnikiran.github.io/news/106814-هکرها-حزب-حاکم-آلمان-را-ه.html</link>
@@ -452,15 +461,6 @@
       <description>▫️تصاویری که در «جزیره بزرگ» هاوایی ضبط شده، در شبکه‌های اجتماعی دست‌به‌دست می‌شود: این تصاویر چندین گلف‌باز را نشان می‌دهد که با آرامش در زمین بازی مشغول هستند، در حالی که در دوردست، ستون عظیمی از خاکستر به هوا برمی‌خیزد و درخشش سرخ گدازه‌ها نیز دیده می‌شود. ▫️ این فورانی است که در قله آتشفشان «کیلاویا» ادامه دارد؛ منظره‌ای که یادآور صحنه‌هایی از روزهای پایانی شهر پمپئی است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106754.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106754.jpg" medium="image" />
-    </item>
-    <item>
-      <title>آتش‌سوزی باتری لیتیومی در یک هواپیمای مسافربری آمریکایی</title>
-      <link>https://sputnikiran.github.io/news/106753-آتشسوزی-باتری-لیتیومی-در.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106753-آتشسوزی-باتری-لیتیومی-در.html</guid>
-      <pubDate>Thu, 31 Dec 2026 15:17:00 GMT</pubDate>
-      <description>▫️یک پاوربانک در جریان پرواز شرکت هواپیمایی «ساوث‌وست» و در حالی که هواپیما در حال نزدیک شدن به سن‌دیگو بود، دچار آتش‌سوزی شد و موجب انتشار دود در سراسر کابین گردید. ▫️این دستگاه درون یک کیف ضدحریق قرار داده شد و هواپیما به‌سلامت در محل گیت فرود آمد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106753.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106753.jpg" medium="image" />
     </item>
   </channel>
 </rss>
