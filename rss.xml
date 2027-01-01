@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 01 Jan 2027 15:48:34 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:18:40 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>سخنگوی سپاه پاسداران: اگر آمریکا توانایی انجام حمله را داشت، تاکنون آن را انجام داده بود</title>
+      <link>https://sputnikiran.github.io/news/106809-سخنگوی-سپاه-پاسداران-اگر.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106809-سخنگوی-سپاه-پاسداران-اگر.html</guid>
+      <pubDate>Fri, 01 Jan 2027 16:17:00 GMT</pubDate>
+      <description>🔸سرتیپ محبی در سخنانی گغت که‌ ایالات متحده آمریکا بیش از آنکه بر اقدام نظامی تکیه کند، به جنگ رسانه‌ای و روانی متکی است. 🔸 استیصال واشنگتن در جریان «جنگ رمضان» و تلاش‌هایش برای یافتن واسطه‌هایی جهت آغاز مذاکرات، نشان داد که این کشور توان تداوم درگیری را ندارد. 🔸 توان بازدارندگی ایران، آمادگی بالای نیروهای مسلح و اراده راسخ مردم، عوامل اصلی بازدارنده دشمن از انجام هرگونه اقدام نظامی هستند. 🔸 اگر دشمن دست به کوچک‌ترین تحریک یا اقدام نسنجیده‌ای بزند، باید بداند که کنترلِ چگونگی پایان یافتن ماجر</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106809.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106809.jpg" medium="image" />
+    </item>
     <item>
       <title>مدیرکل آژانس بین‌المللی انرژی اتمی: تنها راه‌حل پایدار در مساله هسته‌ای ایران، دستیابی به تفاهم است</title>
       <link>https://sputnikiran.github.io/news/106808-مدیرکل-آژانس-بینالمللی-ان.html</link>
@@ -452,15 +461,6 @@
       <description>▫️دانیله گانسر، مورخ سوئیسی به خبرگزاری اسپوتنیک گفت که فریدریش مرتس، صدراعظم آلمان، باید اسنادی را که سرگئی لاوروف، وزیر امور خارجه روسیه برای او فرستاده است، به دقت بررسی کند؛ چرا که فعالیت‌های گروه‌های افراطی راست‌گرا نیازمند موشکافی ویژه‌ای است. ▫️گانسر تأکید کرد که مرتس نباید شواهد غیرقابل‌انکار فعالیت چنین گروه‌هایی در اوکراین را نادیده بگیرد. ▫️مرتس در جریان نشست گروه 20 که در روزهای 14 و 15دسامبر در میامی برگزار شد، مدعی شده بود که نه در اوکراین و نه در آلمان، هیچ نازی‌ای وجود ندارد. ◾️د</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106743.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106743.jpg" medium="image" />
-    </item>
-    <item>
-      <title>چگونه روسیه در سال</title>
-      <link>https://sputnikiran.github.io/news/106742-چگونه-روسیه-در-سال.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106742-چگونه-روسیه-در-سال.html</guid>
-      <pubDate>Thu, 31 Dec 2026 12:47:00 GMT</pubDate>
-      <description>نقشه میدان نبرد را تغییر داد ▫️نیروهای مسلح روسیه با تصرف بیش از 8300 کیلومتر مربع از اراضی و آزادسازی افزون بر 300 سکونتگاه، ضمن حفظ ابتکار عمل راهبردی، تقریباً تمام منطقه دونباس را تحت کنترل خود درآوردند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106742.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106742.jpg" medium="image" />
     </item>
   </channel>
 </rss>
