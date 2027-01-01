@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:48:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:48:18 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>سال</title>
+      <link>https://sputnikiran.github.io/news/106794-سال.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106794-سال.html</guid>
+      <pubDate>Fri, 01 Jan 2027 12:47:00 GMT</pubDate>
+      <description>: سالی که خاورمیانه را دگرگون کرد 🔸سال 2026 نقطه عطفی برای خاورمیانه بود؛ سالی که با حمله آمریکا و اسرائیل به ایران، تشدید درگیری‌ها در لبنان، ناکامی در برقراری صلح در فلسطین و گسترش مناقشه در یمن رقم خورد. 🔸از کشته شدن علی خامنه‌ای، رهبر عالی ایران، گرفته تا بحران انسانیِ رو به وخامت در یمن. این منطقه سالی سرشار از درگیری‌های شدید، بی‌ثباتی و تلاش‌های دیپلماتیکِ بی‌نتیجه را پشت سر گذاشت. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106794.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106794.jpg" medium="image" />
+    </item>
     <item>
       <title>ارتش اسرائیل اطلاعات مربوط به تلفات پرسنل نظامی خود در سال</title>
       <link>https://sputnikiran.github.io/news/106793-ارتش-اسرائیل-اطلاعات-مربو.html</link>
@@ -452,15 +461,6 @@
       <description>نفر جان خود را از دست دادند 🔸ممکن است ده‌ها نفر در برف گرفتار شده باشند. عملیات نجات در حال انجام است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106729.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106729.jpg" medium="image" />
-    </item>
-    <item>
-      <title>گزارش تصویری اسپوتنیک: زندگی در بندرعباس علیرغم وقایع اخیر در تنگه هرمز ادامه دارد</title>
-      <link>https://sputnikiran.github.io/news/106728-گزارش-تصویری-اسپوتنیک-زند.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106728-گزارش-تصویری-اسپوتنیک-زند.html</guid>
-      <pubDate>Thu, 31 Dec 2026 09:18:00 GMT</pubDate>
-      <description>🔶ساکنان بندرعباس به اسپوتنیک گفتند که شیوه زندگی عادی آنها ادامه دارد. خانواده‌ها به دریا می‌روند، کار می‌کنند و کودکان در شهر می‌مانند. 🔶به گفته مردم محلی، آنها در طول جنگ در این شهر زندگی کرده‌اند و هرگز آنجا را ترک نکرده‌اند و امروز، علیرغم افزایش قیمت‌ها و مشکلات روزمره، مردم به زندگی خود ادامه می‌دهند و منتظر پایان بحران هستند. آنها همچنین تأکید کردند که ایرانیان به شرایط سخت عادت کرده‌اند و میلیون‌ها نفر از کشور حمایت می‌کنند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106728.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106728.jpg" medium="image" />
     </item>
   </channel>
 </rss>
