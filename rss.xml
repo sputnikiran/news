@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:18:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:48:40 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>ارتش اسرائیل اطلاعات مربوط به تلفات پرسنل نظامی خود در سال</title>
+      <link>https://sputnikiran.github.io/news/106793-ارتش-اسرائیل-اطلاعات-مربو.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106793-ارتش-اسرائیل-اطلاعات-مربو.html</guid>
+      <pubDate>Fri, 01 Jan 2027 11:48:00 GMT</pubDate>
+      <description>را منتشر کرد 🔸طبق اعلام ارتش اسرائیل، 113 سرباز در سال جاری کشته شده‌اند. از این تعداد، 50 نفر در عملیات نظامی، از جمله 38 نفر در لبنان، جان خود را از دست داده‌اند. 🔸چهار سرباز دیگر در نوار غزه، دو نفر در کرانه باختری و شش نفر در اسرائیل کشته شده‌اند. علاوه بر این، 19 سرباز در حین خدمت بر اثر بیماری جان خود را از دست داده‌اند. 🔸در همین حال، تعداد موارد مشکوک به خودکشی از 22 نفر در سال 2025 به 26 نفر در سال 2026 افزایش یافته است. از این تعداد، 16 نفر سرباز وظیفه بوده‌اند. 🛰 Sputnik Iran | Rub</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106793.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106793.jpg" medium="image" />
+    </item>
     <item>
       <title>در پی ریزش بهمن در روستایی در هند، حداقل</title>
       <link>https://sputnikiran.github.io/news/106792-در-پی-ریزش-بهمن-در-روستای.html</link>
@@ -452,15 +461,6 @@
       <description>🔶ساکنان بندرعباس به اسپوتنیک گفتند که شیوه زندگی عادی آنها ادامه دارد. خانواده‌ها به دریا می‌روند، کار می‌کنند و کودکان در شهر می‌مانند. 🔶به گفته مردم محلی، آنها در طول جنگ در این شهر زندگی کرده‌اند و هرگز آنجا را ترک نکرده‌اند و امروز، علیرغم افزایش قیمت‌ها و مشکلات روزمره، مردم به زندگی خود ادامه می‌دهند و منتظر پایان بحران هستند. آنها همچنین تأکید کردند که ایرانیان به شرایط سخت عادت کرده‌اند و میلیون‌ها نفر از کشور حمایت می‌کنند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106728.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106728.jpg" medium="image" />
-    </item>
-    <item>
-      <title>عراقچی: دشمنان ما را تهدید نکنند/ برای جنگ آماده‌ایم، آماده‌تر از هر زمان دیگر و با توانمندی‌هایی که شما را شگفت‌زده خواهد کرد</title>
-      <link>https://sputnikiran.github.io/news/106727-عراقچی-دشمنان-ما-را-تهدید.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106727-عراقچی-دشمنان-ما-را-تهدید.html</guid>
-      <pubDate>Thu, 31 Dec 2026 08:48:00 GMT</pubDate>
-      <description>💬وزیر امور خارجه ایران: دشمنان سال گذشته در همین مکان صدای کودکان بی‌گناه میناب را خاموش کردند، اما به اهداف خود نرسیدند. حمله به مدرسه میناب نتوانست میل به آموختن را از ایران بگیرد و ترور دانشمندان نیز دانش را از میان نبرد. 💬ایران با تکیه بر ریشه‌های تمدنی و اراده ملت خود، از تهدیدها و توطئه‌ها عبور خواهد کرد. 💬ایران پیش از تهدیدهای شما بوده و پس از شما نیز با همان نام و هویت باقی خواهد ماند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106727.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106727.jpg" medium="image" />
     </item>
   </channel>
 </rss>
