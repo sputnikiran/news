@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 01 Jan 2027 07:18:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:48:21 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>نرخ ارز، سکه و طلا تا ساعت</title>
+      <link>https://sputnikiran.github.io/news/106779-نرخ-ارز،-سکه-و-طلا-تا-ساع.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106779-نرخ-ارز،-سکه-و-طلا-تا-ساع.html</guid>
+      <pubDate>Fri, 01 Jan 2027 07:47:00 GMT</pubDate>
+      <description>:00 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106779.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106779.jpg" medium="image" />
+    </item>
     <item>
       <title>سازمان تجارت و عملیات دریایی بریتانیا: یک نفتکش در خلیج عمان مورد اصابت یک پرتابه ناشناخته قرار گرفت</title>
       <link>https://sputnikiran.github.io/news/106778-سازمان-تجارت-و-عملیات-دری.html</link>
@@ -452,15 +461,6 @@
       <description>🛰گالوزین، معاون وزیر امور خارجه روسیه، اظهار داشت: «من همان نکته‌ای را تکرار می‌کنم که سرگئی ویکتورویچ لاوروف، وزیر امور خارجه روسیه، پیش‌تر بیان کرد: پیش‌نویس توافق‌نامه‌های مربوط به تضمین‌های امنیتی که ما در سال 2021 به واشنگتن و پایتخت‌های اروپایی ارائه کردیم، می‌تواند نقطه آغازی برای گفتگوهای بیشتر باشد.» 🛰در دسامبر 2021، روسیه پیش‌نویس توافق‌نامه‌هایی را در خصوص تضمین‌های امنیتی به ایالات متحده و ناتو ارائه داد. روسیه به‌طور مشخص پیشنهاد کرد که از گسترش بیشتر این ائتلاف جلوگیری شود و استق</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106714.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106714.jpg" medium="image" />
-    </item>
-    <item>
-      <title>آتش‌بس سال نو آغاز شد</title>
-      <link>https://sputnikiran.github.io/news/106713-آتشبس-سال-نو-آغاز-شد.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106713-آتشبس-سال-نو-آغاز-شد.html</guid>
-      <pubDate>Wed, 30 Dec 2026 21:18:00 GMT</pubDate>
-      <description>▫️وزارت دفاع روسیه پیش از این گزارش داده بود که این آتش‌بس از ساعت00:01 بامداد به وقت مسکو 31 دسامبر تا00:01 بامداد به وقت مسکو 2 ژانویه ادامه خواهد داشت. ▫️وزارت دفاع روسیه گزارش داد که با تصمیم فرمانده کل قوا، آتش‌بس در منطقه عملیات ویژه نظامی از ساعت00:01 بامداد 31 دسامبر تا00:01 بامداد 2 ژانویه 2027 برقرار خواهد شد. ▫️نیروهای مسلح روسیه آتش‌باری توپخانه‌ای، موشکی، هوایی و مهمات هدایت‌شونده دقیق را در سراسر اوکراین به طور کامل متوقف خواهند کرد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106713.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106713.jpg" medium="image" />
     </item>
   </channel>
 </rss>
