@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 01 Jan 2027 20:19:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 20:48:39 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>دبیر شورای عالی امنیت ملی ایران: در صورت تجاوز جدیدی به ایران، با قدرت و ظرفیت تهاجمی جدیدی از سوی ایران مواجه خواهد شد که تا پیش از این تجربه نکرده است</title>
+      <link>https://sputnikiran.github.io/news/106821-دبیر-شورای-عالی-امنیت-ملی.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106821-دبیر-شورای-عالی-امنیت-ملی.html</guid>
+      <pubDate>Fri, 01 Jan 2027 20:48:00 GMT</pubDate>
+      <description>سرلشکر رضایی افزود که مسئولیت بحران اقتصادی بی‌سابقه در جهان با شما خواهد بود. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106821.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106821.jpg" medium="image" />
+    </item>
     <item>
       <title>رویدادهای مهم جهان در روز جمعه،</title>
       <link>https://sputnikiran.github.io/news/106820-رویدادهای-مهم-جهان-در-روز.html</link>
@@ -448,15 +457,6 @@
       <description>را سال کارگر در روسیه اعلام کرد ▫️یک فرمان ریاست جمهوری با هدف تقویت شناخت عمومی از کارگران و سهم آنها در رقابت‌پذیری روسیه، ارتقای مهارت حرفه‌ای، حفظ سنت‌های خانوادگی در حرفه‌های مهارتی و افزایش اعتبار مشاغل فنی حرفه ای در بین جوانان صادر شده است. ▫️به دولت دستور داده شده است تا 15 فوریه یک برنامه سراسری از رویدادها، از جمله ابتکاراتی برای بازآموزی و فراهم کردن فرصت‌های شغلی برای کهنه سربازان عملیات ویژه نظامی، را تصویب کند. ▫️تاتیانا گولیکووا، معاون نخست وزیر، ریاست کمیته سازماندهی را بر عهده </description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106761.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106761.jpg" medium="image" />
-    </item>
-    <item>
-      <title>افزایش قیمت گاز در اروپا هم‌زمان با کاهش سطح ذخایر زمستانی به کمتر از</title>
-      <link>https://sputnikiran.github.io/news/106760-افزایش-قیمت-گاز-در-اروپا.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106760-افزایش-قیمت-گاز-در-اروپا.html</guid>
-      <pubDate>Thu, 31 Dec 2026 17:18:00 GMT</pubDate>
-      <description>درصد ▫️بر اساس داده‌های بورس ICE مستقر در لندن، قیمت معاملات آتی گاز طبیعی در اروپا با 2.9 درصد افزایش به 721.9 دلار به ازای هر 1000 متر مکعب رسید. ▫️مناقشه در خاورمیانه و اختلال در کشتیرانی در تنگه هرمز، موجب تشدید نوسانات قیمت شده است. قیمت گاز در اروپا در اواخر اکتبر برای نخستین بار از سال 2022 به 1200 دلار رسید، اما در اواسط دسامبر به کمتر از 800 دلار کاهش یافت. ▫️در همین حال، اروپا در حالی وارد فصل سرما و استفاده از سیستم‌های گرمایشی شده است که ذخایر گاز آن در سطحی به‌طور تاریخی پایین قرار </description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106760.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106760.jpg" medium="image" />
     </item>
   </channel>
 </rss>
