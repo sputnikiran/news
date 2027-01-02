@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 02 Jan 2027 08:18:47 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:48:25 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>سپاه پاسداران ایران: طوفان «فتح‌المبین» و «فجر»؛ پاسخ کوبنده در</title>
+      <link>https://sputnikiran.github.io/news/106969-سپاه-پاسداران-ایران-طوفان.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106969-سپاه-پاسداران-ایران-طوفان.html</guid>
+      <pubDate>Sat, 02 Jan 2027 08:47:00 GMT</pubDate>
+      <description>جبهه 🔸در عملیات‌های مشترک «فتح‌المبین» (سپاه پاسداران انقلاب اسلامی) و عملیات پهپادی «فجر» (ارتش جمهوری اسلامی ایران) در روز 12 دی 1405، هم‌زمان با اقدام مقاومت عراق، 30 هدف و محور راهبردی آمریکا و رژیم صهیونیستی در 9 جبهه منطقه‌ای هدف قرار گرفت. 🔸گستره این عملیات از سواحل مدیترانه تا دریای عرب نشان می‌دهد که تمرکز هم‌زمان بر انهدام شبکه راداری و سپر ضدموشکی سنتکام (شامل ۳ سامانه تاد و رادارهای دوربرد منطقه)، مراکز فرماندهی، جنگ الکترونیک و لجستیک دریایی آمریکا و قلب ساختار نظامی و پایگاه‌های </description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106969.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106969.jpg" medium="image" />
+    </item>
     <item>
       <title>رسانه محلی: مردم شیراز نیز ساعاتی پس از حملات اسرائیل و آمریکا با حضور در میدان های این شهر بر مقاومت و ایستادگی تاکید کردند</title>
       <link>https://sputnikiran.github.io/news/106968-رسانه-محلی-مردم-شیراز-نیز.html</link>
@@ -434,13 +443,6 @@
       <description>⭕️بر اساس اطلاعیه اداره کل بحران استانداری آذربایجان شرقی در پی حملات آمریکا و اسرائیل، یک ساختمان مسکونی در محله مرزداران و یک منطقه نظامی در داخل شهر تبریز در خیابان حافظ مورد اصابت قرار گرفت و در این حملات 3 نفر جان باختند. 🛰Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106908.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106908.jpg" medium="image" />
-    </item>
-    <item>
-      <title>حمله مجدد موشکی آمریکا و اسرائیل به نقاطی در اطراف شهر اهواز</title>
-      <link>https://sputnikiran.github.io/news/106907-حمله-مجدد-موشکی-آمریکا-و.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106907-حمله-مجدد-موشکی-آمریکا-و.html</guid>
-      <pubDate>Sat, 02 Jan 2027 04:17:00 GMT</pubDate>
-      <description>⭕️ولی‌الله حیاتی، معاون امنیتی و انتظامی استانداری خوزستان، گفت: در پی حمله مجدد موشکی دشمن صهیونیستی آمریکایی، نقاطی از اطراف شهر اهواز مورد اصابت موشک قرار گرفته است. 🛰Sputnik Iran | Rubika | Bale | Web</description>
     </item>
   </channel>
 </rss>
