@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:48:44 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:18:36 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>ارتش هند به عملیات جستجو و نجات و تخلیه مردم پس از وقوع بهمن در شمال قلمرو اتحادیه جامو و کشمیر ادامه می‌دهد</title>
+      <link>https://sputnikiran.github.io/news/106949-ارتش-هند-به-عملیات-جستجو.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106949-ارتش-هند-به-عملیات-جستجو.html</guid>
+      <pubDate>Sat, 02 Jan 2027 07:17:00 GMT</pubDate>
+      <description>🤩تاکنون 1160 نفر تخلیه شده‌اند و 11100 کیلوگرم کمک‌های امدادی به مناطق آسیب‌دیده تحویل داده شده است. 🔸ویدئو: نیروهای مسلح هند 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106949.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106949.jpg" medium="image" />
+    </item>
     <item>
       <title>ارتش ایران: انهدام یک فروند پهپاد هرمس</title>
       <link>https://sputnikiran.github.io/news/106948-ارتش-ایران-انهدام-یک-فرون.html</link>
@@ -422,15 +431,6 @@
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106893-فعال-شدن-آژیرهای-خطر-در-ب.html</guid>
       <pubDate>Sat, 02 Jan 2027 03:47:00 GMT</pubDate>
       <description>⭕️منابع خبری از به صدا درآمدن آژیرهای خطر در بحرین خبر می‌دهند و وزارت کشور بحرین نیز در پیامی به ساکنان این کشور نسبت به وجود خطر هشدار داده است. 🛰Sputnik Iran | Rubika | Bale | Web</description>
-    </item>
-    <item>
-      <title>توضیحات مدیر کل مدیریت بحران استانداری آذربایجان غربی درباره حمله به پل میان‌گذر دریاچه ارومیه</title>
-      <link>https://sputnikiran.github.io/news/106892-توضیحات-مدیر-کل-مدیریت-بح.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106892-توضیحات-مدیر-کل-مدیریت-بح.html</guid>
-      <pubDate>Sat, 02 Jan 2027 03:47:00 GMT</pubDate>
-      <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106892.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106892.jpg" medium="image" />
     </item>
   </channel>
 </rss>
