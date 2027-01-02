@@ -5,13 +5,40 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 02 Jan 2027 09:48:29 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:18:20 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>ارتش ایران:  پهپادهای رزمی انهدامی آرش</title>
+      <link>https://sputnikiran.github.io/news/106983-ارتش-ایران-پهپادهای-رزمی.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106983-ارتش-ایران-پهپادهای-رزمی.html</guid>
+      <pubDate>Sat, 02 Jan 2027 10:17:00 GMT</pubDate>
+      <description>، پایگاه‌های آمریکا در کویت و عربستان را هدف قرار دادند 🔸ارتش جمهوری اسلامی ایران اعلام کرد: با استعانت از خدای متعال و در مرحله سوم عملیات فجر ارتش جمهوری اسلامی ایران، سامانهihd راداری و پدافندی پاتریوت ارتش آمریکا در پایگاه‌های عریفجان کویت و الخرج عربستان، مورد هجوم پهپادهای رزمی انهدامی آرش2، قرار گرفتند. 🔸ارتش جمهوری اسلامی ایران با بیان اینکه دوران تحمیل اراده مستکبران بر ملت‌های منطقه به پایان رسیده است، تاکید کرد؛ هزینه‌ هرگونه تجاوز و اقدام غیرقانونی به ایران اسلامی فراتر از توان محا</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106983.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106983.jpg" medium="image" />
+    </item>
+    <item>
+      <title>ستاد فرماندهی مرکزی ارتش آمریکا: ارتش از موشک‌های کروز تاماهاک برای حمله به اهدافی در ایران استفاده کرده است</title>
+      <link>https://sputnikiran.github.io/news/106982-ستاد-فرماندهی-مرکزی-ارتش.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106982-ستاد-فرماندهی-مرکزی-ارتش.html</guid>
+      <pubDate>Sat, 02 Jan 2027 10:17:00 GMT</pubDate>
+      <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106982.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106982.jpg" medium="image" />
+    </item>
+    <item>
+      <title>کارشناس: آمريكا و اسراييل ثابت كردند ملت ها مجبور هستند به دنبال تامین امنیت خود بروند</title>
+      <link>https://sputnikiran.github.io/news/106981-کارشناس-آمريكا-و-اسراييل.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106981-کارشناس-آمريكا-و-اسراييل.html</guid>
+      <pubDate>Sat, 02 Jan 2027 10:17:00 GMT</pubDate>
+      <description>🗣دکتر عماد آبشناس، تحلیلگر مسائل سیاسی: حملات آمریکا و اسراییل به ایران و دیگر کشورهای جهان و زیر پا گذاشتن همه قوانین بین المللی قانون جنگل را تثبیت می کند، قانونی که در آن فقط قوی زنده می ماند و ضعیف کشته می شود. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106981.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106981.jpg" medium="image" />
+    </item>
     <item>
       <title>دفتر رسانه‌ای دولت دبی: تعداد مجروحان ریزش آوار بر روی یک ساختمان مسکونی در دبی در حالی که سیستم دفاع هوایی در حال کار بود، به</title>
       <link>https://sputnikiran.github.io/news/106980-دفتر-رسانهای-دولت-دبی-تعد.html</link>
@@ -420,33 +447,6 @@
       <guid isPermaLink="true">https://sputnikiran.github.io/news/106924-شهرداری-تهران-تمامی-خطوط.html</guid>
       <pubDate>Sat, 02 Jan 2027 04:47:00 GMT</pubDate>
       <description>▫️سخنگوی شهرداری تهران: با تصمیم مدیریت شهری، ارائهٔ خدمات رایگان حمل‌ونقل عمومی تمدید شده است. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-    </item>
-    <item>
-      <title>اهداف موج چهارم عملیات «فتح‌المبین»</title>
-      <link>https://sputnikiran.github.io/news/106923-اهداف-موج-چهارم-عملیات-فت.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106923-اهداف-موج-چهارم-عملیات-فت.html</guid>
-      <pubDate>Sat, 02 Jan 2027 04:18:00 GMT</pubDate>
-      <description>▫️سپاه پاسداران انقلاب اسلامی ایران اعلام کرد: در این موج از عملیات، زیرساخت‌های نظامی آمریکا در پایگاه الخرج عربستان، زیرساخت‌های جنگ الکترونیک ارتش آمریکا در پایگاه هوایی لیوا در امارات متحده عربی، صنایع دفاعی اسرائیل در حیفا، سایت ارتباطات ماهواره‌ای در پایگاه العدید قطر و مرکز کنترل پهپادی در پایگاه هوایی علی‌السالم کویت، هدف قرار گرفتند و تخریب شدند. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106923.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106923.jpg" medium="image" />
-    </item>
-    <item>
-      <title>تصاویری از حملات آمریکا و اسرائیل به مناطق مسکونی در مشهد</title>
-      <link>https://sputnikiran.github.io/news/106918-تصاویری-از-حملات-آمریکا-و.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106918-تصاویری-از-حملات-آمریکا-و.html</guid>
-      <pubDate>Sat, 02 Jan 2027 04:18:00 GMT</pubDate>
-      <description>🛰Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106918.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106918.jpg" medium="image" />
-    </item>
-    <item>
-      <title>سخنگوی دولت ایران: با انسجام ملی و همراهی مردم از شرایط دشوار فعلی عبور خواهیم کرد</title>
-      <link>https://sputnikiran.github.io/news/106917-سخنگوی-دولت-ایران-با-انسج.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106917-سخنگوی-دولت-ایران-با-انسج.html</guid>
-      <pubDate>Sat, 02 Jan 2027 04:18:00 GMT</pubDate>
-      <description>▫️فاطمه مهاجرانی، سخنگوی دولت با تاکید بر اینکه دولت به‌صورت مداوم درس‌آموخته‌های خود را بازبینی کرده و در هر بخشی که نیاز به اصلاح بوده، اصلاحات لازم را انجام داده است، گفت: امروز نیز با انسجام کامل میان دولت، سایر قوا و نیروهای مسلح و در کنار مردم عزیزمان، از این شرایط عبور خواهیم کرد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106917.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106917.jpg" medium="image" />
     </item>
   </channel>
 </rss>
