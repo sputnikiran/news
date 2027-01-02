@@ -5,13 +5,22 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 02 Jan 2027 17:18:38 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 17:48:45 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>ایالات متحده قصد دارد حملات علیه تأسیسات نظامی-صنعتی ایران را گسترش دهد</title>
+      <link>https://sputnikiran.github.io/news/107034-ایالات-متحده-قصد-دارد-حمل.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/107034-ایالات-متحده-قصد-دارد-حمل.html</guid>
+      <pubDate>Sat, 02 Jan 2027 17:47:00 GMT</pubDate>
+      <description>▫️ژنرال دن کین، رئیس ستاد مشترک ارتش اظهار داشت که ایالات متحده قصد دارد حملات علیه تأسیسات نظامی-صنعتی ایران را گسترش دهد. ▫️به گفته وی، فرماندهی مرکزی ایالات متحده در این عملیات‌ها از سوی نیروهای فرماندهی‌های اروپایی، آفریقایی، فضایی و ترابری ایالات متحده پشتیبانی می‌شود. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/107034.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/107034.jpg" medium="image" />
+    </item>
     <item>
       <title>دستور فرمانده کل قوا رسید: آتش را متوقف نکنید&amp;</title>
       <link>https://sputnikiran.github.io/news/107033-دستور-فرمانده-کل-قوا-رسید.html</link>
@@ -432,15 +441,6 @@
       <description>🔸عراقچی، خاطرنشان کرد که این حمله بی‌دلیل در حالی صورت گرفته است که ایران در تدارک میزبانی نشستی در تهران با حضور وزرای امور خارجه پاکستان، عربستان سعودی، ترکیه، مصر و قطر در روز آینده است. 🔸معاون نخست‌وزیر و وزیر امور خارجه پاکستان ضمن دعوت به خویشتن‌داری، بر اهمیت تعامل با کشورهای عضو شورای همکاری خلیج فارس تأکید کرد. 🔸وی همچنین بر ضرورت کاهش فوری تنش‌ها و نیاز به گفتگو و دیپلماسی در راستای حفظ صلح و ثبات در منطقه تأکید ورزید. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106985.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106985.jpg" medium="image" />
-    </item>
-    <item>
-      <title>پتروشیمی شازند هدف جنگنده‌های آمریکایی – اسرائیل قرار گرفت</title>
-      <link>https://sputnikiran.github.io/news/106984-پتروشیمی-شازند-هدف-جنگنده.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106984-پتروشیمی-شازند-هدف-جنگنده.html</guid>
-      <pubDate>Sat, 02 Jan 2027 10:47:00 GMT</pubDate>
-      <description>🔸معاون سیاسی، امنیتی و اجتماعی استاندار مرکزی گفت: پتروشیمی شازند دقایقی پیش هدف جنگنده‌های دشمن آمریکایی - صهیونیستی قرار گرفت. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106984.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106984.jpg" medium="image" />
     </item>
   </channel>
 </rss>
