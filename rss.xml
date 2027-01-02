@@ -5,13 +5,40 @@
     <link>https://sputnikiran.github.io/news/</link>
     <description>Sputnik Iran - последние новости и публикации.</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:18:37 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:48:44 GMT</lastBuildDate>
     <atom:link href="https://sputnikiran.github.io/news/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://raw.githubusercontent.com/sputnikiran/news/main/logo_sputnik.svg</url>
       <title>Sputnik Iran</title>
       <link>https://sputnikiran.github.io/news/</link>
     </image>
+    <item>
+      <title>ارتش ایران: انهدام یک فروند پهپاد هرمس</title>
+      <link>https://sputnikiran.github.io/news/106948-ارتش-ایران-انهدام-یک-فرون.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106948-ارتش-ایران-انهدام-یک-فرون.html</guid>
+      <pubDate>Sat, 02 Jan 2027 06:48:00 GMT</pubDate>
+      <description>دشمن&amp;nbsp; صهیونیستی در اصفهان &amp;nbsp; 🔸روابط عمومی ارتش: دقایقی پیش یک فروند پهپاد هرمس 450دشمن&amp;nbsp; صهیونیستی با آتش سامانه‌های بومی نیروی پدافند هوایی ارتش سرنگون شد. 🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106948.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106948.jpg" medium="image" />
+    </item>
+    <item>
+      <title>رئیس‌جمهور ایران: پاسخ ایران به متجاوزان کوبنده و اراده ملت ایران شکست‌ناپذیر است</title>
+      <link>https://sputnikiran.github.io/news/106947-رئیسجمهور-ایران-پاسخ-ایرا.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106947-رئیسجمهور-ایران-پاسخ-ایرا.html</guid>
+      <pubDate>Sat, 02 Jan 2027 06:48:00 GMT</pubDate>
+      <description>🔸پیام مسعود پزشکیان، رئیس جمهور در پی حمله آمریکا و اسرائیل خطاب به ملت ایران: ملت رشید و سرافراز در ساعات اولیه بامداد امروز رژیم غدار و جنایتکار آمریکا با تحریک و همراهی رژیم نامشروع صهیونیستی بار دیگر تجاوز و تهاجم به سرزمین مقدس ایران اسلامی را آغاز کردند. این تجاوز سبعانه در امتداد جنگ تحمیلی 12 روزه و جنگ چهل روزه رمضان با نیت شوم و پلید تسلیم ملت بزرگ و قهرمان ایران و فرو افکندن پرچم ایستادگی و مقاومت در برابر ظلم و زور صورت گرفته است و همان اندازه در اهداف پلید خود کامیابی و توفیق خواهد</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106947.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106947.jpg" medium="image" />
+    </item>
+    <item>
+      <title>گزارش تصویری: هم‌اکنون در ایران؛ پرچم‌داری مردم خرم‌آباد و بجنورد در خیابان و در پی به جنایت دشمن اسرائیلی- آمریکایی</title>
+      <link>https://sputnikiran.github.io/news/106945-گزارش-تصویری-هماکنون-در-ا.html</link>
+      <guid isPermaLink="true">https://sputnikiran.github.io/news/106945-گزارش-تصویری-هماکنون-در-ا.html</guid>
+      <pubDate>Sat, 02 Jan 2027 06:48:00 GMT</pubDate>
+      <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
+      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106945.jpg" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106945.jpg" medium="image" />
+    </item>
     <item>
       <title>نیروهای پدافند هوایی عربستان سعودی دو موشک بالستیک دیگر که از ایران به سمت استان الخرج شلیک شده بود را رهگیری و منهدم کردند</title>
       <link>https://sputnikiran.github.io/news/106944-نیروهای-پدافند-هوایی-عربس.html</link>
@@ -404,29 +431,6 @@
       <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
       <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106892.jpg" type="image/jpeg" />
       <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106892.jpg" medium="image" />
-    </item>
-    <item>
-      <title>سخنگوی هلال‌احمر ایران: هنوز اطلاع دقیقی از شمار شهدا و مصدومین وجود ندارد</title>
-      <link>https://sputnikiran.github.io/news/106891-سخنگوی-هلالاحمر-ایران-هنو.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106891-سخنگوی-هلالاحمر-ایران-هنو.html</guid>
-      <pubDate>Sat, 02 Jan 2027 03:47:00 GMT</pubDate>
-      <description>⭕️خالدی سخنگوی جمعیت هلال‌احمر گفت: تیم‌های امداد و نجات هلال‌احمر در تمامی نقاط کشور در آماده‌باش کامل قرار دارند و بلافاصله پس از اعلام محل اصابت‌ها به مناطق مربوط اعزام می‌شوند. ⭕️خالدی افزود: هنوز اطلاع دقیقی از شمار شهدا و مصدومین وجود ندارد. 🛰Sputnik Iran | Rubika | Bale | Web</description>
-    </item>
-    <item>
-      <title>اهداف آمریکایی-اسرائیلی که در موج دوم و سوم عملیات فتح‌المبین زیر ضرب پهپادها و موشک‌های سپاه پاسداران رفتند</title>
-      <link>https://sputnikiran.github.io/news/106890-اهداف-آمریکایی-اسرائیلی-ک.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106890-اهداف-آمریکایی-اسرائیلی-ک.html</guid>
-      <pubDate>Sat, 02 Jan 2027 03:47:00 GMT</pubDate>
-      <description>🛰 Sputnik Iran | Rubika | Bale | Web</description>
-      <enclosure url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106890.jpg" type="image/jpeg" />
-      <media:content url="https://raw.githubusercontent.com/sputnikiran/news/main/assets/images/106890.jpg" medium="image" />
-    </item>
-    <item>
-      <title>دانشگاه شیراز&amp;nbsp; مورد هدف قرار گرفت</title>
-      <link>https://sputnikiran.github.io/news/106889-دانشگاه-شیراز-nbsp-مورد-ه.html</link>
-      <guid isPermaLink="true">https://sputnikiran.github.io/news/106889-دانشگاه-شیراز-nbsp-مورد-ه.html</guid>
-      <pubDate>Sat, 02 Jan 2027 03:17:00 GMT</pubDate>
-      <description>⭕️ بامداد امروز یک سوله تحقیقاتی در بخش جهانپارس بالای رصدخانه دانشگاه شیراز با دو فروند موشک مورد هدف قرار گرفت. ⭕️اصابت این موشک‌ها باعث به لرزه درآمدن ساختمان و شیشه‌های خوابگاه مفتح و دستغیب شد. ⭕️خوشبختانه هیچ آسیبی متوجه دانشجویان ساکن خوابگاه نشده است. 🛰Sputnik Iran | Rubika | Bale | Web</description>
     </item>
   </channel>
 </rss>
